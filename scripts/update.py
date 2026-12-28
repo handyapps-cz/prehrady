@@ -95,38 +95,100 @@ def parse_volumes(html):
         out.append((name, cells[1], pct, when, link["href"]))
     return out
 
+LEVEL = r"\D{0,40}?(\d{2,4}[,.]\d+)"
+ZERO_LABEL, FULL_LABEL = "Hladina stálého nadržení", "Maximální retenční hladina"  # 0 % a 100 %
+PROXY_FILE = FILE.parent / "morava.txt"
+
+def parse_detail(html):
+    """Ze stránky Mereni vrátí (kóta 0 %, kóta 100 %, {den: (čas, hladina)})."""
+    soup = BeautifulSoup(html, "html.parser")
+    text = " ".join(soup.get_text(" ").split())
+    limits = []
+    for label in (ZERO_LABEL, FULL_LABEL):
+        m = re.search(label + LEVEL, text)
+        limits.append(float(m[1].replace(",", ".")) if m else None)
+    days = {}
+    for table in soup.find_all("table"):
+        col = None
+        for tr in table.find_all("tr"):
+            if tr.find_parent("table") is not table:
+                continue
+            cells = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"], recursive=False)]
+            head = next((i for i, c in enumerate(cells) if c.startswith("Hladina")), None)
+            if cells and head is not None and cells[0].startswith("Datum"):
+                col = head
+            elif col is not None and len(cells) > col and DATE.match(cells[0]):
+                level, stamp = number(cells[col]), iso(DATE.match(cells[0]))
+                if level and level > 50 and stamp > days.get(stamp[:10], ("", 0))[0]:
+                    days[stamp[:10]] = (stamp, level)
+    return limits[0], limits[1], days
+
+def percent(level, zero, full):
+    return round(max(0, min(100, (level - zero) / (full - zero) * 100)), 2)
+
+def fetch(key, url):
+    """Stránka povodí; Moravu, která GitHub odmítá, zkusí přes morava.php na vlastním hostingu."""
+    try:
+        return get(url)
+    except requests.exceptions.ConnectionError:
+        if key != "morava":
+            raise
+        if not PROXY_FILE.exists():
+            raise ValueError("server odmítá GitHub a v souboru morava.txt chybí adresa morava.php")
+        proxy = PROXY_FILE.read_text(encoding="utf-8").strip()
+        return get(proxy, params={"p": url.rsplit("/", 1)[1]})
+
 def update_reservoirs(data):
     known = {r["id"]: r for r in data["reservoirs"]}
     for key, source, region, url in SOURCES:
-        try:
+        rows = []
+        for attempt in (1, 2):
             try:
-                page = get(url)
-            except requests.exceptions.ConnectionError:
-                if key != "morava":
-                    raise
-                url = url.replace("https://", "http://")  # server Moravy odmítl HTTPS
-                page = get(url)
-            rows = parse_volumes(page.text)
-            if not rows:
-                raise ValueError("v tabulce nebyla rozpoznána žádná nádrž")
-        except Exception as e:
-            data["errors"].append(f"{source}: {e}")
-            continue
-        for name, river, pct, when, _ in rows:
+                rows = parse_volumes(fetch(key, url).text)
+                if not rows:
+                    raise ValueError("v tabulce nebyla rozpoznána žádná nádrž")
+                break
+            except Exception as e:
+                if attempt == 2:
+                    data["errors"].append(f"{source}: {e}")
+                else:
+                    time.sleep(20)
+        for name, river, volume, when, href in rows:
             rid = f"{key}:{name}"
             r = known.setdefault(rid, {"id": rid, "km": None, "history": []})
-            r.update(name=name, river=river, region=region, source=source, pct=pct, time=when)
-            history = {h[0]: h[1] for h in r["history"] if h[1] is not None}
-            history[when[:10]] = pct
+            r.update(name=name, river=river, region=region, source=source)
+            zero, full, days = r.get("zero"), r.get("full"), {}
+            try:
+                new_zero, new_full, days = parse_detail(fetch(key, urllib.parse.urljoin(url, href)).text)
+                if new_zero and new_full and new_full > new_zero:
+                    zero, full = new_zero, new_full
+                time.sleep(0.3)
+            except Exception as e:
+                print("hladina", rid, e)
+            if zero and full and days:
+                basis, values = "level", {d: percent(v, zero, full) for d, (_, v) in days.items()}
+                stamp, level = days[max(days)]
+                r.update(zero=zero, full=full, level=level, pct=values[max(days)], time=stamp)
+            elif r.get("basis") == "level":
+                continue  # dočasný výpadek: ponechat poslední správnou hodnotu
+            else:
+                basis, values = "volume", {when[:10]: volume}
+                r.update(pct=volume, time=when)
+            history = dict(r["history"]) if r.get("basis") == basis else {}
+            history.update(values)
+            r["basis"] = basis
             limit = (NOW - dt.timedelta(days=70)).date().isoformat()
             r["history"] = [[d, p] for d, p in sorted(history.items()) if d >= limit]
     data["reservoirs"] = list(known.values())
+    missing = [r["name"] for r in known.values() if r.get("basis") != "level"]
+    print("Bez výpočtu z hladiny:", len(missing), missing)
 
 def update_news(data):
     items = {n["title"]: n for n in data["news"]}
     for site in SITES:
         q = f'(přehrada OR přehrady OR "vodní nádrž") site:{site} when:31d'
         try:
+            time.sleep(5)  # jinak Google odpovídá „příliš mnoho dotazů“
             xml = get("https://news.google.com/rss/search", params={"q": q, "hl": "cs", "gl": "CZ", "ceid": "CZ:cs"}).content
         except Exception as e:
             data["errors"].append(f"Zprávy {site}: {e}")
@@ -140,28 +202,70 @@ def update_news(data):
     limit = (NOW - dt.timedelta(days=31)).date().isoformat()
     data["news"] = sorted((n for n in items.values() if n["date"] >= limit), key=lambda n: n["date"], reverse=True)
 
+ORIGIN = "Slezská 13, Praha 2"
+
+def nominatim(query):
+    time.sleep(1.1)  # pravidlo služby: nejvýše jeden dotaz za sekundu
+    return get("https://nominatim.openstreetmap.org/search",
+               params={"q": query, "format": "jsonv2", "countrycodes": "cz", "limit": 5}).json()
+
+def water_areas():
+    query = ('[out:json][timeout:90];area["ISO3166-1"="CZ"][admin_level=2]->.c;'
+             '(wr["water"="reservoir"]["name"](area.c);wr["natural"="water"]["name"~"nádrž|přehrad",i](area.c););out tags bb;')
+    r = requests.post("https://overpass-api.de/api/interpreter", data={"data": query}, headers=UA, timeout=120)
+    r.raise_for_status()
+    return r.json()["elements"]
+
+def center(r, areas):
+    """Střed vodní plochy (šířka, délka); při více shodách vyhraje největší."""
+    name = re.sub(r"\s*(\(.*\)|\d+)$", "", r["name"])
+    pattern = re.compile(rf"(?<!\w){re.escape(name)}(?!\w)", re.I)
+    hits = [a["bounds"] for a in areas if "bounds" in a and pattern.search(a["tags"]["name"])]
+    if hits:
+        b = max(hits, key=lambda b: (b["maxlat"] - b["minlat"]) * (b["maxlon"] - b["minlon"]))
+        return (b["minlat"] + b["maxlat"]) / 2, (b["minlon"] + b["maxlon"]) / 2
+    for h in nominatim(f"vodní nádrž {name}"):
+        if h.get("category") in ("water", "natural", "waterway", "landuse"):
+            return float(h["lat"]), float(h["lon"])
+    return None
+
 def update_distances(data):
-    """Hráz hledá v OpenStreetMap, trasu autem z centra Prahy počítá OSRM. Nejasné výsledky vynechá."""
+    """Trasa autem z adresy ORIGIN ke středu nádrže (OSRM ji ukončí na nejbližší silnici)."""
+    if data.get("origin") != ORIGIN:
+        for r in data["reservoirs"]:
+            r["km"] = None
+        data["origin"] = ORIGIN
     missing = [r for r in data["reservoirs"] if r.get("km") is None]
-    if not missing:
+    if not missing or data.get("kmTried") == NOW.date().isoformat():
         return
     try:
-        query = '[out:json][timeout:90];area["ISO3166-1"="CZ"][admin_level=2]->.c;nwr["waterway"="dam"]["name"](area.c);out center;'
-        dams = requests.post("https://overpass-api.de/api/interpreter", data={"data": query}, headers=UA, timeout=120).json()["elements"]
+        start = nominatim(ORIGIN)[0]
     except Exception as e:
-        data["errors"].append(f"Hráze: {e}")
+        data["errors"].append(f"Vzdálenosti, výchozí adresa: {e}")
         return
+    try:
+        areas = water_areas()
+    except Exception as e:
+        print("overpass", e)
+        areas = []
+    failed = 0
     for r in missing:
-        name = re.escape(re.sub(r"\s*(\(.*\)|\d+)$", "", r["name"]))
-        hits = [d.get("center", d) for d in dams if re.search(rf"(?<!\w){name}(?!\w)", d["tags"]["name"])]
-        if not hits or max(h["lat"] for h in hits) - min(h["lat"] for h in hits) > 0.02 or max(h["lon"] for h in hits) - min(h["lon"] for h in hits) > 0.03:
-            continue
         try:
-            url = f"https://router.project-osrm.org/route/v1/driving/14.4213,50.0875;{hits[0]['lon']},{hits[0]['lat']}?overview=false"
+            point = center(r, areas)
+            if not point:
+                print("poloha nenalezena:", r["name"])
+                continue
+            url = (f"https://router.project-osrm.org/route/v1/driving/{start['lon']},{start['lat']};"
+                   f"{point[1]},{point[0]}?overview=false")
             r["km"] = round(get(url).json()["routes"][0]["distance"] / 1000)
             time.sleep(1.1)
         except Exception as e:
+            failed += 1
             print("trasa", r["id"], e)
+    if failed:
+        data["errors"].append(f"Vzdálenost se nepodařilo spočítat u {failed} nádrží")
+    else:
+        data["kmTried"] = NOW.date().isoformat()
 
 if __name__ == "__main__":
     data = json.loads(FILE.read_text(encoding="utf-8"))
