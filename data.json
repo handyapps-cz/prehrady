@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 22:36",
+ "updated": "2026-12-28 22:42",
  "reservoirs": [
   {
    "id": "vltava:České Údolí",
@@ -184,7 +184,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 36.92,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 180,
    "history": [
     [
@@ -271,8 +271,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 56.8,
-   "time": "2026-12-28 22:20",
+   "pct": 55.6,
+   "time": "2026-12-28 22:30",
    "km": 74,
    "history": [
     [
@@ -301,13 +301,13 @@
     ],
     [
      "2026-12-28",
-     56.8
+     55.6
     ]
    ],
    "basis": "level",
    "zero": 282.1,
    "full": 284.6,
-   "level": 283.52
+   "level": 283.49
   },
   {
    "id": "vltava:Karhof",
@@ -316,7 +316,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 63.04,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": null,
    "history": [
     [
@@ -404,7 +404,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 82.98,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 51,
    "history": [
     [
@@ -491,8 +491,8 @@
    "river": "Litavka",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 88.81,
-   "time": "2026-12-28 22:10",
+   "pct": 88.72,
+   "time": "2026-12-28 22:30",
    "km": 83,
    "history": [
     [
@@ -521,13 +521,13 @@
     ],
     [
      "2026-12-28",
-     88.81
+     88.72
     ]
    ],
    "basis": "level",
    "zero": 630.0,
    "full": 642.15,
-   "level": 640.79
+   "level": 640.78
   },
   {
    "id": "vltava:Lipno 1",
@@ -535,8 +535,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 60.42,
-   "time": "2026-12-28 22:20",
+   "pct": 60.53,
+   "time": "2026-12-28 22:30",
    "km": 197,
    "history": [
     [
@@ -565,13 +565,13 @@
     ],
     [
      "2026-12-28",
-     60.42
+     60.53
     ]
    ],
    "basis": "level",
    "zero": 716.1,
    "full": 725.6,
-   "level": 721.84
+   "level": 721.85
   },
   {
    "id": "vltava:Lipno 2",
@@ -579,8 +579,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 28.35,
-   "time": "2026-12-28 22:20",
+   "pct": 28.17,
+   "time": "2026-12-28 22:30",
    "km": 197,
    "history": [
     [
@@ -609,13 +609,13 @@
     ],
     [
      "2026-12-28",
-     28.35
+     28.17
     ]
    ],
    "basis": "level",
    "zero": 557.6,
    "full": 563.35,
-   "level": 559.23
+   "level": 559.22
   },
   {
    "id": "vltava:Lučina",
@@ -624,7 +624,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 67.55,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 162,
    "history": [
     [
@@ -755,8 +755,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 23.17,
-   "time": "2026-12-28 22:20",
+   "pct": 23.12,
+   "time": "2026-12-28 22:30",
    "km": 100,
    "history": [
     [
@@ -785,13 +785,13 @@
     ],
     [
      "2026-12-28",
-     23.17
+     23.12
     ]
    ],
    "basis": "level",
    "zero": 329.6,
    "full": 353.6,
-   "level": 335.16
+   "level": 335.15
   },
   {
    "id": "vltava:Pilská (u Příbramě)",
@@ -844,7 +844,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 71.09,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": null,
    "history": [
     [
@@ -888,7 +888,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 75.19,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 167,
    "history": [
     [
@@ -976,7 +976,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 81.08,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 53,
    "history": [
     [
@@ -1019,8 +1019,8 @@
    "river": "Černá",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 40.0,
-   "time": "2026-12-28 22:00",
+   "pct": 40.58,
+   "time": "2026-12-28 22:30",
    "km": 189,
    "history": [
     [
@@ -1049,13 +1049,13 @@
     ],
     [
      "2026-12-28",
-     40.0
+     40.58
     ]
    ],
    "basis": "level",
    "zero": 579.81,
    "full": 583.26,
-   "level": 581.19
+   "level": 581.21
   },
   {
    "id": "vltava:Staviště",
@@ -1064,7 +1064,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 85.86,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 159,
    "history": [
     [
@@ -1108,7 +1108,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 77.31,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 165,
    "history": [
     [
@@ -1152,7 +1152,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 92.79,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 41,
    "history": [
     [
@@ -1195,8 +1195,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 38.89,
-   "time": "2026-12-28 22:20",
+   "pct": 38.33,
+   "time": "2026-12-28 22:30",
    "km": 42,
    "history": [
     [
@@ -1225,13 +1225,13 @@
     ],
     [
      "2026-12-28",
-     38.89
+     38.33
     ]
    ],
    "basis": "level",
    "zero": 215.8,
    "full": 219.4,
-   "level": 217.2
+   "level": 217.18
   },
   {
    "id": "vltava:Švihov (Želivka)",
@@ -1240,7 +1240,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 81.12,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": 85,
    "history": [
     [
@@ -1284,7 +1284,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 25.6,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:40",
    "km": 101,
    "history": [
     [
@@ -1327,8 +1327,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 36.0,
-   "time": "2026-12-28 22:20",
+   "pct": 35.0,
+   "time": "2026-12-28 22:30",
    "km": 29,
    "history": [
     [
@@ -1357,13 +1357,13 @@
     ],
     [
      "2026-12-28",
-     36.0
+     35.0
     ]
    ],
    "basis": "level",
    "zero": 199.1,
    "full": 200.1,
-   "level": 199.46
+   "level": 199.45
   },
   {
    "id": "vltava:Vřesník",
@@ -1372,7 +1372,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 32.74,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:40",
    "km": 99,
    "history": [
     [
@@ -1416,7 +1416,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 93.9,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:40",
    "km": 62,
    "history": [
     [
@@ -1460,7 +1460,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 70.44,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "km": null,
    "history": [
     [
@@ -1843,7 +1843,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 90.71,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "zero": 764.48,
    "full": 774.38,
    "level": 773.46,
@@ -1887,7 +1887,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 50.68,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "zero": 385.6,
    "full": 393.0,
    "level": 389.35,
@@ -1975,7 +1975,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 55.65,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "zero": 364.9,
    "full": 373.4,
    "level": 369.63,
@@ -2195,7 +2195,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 56.89,
-   "time": "2026-12-28 22:30",
+   "time": "2026-12-28 22:40",
    "zero": 383.95,
    "full": 393.53,
    "level": 389.4,
@@ -2239,7 +2239,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 78.95,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "zero": 499.85,
    "full": 512.25,
    "level": 509.64,
@@ -2283,7 +2283,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 36.26,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "zero": 309.31,
    "full": 324.81,
    "level": 314.93,
@@ -2371,7 +2371,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 63.27,
-   "time": "2026-12-28 22:20",
+   "time": "2026-12-28 22:30",
    "zero": 271.6,
    "full": 282.6,
    "level": 278.56,
@@ -3603,7 +3603,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 55.46,
-   "time": "2026-12-28 22:30",
+   "time": "2026-12-28 22:40",
    "basis": "level",
    "zero": 493.6,
    "full": 509.72,
@@ -4111,10 +4111,22 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnJKMXhJSklTTXFINGpkT0o0bUg0emxpUlBxLUVET2FvUWE2TGtyOVlyOFUwODZfaFBIX3dtQ3VRUl9KM3RtRC1zemFfeDJtdmx3MFRoMFRzbWYxOFV2X3R1M1V0ZHQtODhvQnEweUwzU1pJdDdKRk1QdVJIdy1ndURVRVFEYlUwbkZDelZDMWI1S2wzY3hCYVE2YmU2QWg0ZXdubDJyeUtCcUE3RWg3ZXZxWmNfSmc?oc=5"
   },
   {
-   "title": "Dům 3+kk s krytou terasou a panoramatickým výhledem na Lipenskou přehradu",
-   "site": "idnes.cz",
+   "title": "Zemědělci měli jednu z nejhorších sezon v historii. Situaci zhoršilo sucho i vysoké ceny",
+   "site": "irozhlas.cz",
    "date": "2026-12-28",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa1A0eHJzd01CTXItNnZQVHp5d3VOZm5BdUdxN0FxWVZIdzFvNnVKZnlrVzRFZHBfVEF4eS1taDZxeFZsUE1ZS1dCOFoxNy1meVZHSHhFdHVDSEhnTU9xWHZHSmRlY0dxWHdNb2JKOGtfMDBrbkVxaldrQUEwVXJDVVJoQnl3Z3FBUVFjUjNZTQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZG42SHUwbFEwc2U4aHRoRUN0VTJCWFl0UjZMTVAzSlBreG0tc1BHN2tNX2ZiWWEtZkFDbXU5bi1KeTg5X3RWNm9ZOTgxT0FlX0Z3R0h1RGcyZURpejFES2xpdTJBLTYwTzBFTDAzbDNCSktfeWNhQUVWOGlBUGZtYlhhSzJaWV83TlBVTUFIdHVvTEVpbHZGelUyRjlsWTd6TTE0RGdqcXFWM1NhZ28wSTROZXlOdmctNVhhb3ZXT0RGVWpVc0E?oc=5"
+  },
+  {
+   "title": "Při oteplování hrozí povodně i sucho",
+   "site": "idnes.cz",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yMi1BelY1OWxPaHNyYTQ5dWZGazR4bTZveGl0ekl5aTM2S2M5elg2UHdXWHN6VzlpUklVQXZVaHF1TzBnQVF5V3c2bWlmU0RkbnlIdnZ4Q2c1WUtJb0NiMmt6dlUzaDQ?oc=5"
+  },
+  {
+   "title": "Češi se nejvíc bojí migrace a terorismu. Obavy mají i ze sucha, ukázal průzkum",
+   "site": "idnes.cz",
+   "date": "2026-12-27",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfR05wdVNIMVdBU1lPV2k0dlFUVUdjdDBfZ2JGb1VRNm9wRDh0SmQ4bVNnQlNDV3FjQ1RybW1SZWx6UnFKcjlCamNMbkpLeHB6S0J1dDFMNVp3cEpFcHBDY2Q5VllqTmFoR0hQOGxTWGtLMzA?oc=5"
   },
   {
    "title": "Vyprahlé přehrady, zázrak Jílek i burcující Letná. Rok 2026 očima fotografů",
@@ -4123,22 +4135,22 @@
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORVJRem1VTzBlZTlzem1KWW1IUE1qcVB0RmZUcnByaGtpVnowYzM4N3JlR3FyaERwb1RBMmFhWkVtQ0EyT0xBcldNblpmQ0xfYnFDY0RkOHVoZEp2R0U2SWFLb282QmZ0MkZUSmM1Z1NDRUEwUnU1SzNCVm85Z0dvekMzYUpLUG9BdzM4TDZYY09pcWlqLXg4LWJvME42dmttamFXbU83Y0tBYTNlLWZWZ1dzQXBWckJNeHNLWks5WHFmOW9teWoxWTRpaFhYX3dpaGxPVTNocGF3UmtXQl96N2w2R20?oc=5"
   },
   {
-   "title": "Řidič kamionu prorazil nádrž o obrubník, vyteklo z ní 800 litrů nafty",
-   "site": "idnes.cz",
-   "date": "2026-12-26",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUl6V1h5TVZhdTlBN0RDMGhjbGgzR0xKVUJ4ZXNwekxYWXNmSmVfajJDV1BpQW15V3Izem5RMXluWklGVU5oQWFaMWxNQ0ZjOWFUWC1vQXhndGJzNWlfeDRQVV8zMmo0eVN3aWs1cHRpTFNLNkVnZzZYN3p6X242Zzc1WjZpdw?oc=5"
-  },
-  {
    "title": "Nechranická přehrada",
    "site": "irozhlas.cz",
    "date": "2026-12-26",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tM2FFTHJQWmdMVTQxck5BTDdWZDBKemtESUtMcnhJVllfX2l1aWhZM1dBSjBMRUFLSDJSSUFtTDY4Z2M4c2hmWnlGWmM0TTBfc3dnRXBRLXlIanVNbUxJaFQwSHQzUQ?oc=5"
   },
   {
-   "title": "V jablonecké přehradě našli mrtvého muže, policisté zjišťují jeho totožnost",
+   "title": "Bobři ukázali, jak na sucho. Z téměř bezcenného potoka udělali zásobárnu vody",
    "site": "idnes.cz",
-   "date": "2026-12-25",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1RlMUtCMFVJZWp4ME9DUlpFdm5FU25OSV9EaGpseWNfNTluZ2NtR3VTaW1MWTFCcVNKYkpmSE96Zl9ZNGVMUVFXMmdkQmJEVEJHdXFvcnZ4OXc3ZjQ0MjlhcHQ2S1dCNXVRRXZydDRHRVRKeEZnVzQzaDQ0OG9zM3RIenZLci1oMmR4OFg2SmppWnZyNWxuVEw0blJYYkEzbE5KTVZxUG1iV2FUSER3NmRMU0pDaDZYbWNJVWNOOA?oc=5"
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CekNQZi1VOW40WGtJSzlIZjNxb3pKVVVGN2MxekNPeWY5RXU5aEhZanNuc0RPV0F0cGlITjBjME5uVURuOGl3MzYyVU1udHFrU1pQRkxMcWxzUjFWSDZuZQ?oc=5"
+  },
+  {
+   "title": "KOMENTÁŘ: Až jednoho dne dojde dříví... Tunelování lesů je pozvánkou pro sucha i povodně",
+   "site": "lidovky.cz",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNllYQk9FQldNbzhNR1RjSTAzODIyVnk2ZU1Ub1R3NmZEcVg2bmdBMzItb2tpQS01dENqYzI3NHd6S2pBSktJV3NYdnotcDRlOXN3VWc4aHhNdTJCOXA0Y0FTMmM3WmJEaC1ib2Y0OHh3NC1SdE1sODRaZ09td0NRcDZlc01KSlpJOU44NEpTVTRxV2xZSE9mUmxPQmhJR01meXdTck01V1c2OWVITUpGbWVRdw?oc=5"
   },
   {
    "title": "Sucha i povodně. Zemi sužují od začátku milénia nevídané extrémy",
@@ -4153,6 +4165,18 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmplQWZ1Z3V4bEVPVkptekFKRG1HYU1BRFU4LUhZNlc4OTV5eG52X1JSaGxBaGlFZW9nYTUtMnFYMGNRenRTMnpXeXV0WEkxT3ZxVngzYUxRMWdpc1F2N2tjVS10R1o1aEhoblBZNU1laVpvd0dzMWNxWVZOY3gwTmZUWjltT3JwZG9sdzhreHJzdHZqbUY2NEZfSEhKVzhfYTZxVUF2STRabEYtdWRuQW1lMkNjNUI0QU0tQw?oc=5"
   },
   {
+   "title": "Oázy ve vyprahlém regionu. Hospodáři i obce se přizpůsobují suchu",
+   "site": "idnes.cz",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0TXFlaVJ1R0dVNlZnbktINWZfVm9wZGJLRGw4aDVpOC03bWFjQlR4MEhfZ0twM2EtM1UtdTIyU1J4X3h5UGtzWFp2UFdJMjdCNFowOWdWUmxCYXdKOVlrZG5aVGRmMXREUUtPWVJmVQ?oc=5"
+  },
+  {
+   "title": "Nové rybníky a mokřady. Boj se suchem podpoří osm miliard z eurodotací",
+   "site": "idnes.cz",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CSUd4WmY1YnhSMHd5VHR1Z2lwZlNVTXpnTGl6RnVnWWV3S1RHdmhmTUFIWDktcEtZSXdHR0hsUFIwRVNhTHRjR2xkQVUyeHhrc0ZqUmtyNW1pR0pTSHpXcjJkdnNuRUlGWkZwMnpaT0I0SWwxNXc?oc=5"
+  },
+  {
    "title": "VIDEA TÝDNE: Útok žraloka, zničení Kachovské přehrady a záběry z fronty",
    "site": "idnes.cz",
    "date": "2026-12-24",
@@ -4165,22 +4189,22 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yR2xsNjBhZ20zQ1AyV2RPeHFlTGU3TDFlRzhPa0E0T2ZUZzlFRFRJWnA5OGN0MDktcmNmSDZEcWlCUmpya1VHMlJuMkNtTEFrYzJaUEE5WDRCUXNHQlFlNEV4MWZicEg0aHhz?oc=5"
   },
   {
-   "title": "Až na dno Lipna. Román Jana Štiftera obsadil dělené šesté místo",
-   "site": "lidovky.cz",
-   "date": "2026-12-23",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcVdOTWduZ2NtaUpldWsxcEx0UTJZRzZWaDdYcDFRSE1wbHZseVp4RXZMVHVHa1FwLU1lOW9MR1gzRERmS29sWWdrVFJaSzdGLTFnR1NZVFhDVFNEd3kzTTdwMDdHMmxKd1dYX1J6RXVGTlJjNW1MTkpXeGhWV0Vtd0FzRFF4WG0xYTZNODhxZ3Fkc0g0SEtkY01hNDF4aDJXM3c?oc=5"
-  },
-  {
    "title": "Oprava přehrady za 80 milionů má město ochránit před povodní. Koupaliště se už do Brušperka nevrátí",
    "site": "irozhlas.cz",
    "date": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHF6Wnc5S1BIbWpKZjNMeC1aWkt6TlZycDJOSFV3TWlEUzN0UkxnZEZaTWxnXzdRNXdYS1dhQUJwRHBlWlVLQ0MyQThORTR1TkZleGthYW9HRnlxMFdlWDNmYXFpYUVtdEpaZEJlaGx1UzBRSGl0RWtZN1JiRXVZVk9vMnh4b3hEMzBSWHd1MTliSTlPdHprb3hzb0ZxWEFpVmZBVGtNMEtVYTRFWWpCd2hENW5TaFhmNWZNbDRqeDQzbFpxUW1tTlB5OXk?oc=5"
   },
   {
-   "title": "Odpočinek kousek od Vranovské přehrady. Prodej chalupy Dešov",
-   "site": "idnes.cz",
-   "date": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5adGRYS3JLTlRIRWJlTkRocGdwaVlmTFdLMnFpUE1ELUxCLXBKazFwV3ZsMlI2cHdTbzk3WEtDLWliYmttcjhGeUJvbXBsSzBybTJWZGpPUEhDOVI2emVzTGN0M1lhdzZFZ1Rmb1RVempfQzN0Z0ZmUjRJanNrNTg?oc=5"
+   "title": "Račí mor téměř vyhubil raky pod křižanovickou přehradou. Do Chrudimky se mohou vrátit z přítoků",
+   "site": "irozhlas.cz",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMWl3bURxd1JIRERSSHk4U3VXTkdhV28yYmotRnJtcjdial9tV1p5T1NSeVVWQ1k5bjFiZ1dUWEQxN0xMYWZiYW5OZ3Z6SG1Ra29xeDVHbjJMb3ktXy16ZWRfelN6dkEwLWMyRGRGNzhldTFWSkJlamZwOFpCZGdtVG5zWi1iRnhkUjFVU3laaEE3X25vR1N0eVhIUmNHa3hVeGVOY3J3MXBPOGlRcHpiOGtIZzBKeEJnamRUaGsya2FLbGt4NGhtWA?oc=5"
+  },
+  {
+   "title": "Diskuse: Až jednoho dne dojde dříví... Tunelování lesů je pozvánkou pro sucha i povodně | Názory",
+   "site": "lidovky.cz",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjdQRE9hQlZNdTR6TjQ0X2NVZlppZEpaZ3Y0VjFlYTQ5OXVDNGhiYVptUjFRMlRXYmdkbUVTZzdLbzJDRkJJUnFyYzB3eVRabHJUM202TnphWVRsRzVpY0c3QWVzRnJNclpTUnlxSnMwM1hral9odEl2aFFuUEtOSEJfbVJpTGpvQzdyQk11RndBYU0wSlRvWXBuNk5XUlc3bDFwS3oydVQySGNSVmMwWUhVYWZvQTJWOWJnVmh3?oc=5"
   },
   {
    "title": "Varovat před povodněmi v době sucha bylo těžké, přiznává šéf meteorologů",
@@ -4199,6 +4223,12 @@
    "site": "irozhlas.cz",
    "date": "2026-12-19",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UazgwNnZsamZORXBZbHE3TmgzVWhxd2Ezb3dUSFZfM09kUi1EbU50ZVh4dkpqSXMzUHQ0TVk4MWphOWZFU1RVZjRXc2labjFCUEtxNW53?oc=5"
+  },
+  {
+   "title": "Sucho zastavilo ranou migraci člověka z Afriky. Populace v Arábii po 14 000 letech zmizela",
+   "site": "novinky.cz",
+   "date": "2026-12-18",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVnIzdDBYWFQ4a010U2ZiOUhSVlNXUmF0eUNyMS1Sb09MbEZUczN2TTZtWng1eVQwc1FFNlltWDdGQk45c045dlNrZ0RTaWZadzgtU2RuUUFGMjg4MlY5RjdpQnhqWFpMeVJZZXYxS2pKaHJmLXA1Y3FZdDVNSDB1Y29pX0dxejJpSkgyUmd6R1dBWW5Rbmx5ZzJRSTNoVDNpRGs4d1ZSRUs2TExuYXA3a2I0NFhMY3lZWElwLU9TS2hlUEUxQ3RoMTNuQXFodnJnS2xzdVFR?oc=5"
   },
   {
    "title": "Po měsících sucha konečně hladina Vranovské přehrady pomalu stoupá, stále je ale naplněna pouze ze čtvrtiny",
@@ -4225,6 +4255,24 @@
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT01vX3ZIbDRDbVppVlpqMGlhT09XSzRBSWpOU2JyWjZQWXp0amR6dENQZFlWY0kydm9mZ3htODVKSmloXzBHbl9fbm1nRkRDT1lCMjJFbjNPbGRzWU5zMXFSU2dhYXFlTmFkZjV1QjgxbEZvUkNfZGFBa28zTDVFWFlXM0hjelBaUmFHdXdzQkcwajE0NHNvaFo1ZlJHRlNPb3h3SlByczloS25hLUxPWTl0eDJOU1RlM3FHeG5KTWU5QVhsTXRod0R0NG9aeUdhY0RacGNNRk1xZUpq?oc=5"
   },
   {
+   "title": "Za rostoucí počet poškozených borovic může sucho. V pardubickém lesoparku jich proto padne více než 150",
+   "site": "irozhlas.cz",
+   "date": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUNCVFltNThHT1c4alNhQ1BzWFQ5cjlsSjhZZ2lqb2tUSnRsangtVzNVNHJUYWdPbFcyUnd2VUR5d1ZxT2VFQUdMcEdnamszd0xFaF85bDFsNzdEeTczVW1JLW1Bc2lkMXZTUDNiYnRud1VFcmVoSVVqUWtwZjIyN2lOTE9oVW5td1lzS20tV0k2TW8yRmplV2l6eThpTEhBNTh4czh2ZWctdm8xUTlGT0diMjdweTdxTVdmaE1WaDJBSExfR3pNMw?oc=5"
+  },
+  {
+   "title": "V Číměři prohlubují studny. Nedostatek pitné vody trápí obyvatele Sedla už od léta",
+   "site": "irozhlas.cz",
+   "date": "2026-12-11",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMGFETl9ERjBNdDJCckM3TmFkVEhtVF9KdzJoM2ZUSWItbUFNS3ViOFNlLVQ1eXNKZHFkb0hFVkx1WGxOLXpEQTBDV3pzbURMUU5vT0d0bmdmS0lSVzVyd2RxTXJ4MWVXZm5QeXAzSUJYcmpSM3hxNnIwcjJvSXZrR0xpUGU3bXdEQ0ZlbHVCT29YcGZyZ2N6M3oxTE55bDhhNVhKcUVRTWVUQ0ZhV1IxTEZiYkZIOG1mZ3NTQnVZem41TlBkY2VN?oc=5"
+  },
+  {
+   "title": ",Sucho se projevuje méně, spíše hraje roli věk.’ Dělníci na Kroměřížsku kácejí stromy podél cest",
+   "site": "irozhlas.cz",
+   "date": "2026-12-10",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ0JfQXFrT0Zpa19tWTlqZEQzNWJrY2xJSmIwV2xYREFRNEdTcmYtUFZyUm9raGd3LWNkRUd4a3N0REUzUFZxMlBoVHNiM3NsTUJHS0tKazNXYWd6Vl9xTXFCcHVEQ2JZMlBGMEtDRzJkOWpJcnFvTmYyRFNablFYNUdVSHVWQ1duZ29HUXhBR2R5blNXU01PX0htZVVEYkExUGE3d3JXM29felZfaGp4OW42TERoNjYwOVNXUTJ4UHBHemdW?oc=5"
+  },
+  {
    "title": "Podzemní chodba jako první krok. Výstavba přehrady Nové Heřminovy se blíží",
    "site": "novinky.cz",
    "date": "2026-12-09",
@@ -4237,16 +4285,40 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUNaTkVXRFJuNzgxUlVNeGxVTGhyTUlCeWZYVVJJX0NtelJMTno2ZHZXY2FGZDZmRTZXNzR3V3JibVAxVXJuc2VZTjF5NlU2OHMydmVSME5IaGI3STJaRXJHbEZtMDZFQmZodUxHTm9BanRrNHViVzVaT1hsaHgtR3ktYlQ5eDRFNGx6UGlGc3lNQ0s0SGRqZlZuYUVIQXdpbGRFQ0lXb2JVSFlfTXZqNC1QR3k5RUJ0Zm9RQmZkTzRSWENYeEhJ?oc=5"
   },
   {
-   "title": "Zamrzlé hladiny lákají k bruslení nebo k procházkám. Hasiči a záchranáři před nimi ale varují",
+   "title": "O třetinu méně krmiva a nedostatek vody. Farmáři na Šumpersku musí před zimou snižovat stavy",
    "site": "irozhlas.cz",
    "date": "2026-12-09",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS0Rjd1ltMzhGdzU2UHJ0WjlSUzVUZ0FrSHpXNFc0ZktYbU43T3JPVGs1eHpVR3NjVjYtX002V3RScWJtcEVXVHJmTjlVb0ZGMFY5TU95RzRJd3VFLWZTdE10SHQwYVhqYVZvbXBkZWV6VWdXT0lldG5vYm5UeTlqaExwQ3VmY3RjeERHbkpxaEtvUllOUVRTYmxmbFBya0pHMldOUk50M1BhWkJneFZoYTZ5ZUpWYkc1ZGlBT0dDbncxbWpKOElz?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS1JLT1ByU043eGNmbGNCYm01QTdCV20yN2FKQkktR1VJanMwelgxdkZzN2poVHRubXBXZ3JJNTlzbXRJVUpKMUVJeUZMYlU1OFh6MWpraGNnbERwRDh3MlZrWmxtandNMEc5V0lvalhLM0c2SDRPT1JmMVV1U3JHQ1Nzb2VoTHNTZThYQ05peXZCcEtnV1VOb2pFaEgzSm5ZZGFiQ3lVMDdNSVp1UjBFNVptQWhlYmJTNlRvb0NLa0kxakItSlZLTzRR?oc=5"
   },
   {
-   "title": "Bruslaři po zrádném ledu uprostřed Lipna táhnou sáňky s dítětem. Neomluvitelná hloupost, říká záchranářka",
-   "site": "novinky.cz",
+   "title": "Nižší úroda a extrémní sucho. Za bramborový salát si Češi letos nejspíš připlatí",
+   "site": "irozhlas.cz",
    "date": "2026-12-07",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORy0tM0tnV1hiLW53QVNvd0g3b0JvS29xNU9NaDMtUDR6b2owTEtNTWl6eW5GZ25xNGtBUGt2WmZ4SjdVZ2lMRUlOcjhTOWFpZ09QbjhlVkR5Z0ZOR2xZRVBBNWNfdWZjbjM4UnQ2LVB1WEgzX1JCVmZBc2xEYlUzUFVaZEtqSmpoRU5oTDl1T3FHam5pV0VJMWo1dzRmdGU5aGpoLU1Lbmp4R3VabFgxdmFlTlA1cmFsVEliUTRUVG1hTUhZd2xzSGZXZ3ctWG5UQUJCenVDSUNsYWV3OXdwTVJ1cw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbGZIUXhNZjVZRXF2VkhOdERqQ2FORzdvSGdORlF4RS03bm41SmVWUnRzLV81TmVMZXB6YVB4QndCZlVtOUg3Rk50bWhSTnBZZ2g4cjRQQzRlSUFYMTNOSHAxSFpHaVdrN29menVlUjFNYWZyaktibXVjdGU0VzhqZk4tTHBuRTBtQ3hFSjBSZ2M1Wk1PTEFyeXdGeTNUZTZ4U1V3eThLR1dsbUlsQy1KTFVnd21RY3czRlo5eGNGc3Y4MllpdUR3?oc=5"
+  },
+  {
+   "title": "Rekordní teplo, mokro i sucho. Francie zažila rok plný extrémů",
+   "site": "novinky.cz",
+   "date": "2026-12-06",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdTlZR2QtUmVIQS1kTGdPZ1JldEFabzRyYnAweF83QWRJdGlScUJsSkx1Y2swWG9XQ00tNTJuSDllYlhtdzd3RmVqbkpLR0U3UWNlMS00WV9nMVJ6bUppUjdPVXN0dmlJR2l4OVc2SENDZVE2eHJpY3NTSzIwbmZWNi1HQlBBRFZtU2t4aDVoS1QwM0lGX0dIRXB1MWpVNFltUmpFWDdtME5GQQ?oc=5"
+  },
+  {
+   "title": "Arabistka Hrabalová: Sucho napomáhá radikalizaci. Teroristické skupiny nabízejí zoufalým lidem práci",
+   "site": "irozhlas.cz",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSE9QX0lLQUVDUzBnM3BXdkZPbEY3YllZT2Z5M2NPd1VkdGhKQTJxMndTdlZydVJKTDV3V0pJWWRhYVZud1BVMHpobDdxaDZpR1ZpU1ZEMVY1ZjZpbWdOdHVpbkViVnJmcTEtWlRfS0pWV0xJeDl6d3paZm80TmExc0kwVThMXzZrVk4xMGw5SzhPTG9BWmNUVGVpVkVvU0FpYVVVTkpLMkNSZ3BnTmplM2tMVlRDUVU3cWdEZUFsTXBUWS1kdVdn?oc=5"
+  },
+  {
+   "title": "Nedostatek vody v Borových Ladech. Důvodem je sucho a vysoká spotřeba během turistické sezony",
+   "site": "irozhlas.cz",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOUJPenpBbk9rOUJROWZiUHNKTkplSkUzV3hZb3kwQmptWGx5ZUZqQTAtQ3FjaU9QQzRBMWFjMlczMFNBUWJCLVhjbWdENVJXb205cTFBdldDdnlkdXYzdEVvYTBZS1hNTlRvYUpyWkdBeE5iSE53RlVTdVFyZFo0Ym5QeFVHaTlSWHBDd3p6MjllT1BSU3NSNFVKclJGQkxmOHBYWVVYYXRCdmFZS2hsRUlfMW5LYXE2QXp0b2xVZw?oc=5"
+  },
+  {
+   "title": "‚Internet pro stromy.‘ V Plzni testují vysazování stromů s půdní biovakcínou, pomůže přečkat sucho",
+   "site": "irozhlas.cz",
+   "date": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN2NSNDZtajZIS3BORW83WlNmb21fUkQ5bnU3WEtNamhMODZfRFdrMzQ0eVhSMkNPcGNwMkRpYURqQ3BwZlJEVS1hRFhIekxxVkltN0p5SGppcnFiMWdQTHp1WnFoTEdVdHFTZURJWHE1dXlNbnFYbE1jNG1VSGhpQklvUkZPOFdkUmNNWi1HOG1MU1BwX1ljRVdPZ190UkhUay1VdUJfUEdYZlYzZHFSejR6T3pnbGFFa29yQnYwdm96eDZGTE1KekFrRUQ?oc=5"
   },
   {
    "title": "Hladina Vranovské přehrady dál klesá. Vodohospodáři ještě snížili odtok, stačit to rozhodně nebude",
@@ -4261,10 +4333,28 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTM4dGJaX0pXUWpZZnN3Z2s1WXVvZFkwZkdfNHBNWGJZUWtFVUZxYkJxYVdIM2pQZUNiUlNWbFJ1WVpPZUJXSjYtTHE3RkJhOUJUNFhDc2I5WUl5Z1Q0SmJNMmY3TVROVHFBdkZUYUZ0S2tJZ3dUdTcyWm9xdWlmdVlfUmFxNnktbEJVVlFLZURrNG45MUlnVkUzeEhqckpub0Q1WFcwNGlZa2U5YUZZMk4tVkFvS0VUblRrcXM5aGl5dw?oc=5"
   },
   {
+   "title": "V Mikulášovicích chybí voda ve studních. Není to poprvé, co na Děčínsku trápí obyvatele nedostatek vody",
+   "site": "irozhlas.cz",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ295LTRTSnZjTENQNkFQT21JdER6d1NSLXFySS1wOXNQWGU0TzdfNjRWVjlYSFNwQVBSVmg3SWIySkZrdG9WeHRPNkFlUTBZNWtwZHVWVW05SV9mMXBiMV9mNk9QOWFkY2NMeTY2OFV1WmttdUMyenRZdDY3VWxXbTdKZmxQRF84N3ZhUjBhQzdlcXRkazBHVGpoaU1ZQU1zSDg3OS14cVpBUzJWb1VmVnNPQ1lNLVFjcnFHWEFETVJPUQ?oc=5"
+  },
+  {
    "title": "Hladina nádrže Římov stoupla o 13 centimetrů",
    "site": "novinky.cz",
    "date": "2026-11-30",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkdNQ29HVVRBMjR1U2VVVFpUWFJJYkl0X0VUTDI5bVZ2NjgxZXJMdS1TSzZTbXJXVUpzVWl3aGJmZWE3aUh2ZWFtR3BwNFV3NGpCWEVXaURoa3M5TGgxZWhxY2drS19mVlNNUEJCYjZlTzc4OHFfVmV3akxRSzNHZG9GMXlEUHdXZ0lLQ0lhTnVKbVVIY3UzY1QzVERZUXQ4MFluZFRLdmJrdFhBMl9ad2NQZ3dzSm1nenR2NzVWdzd2N0lrRk00T1g3TmQzckhVb0l2RlFmeGRYdG1yWFdmRUZ4Nm8?oc=5"
+  },
+  {
+   "title": "Sucho se podepsalo i na plantážích vánočních stromků. Ubývá těch kvalitních a lidé si připlatí",
+   "site": "irozhlas.cz",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcEs4SzFUNmo5Y1hFWl9fRzRNTjd1RDFqX0RGS3V2c3BVaDVrMFRfeUpwWGNmVVM5RHFOVkd2eU1vdG5QZG1iTlVwQ3lsQWlub1VTT3BDczA4TkdrQXFtWGRFaEFfeFNBY25aRGZmdUpJUUJfVUQwbkFVZG51b1N4bUw4RnRqbkg3ZmUwcjlSblJaMkxPZ3FVQ0hyZ0dLd2NLYU1EYWZxQWVTU3FUM1RHZFpWU2VqYmpoSTRHNFMyd2xqUE4xTEY2UjJKMHNHMUdGOWZhUnRoMA?oc=5"
+  },
+  {
+   "title": "Výlovy na západě Čech komplikuje nedostatek vody. Letos je podle pamětníků situace nejhorší ze všech",
+   "site": "irozhlas.cz",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPT25HQm0xQ0tmaFd2YVZUV1Blb1NheUZqQ1dTTTRTRFlIam5PLUNFVTNxUEZlcWg0Sm5UcDVPLUhfbUdMMjZmeVF4aV9FT3NTMGNfUDY5eE5CQnpEcVlUS3UzUmg1SHFtbG1iNGh3c1hHU1ZmSHg1ZWNiTmlRLUszX1dYcy04RndNQ2JaNUs3NHhDcXNOX0JQNWdxcm05OW1DaDk5UC1CU2JvVUt2Q1daY3NtS1JLSGNDdmxqaWNsbEs2RVJPOHJoRXR3Yw?oc=5"
   },
   {
    "title": "Vodní nádrž Buč v Komárově na Karlovarsku prošla obnovou za 3 miliony. Lesy ČR opravily hráz",
@@ -4280,7 +4370,7 @@
   }
  ],
  "errors": [
-  "Povodí Moravy: v tabulce nebyla rozpoznána žádná nádrž"
+  "Povodí Moravy: v tabulce nebyla rozpoznána žádná nádrž (odpověď: Povodí Moravy - Stavy nádrží Stavy a průtoky | Nádrže | Srážky | Jakost Poslední aktualizace stránek 28.12.2026 22:42 --- Nádrž (nádrž - tok) --- VD B)"
  ],
  "origin": "Slezská 13, Praha 2",
  "kmTried": "2 2026-12-28"
