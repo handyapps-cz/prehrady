@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 09:52",
+ "updated": "2026-12-28 09:56",
  "reservoirs": [
   {
    "id": "vltava:České Údolí",
@@ -7,29 +7,37 @@
    "river": "Radbuza",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 94.52,
-   "time": "2026-12-27 10:00",
+   "pct": 93.65,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      94.52
+    ],
+    [
+     "2026-12-28",
+     93.65
     ]
    ]
   },
   {
    "id": "vltava:Dráteník",
    "name": "Dráteník",
-   "river": "Červený potok",
+   "river": "Červený potok (BE)",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 100,
-   "time": "2026-12-27 10:00",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      100
+    ],
+    [
+     "2026-12-28",
+     100.0
     ]
    ]
   },
@@ -39,13 +47,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 85.27,
-   "time": "2026-12-27 10:00",
+   "pct": 85.98,
+   "time": "2026-12-28 09:00",
    "km": 140,
    "history": [
     [
      "2026-12-27",
      85.27
+    ],
+    [
+     "2026-12-28",
+     85.98
     ]
    ]
   },
@@ -55,13 +67,17 @@
    "river": "Mže",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 60.45,
-   "time": "2026-12-27 10:00",
+   "pct": 61.68,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      60.45
+    ],
+    [
+     "2026-12-28",
+     61.68
     ]
    ]
   },
@@ -71,29 +87,37 @@
    "river": "Stropnice",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 96.21,
-   "time": "2026-12-27 10:00",
+   "pct": 94.29,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      96.21
+    ],
+    [
+     "2026-12-28",
+     94.29
     ]
    ]
   },
   {
    "id": "vltava:Husinec",
    "name": "Husinec",
-   "river": "Blanice",
+   "river": "Blanice (PI)",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 93.95,
-   "time": "2026-12-27 10:00",
+   "pct": 97.13,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      93.95
+    ],
+    [
+     "2026-12-28",
+     97.13
     ]
    ]
   },
@@ -103,13 +127,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 54.06,
-   "time": "2026-12-27 10:00",
+   "pct": 45.43,
+   "time": "2026-12-28 09:00",
    "km": 72,
    "history": [
     [
      "2026-12-27",
      54.06
+    ],
+    [
+     "2026-12-28",
+     45.43
     ]
    ]
   },
@@ -119,13 +147,17 @@
    "river": "Studenský potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 81.65,
-   "time": "2026-12-27 10:00",
+   "pct": 83.22,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      81.65
+    ],
+    [
+     "2026-12-28",
+     83.22
     ]
    ]
   },
@@ -135,13 +167,17 @@
    "river": "Klabava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 96.61,
-   "time": "2026-12-27 10:00",
+   "pct": 56.04,
+   "time": "2026-12-28 09:00",
    "km": 84,
    "history": [
     [
      "2026-12-27",
      96.61
+    ],
+    [
+     "2026-12-28",
+     56.04
     ]
    ]
   },
@@ -151,13 +187,17 @@
    "river": "Klíčava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 86.33,
-   "time": "2026-12-27 10:00",
+   "pct": 86.43,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      86.33
+    ],
+    [
+     "2026-12-28",
+     86.43
     ]
    ]
   },
@@ -167,13 +207,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 77.35,
-   "time": "2026-12-27 10:00",
+   "pct": 77.55,
+   "time": "2026-12-28 09:00",
    "km": 131,
    "history": [
     [
      "2026-12-27",
      77.35
+    ],
+    [
+     "2026-12-28",
+     77.55
     ]
    ]
   },
@@ -183,13 +227,17 @@
    "river": "Litavka",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 88.59,
-   "time": "2026-12-27 10:00",
+   "pct": 89.98,
+   "time": "2026-12-28 09:00",
    "km": 84,
    "history": [
     [
      "2026-12-27",
      88.59
+    ],
+    [
+     "2026-12-28",
+     89.98
     ]
    ]
   },
@@ -199,13 +247,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 50.03,
-   "time": "2026-12-27 10:00",
+   "pct": 50.88,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      50.03
+    ],
+    [
+     "2026-12-28",
+     50.88
     ]
    ]
   },
@@ -215,13 +267,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 43.51,
-   "time": "2026-12-27 10:00",
+   "pct": 19.5,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      43.51
+    ],
+    [
+     "2026-12-28",
+     19.5
     ]
    ]
   },
@@ -231,13 +287,17 @@
    "river": "Mže",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 78.43,
-   "time": "2026-12-27 10:00",
+   "pct": 77.94,
+   "time": "2026-12-28 09:00",
    "km": 162,
    "history": [
     [
      "2026-12-27",
      78.43
+    ],
+    [
+     "2026-12-28",
+     77.94
     ]
    ]
   },
@@ -247,13 +307,17 @@
    "river": "Úhlava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 77.56,
-   "time": "2026-12-27 10:00",
+   "pct": 78.57,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      77.56
+    ],
+    [
+     "2026-12-28",
+     78.57
     ]
    ]
   },
@@ -263,13 +327,17 @@
    "river": "Obecnický potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 84.6,
-   "time": "2026-12-27 10:00",
+   "pct": 84.63,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      84.6
+    ],
+    [
+     "2026-12-28",
+     84.63
     ]
    ]
   },
@@ -279,13 +347,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 20.69,
-   "time": "2026-12-27 10:00",
+   "pct": 21.61,
+   "time": "2026-12-28 09:00",
    "km": 75,
    "history": [
     [
      "2026-12-27",
      20.69
+    ],
+    [
+     "2026-12-28",
+     21.61
     ]
    ]
   },
@@ -295,13 +367,17 @@
    "river": "Pilský potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 79.08,
-   "time": "2026-12-27 10:00",
+   "pct": 79.98,
+   "time": "2026-12-28 09:00",
    "km": 68,
    "history": [
     [
      "2026-12-27",
      79.08
+    ],
+    [
+     "2026-12-28",
+     79.98
     ]
    ]
   },
@@ -311,13 +387,17 @@
    "river": "Sázava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 67.79,
-   "time": "2026-12-27 10:00",
+   "pct": 68.2,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      67.79
+    ],
+    [
+     "2026-12-28",
+     68.2
     ]
    ]
   },
@@ -327,13 +407,17 @@
    "river": "Malše",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 60.45,
-   "time": "2026-12-27 10:00",
+   "pct": 61.81,
+   "time": "2026-12-28 09:00",
    "km": 167,
    "history": [
     [
      "2026-12-27",
      60.45
+    ],
+    [
+     "2026-12-28",
+     61.81
     ]
    ]
   },
@@ -343,13 +427,17 @@
    "river": "Želivka",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 85.59,
-   "time": "2026-12-27 10:00",
+   "pct": 86.64,
+   "time": "2026-12-28 09:00",
    "km": 105,
    "history": [
     [
      "2026-12-27",
      85.59
+    ],
+    [
+     "2026-12-28",
+     86.64
     ]
    ]
   },
@@ -359,13 +447,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 72.42,
-   "time": "2026-12-27 10:00",
+   "pct": 73.43,
+   "time": "2026-12-28 09:00",
    "km": 53,
    "history": [
     [
      "2026-12-27",
      72.42
+    ],
+    [
+     "2026-12-28",
+     73.43
     ]
    ]
   },
@@ -375,13 +467,17 @@
    "river": "Černá",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 79.68,
-   "time": "2026-12-27 10:00",
+   "pct": 63.43,
+   "time": "2026-12-28 09:00",
    "km": 191,
    "history": [
     [
      "2026-12-27",
      79.68
+    ],
+    [
+     "2026-12-28",
+     63.43
     ]
    ]
   },
@@ -391,13 +487,17 @@
    "river": "Staviště",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 95.91,
-   "time": "2026-12-27 10:00",
+   "pct": 97.6,
+   "time": "2026-12-28 08:00",
    "km": 161,
    "history": [
     [
      "2026-12-27",
      95.91
+    ],
+    [
+     "2026-12-28",
+     97.6
     ]
    ]
   },
@@ -407,13 +507,17 @@
    "river": "Stržský potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 98.9,
-   "time": "2026-12-27 10:00",
+   "pct": 98.42,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      98.9
+    ],
+    [
+     "2026-12-28",
+     98.42
     ]
    ]
   },
@@ -423,13 +527,17 @@
    "river": "Suchomastský potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 99.98,
-   "time": "2026-12-27 10:00",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      99.98
+    ],
+    [
+     "2026-12-28",
+     100.0
     ]
    ]
   },
@@ -439,13 +547,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 70.87,
-   "time": "2026-12-27 10:00",
+   "pct": 56.24,
+   "time": "2026-12-28 09:00",
    "km": 33,
    "history": [
     [
      "2026-12-27",
      70.87
+    ],
+    [
+     "2026-12-28",
+     56.24
     ]
    ]
   },
@@ -455,13 +567,17 @@
    "river": "Želivka",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 77.73,
-   "time": "2026-12-27 10:00",
+   "pct": 77.77,
+   "time": "2026-12-28 09:00",
    "km": 73,
    "history": [
     [
      "2026-12-27",
      77.73
+    ],
+    [
+     "2026-12-28",
+     77.77
     ]
    ]
   },
@@ -471,13 +587,17 @@
    "river": "Trnava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 86.77,
-   "time": "2026-12-27 10:00",
+   "pct": 86.47,
+   "time": "2026-12-28 09:00",
    "km": 100,
    "history": [
     [
      "2026-12-27",
      86.77
+    ],
+    [
+     "2026-12-28",
+     86.47
     ]
    ]
   },
@@ -487,13 +607,17 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 30.61,
-   "time": "2026-12-27 10:00",
+   "pct": 32.43,
+   "time": "2026-12-28 09:00",
    "km": 21,
    "history": [
     [
      "2026-12-27",
      30.61
+    ],
+    [
+     "2026-12-28",
+     32.43
     ]
    ]
   },
@@ -503,29 +627,37 @@
    "river": "Želivka",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 97.15,
-   "time": "2026-12-27 10:00",
+   "pct": 93.85,
+   "time": "2026-12-28 09:00",
    "km": 101,
    "history": [
     [
      "2026-12-27",
      97.15
+    ],
+    [
+     "2026-12-28",
+     93.85
     ]
    ]
   },
   {
    "id": "vltava:Záskalská",
    "name": "Záskalská",
-   "river": "Červený potok",
+   "river": "Červený potok (BE)",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 100,
-   "time": "2026-12-27 10:00",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      100
+    ],
+    [
+     "2026-12-28",
+     100.0
     ]
    ]
   },
@@ -535,13 +667,17 @@
    "river": "Studenský potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 88.39,
-   "time": "2026-12-27 10:00",
+   "pct": 88.03,
+   "time": "2026-12-28 09:00",
    "km": null,
    "history": [
     [
      "2026-12-27",
      88.39
+    ],
+    [
+     "2026-12-28",
+     88.03
     ]
    ]
   },
@@ -679,15 +815,15 @@
    "history": [
     [
      "2026-12-28",
-     94.98
+     94.99
     ]
    ],
    "name": "Fojtka",
    "river": "Fojtka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 94.98,
-   "time": "2026-12-28 09:30"
+   "pct": 94.99,
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "labe:Hamry",
@@ -703,7 +839,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 89.79,
-   "time": "2026-12-28 09:40"
+   "time": "2026-12-28 09:50"
   },
   {
    "id": "labe:Harcov",
@@ -711,15 +847,15 @@
    "history": [
     [
      "2026-12-28",
-     77.59
+     77.62
     ]
    ],
    "name": "Harcov",
    "river": "Harcovský potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 77.59,
-   "time": "2026-12-28 09:30"
+   "pct": 77.62,
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "labe:Josefův Důl",
@@ -735,7 +871,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 91.38,
-   "time": "2026-12-28 09:30"
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "labe:Křižanovice",
@@ -743,15 +879,15 @@
    "history": [
     [
      "2026-12-28",
-     83.18
+     83.28
     ]
    ],
    "name": "Křižanovice",
    "river": "Chrudimka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 83.18,
-   "time": "2026-12-28 09:30"
+   "pct": 83.28,
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "labe:Labská",
@@ -767,7 +903,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 100.0,
-   "time": "2026-12-28 09:30"
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "labe:Les Království",
@@ -791,15 +927,15 @@
    "history": [
     [
      "2026-12-28",
-     99.15
+     99.13
     ]
    ],
    "name": "Mlýnice",
    "river": "Albrechtický potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 99.15,
-   "time": "2026-12-28 09:40"
+   "pct": 99.13,
+   "time": "2026-12-28 09:50"
   },
   {
    "id": "labe:Mšeno",
@@ -831,7 +967,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 100.0,
-   "time": "2026-12-28 09:30"
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "labe:Pastviny",
@@ -839,15 +975,15 @@
    "history": [
     [
      "2026-12-28",
-     82.54
+     82.52
     ]
    ],
    "name": "Pastviny",
    "river": "Divoká Orlice",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 82.54,
-   "time": "2026-12-28 09:40"
+   "pct": 82.52,
+   "time": "2026-12-28 09:50"
   },
   {
    "id": "labe:Rozkoš",
@@ -871,15 +1007,15 @@
    "history": [
     [
      "2026-12-28",
-     78.52
+     78.54
     ]
    ],
    "name": "Seč",
    "river": "Chrudimka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 78.52,
-   "time": "2026-12-28 09:30"
+   "pct": 78.54,
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "labe:Souš",
@@ -903,15 +1039,15 @@
    "history": [
     [
      "2026-12-28",
-     73.92
+     73.94
     ]
    ],
    "name": "Vrchlice",
    "river": "Vrchlice",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 73.92,
-   "time": "2026-12-28 09:30"
+   "pct": 73.94,
+   "time": "2026-12-28 09:40"
   },
   {
    "id": "ohre:Blatno F-M",
@@ -1463,7 +1599,6 @@
   }
  ],
  "errors": [
-  "Povodí Vltavy: HTTPSConnectionPool(host='www.pvl.cz', port=443): Max retries exceeded with url: /portal/nadrze/cz/pc/Objemy.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-  "Povodí Moravy: HTTPSConnectionPool(host='sap.pmo.cz', port=443): Max retries exceeded with url: /portal/Nadrze/cz/pc/Objemy.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='sap.pmo.cz', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+  "Povodí Moravy: HTTPConnectionPool(host='sap.pmo.cz', port=80): Max retries exceeded with url: /portal/Nadrze/cz/pc/Objemy.aspx (Caused by NewConnectionError(\"HTTPConnection(host='sap.pmo.cz', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))"
  ]
 }
