@@ -1,7 +1,8 @@
 """Stáhne stavy nádrží z pěti povodí, zprávy a vzdálenosti a zapíše data.json."""
-import json, re, time, datetime as dt, email.utils, urllib.parse
+import json, re, ssl, subprocess, tempfile, time, datetime as dt, email.utils, urllib.parse
 from pathlib import Path
 from zoneinfo import ZoneInfo
+import certifi
 import requests
 from bs4 import BeautifulSoup
 
@@ -19,8 +20,44 @@ DATE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})(?:\s+(\d{1,2}):(\d{2}))?")
 SITES = ["idnes.cz", "novinky.cz", "irozhlas.cz", "lidovky.cz"]
 TOPIC = re.compile(r"přehrad|nádrž|hladin|such[oa]\b|zásob\w* vody|lipn|orlík|vranov|slap", re.I)
 
+def openssl(*args, data=None):
+    return subprocess.run(["openssl", *args], input=data, capture_output=True, check=True, timeout=30).stdout
+
+def full_chain(host):
+    """Některé servery neposílají mezilehlý certifikát. Stáhne ho z adresy uvedené v certifikátu
+    a použije jen tehdy, když ho podepsala důvěryhodná autorita. Ověřování zůstává zapnuté."""
+    cert = ssl.get_server_certificate((host, 443), timeout=30).encode()
+    found = []
+    with tempfile.NamedTemporaryFile(delete=False) as chain:
+        for _ in range(3):
+            text = openssl("x509", "-noout", "-text", data=cert).decode(errors="ignore")
+            m = re.search(r"CA Issuers - URI:(http\S+)", text)
+            if not m:
+                break
+            raw = requests.get(m[1], headers=UA, timeout=30).content
+            cert = raw if b"BEGIN CERT" in raw else openssl("x509", "-inform", "DER", data=raw)
+            found.append(cert)
+            chain.write(cert)
+            chain.flush()
+            ok = subprocess.run(["openssl", "verify", "-CAfile", certifi.where(), "-untrusted", chain.name],
+                                input=cert, capture_output=True, timeout=30).returncode == 0
+            if ok:
+                with tempfile.NamedTemporaryFile(delete=False) as bundle:
+                    bundle.write(Path(certifi.where()).read_bytes() + b"\n" + b"".join(found))
+                return bundle.name
+    raise ValueError(f"nelze ověřit certifikát serveru {host}")
+
+BUNDLES = {}
+
 def get(url, **kw):
-    r = requests.get(url, headers=UA, timeout=40, **kw)
+    host = urllib.parse.urlsplit(url).hostname
+    try:
+        r = requests.get(url, headers=UA, timeout=40, verify=BUNDLES.get(host, True), **kw)
+    except requests.exceptions.SSLError:
+        if host in BUNDLES:
+            raise
+        BUNDLES[host] = full_chain(host)
+        return get(url, **kw)
     r.raise_for_status()
     return r
 
@@ -62,7 +99,14 @@ def update_reservoirs(data):
     known = {r["id"]: r for r in data["reservoirs"]}
     for key, source, region, url in SOURCES:
         try:
-            rows = parse_volumes(get(url).text)
+            try:
+                page = get(url)
+            except requests.exceptions.ConnectionError:
+                if key != "morava":
+                    raise
+                url = url.replace("https://", "http://")  # server Moravy odmítl HTTPS
+                page = get(url)
+            rows = parse_volumes(page.text)
             if not rows:
                 raise ValueError("v tabulce nebyla rozpoznána žádná nádrž")
         except Exception as e:
