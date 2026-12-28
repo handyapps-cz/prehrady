@@ -101,7 +101,8 @@ PROXY_FILE = FILE.parent / "morava.txt"
 
 def parse_detail(html):
     """Ze stránky Mereni vrátí (kóta 0 %, kóta 100 %, {den: (čas, hladina)})."""
-    soup = BeautifulSoup(html, "html.parser")
+    # lxml: vestavěný html.parser stránku povodí rozebere špatně a tabulku s hladinami ztratí
+    soup = BeautifulSoup(html, "lxml")
     text = " ".join(soup.get_text(" ").split())
     limits = []
     for label in (ZERO_LABEL, FULL_LABEL):
@@ -209,24 +210,67 @@ def nominatim(query):
     return get("https://nominatim.openstreetmap.org/search",
                params={"q": query, "format": "jsonv2", "countrycodes": "cz", "limit": 5}).json()
 
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+ALIASES = {  # nádrže, které mapy vedou pod jiným jménem
+    "Nové Mlýny - Horní nádrž": ["Mušovská"],
+    "Nové Mlýny - Střední nádrž": ["Věstonická"],
+    "Nové Mlýny - Dolní nádrž": ["Novomlýnská"],
+}
+KM_METHOD = "2"  # po změně hledání zvýšit, chybějící vzdálenosti se pak zkusí hned znovu
+
 def water_areas():
     query = ('[out:json][timeout:90];area["ISO3166-1"="CZ"][admin_level=2]->.c;'
              '(wr["water"="reservoir"]["name"](area.c);wr["natural"="water"]["name"~"nádrž|přehrad",i](area.c););out tags bb;')
-    r = requests.post("https://overpass-api.de/api/interpreter", data={"data": query}, headers=UA, timeout=120)
-    r.raise_for_status()
-    return r.json()["elements"]
+    for i, server in enumerate(OVERPASS):
+        try:
+            r = requests.post(server, data={"data": query}, headers=UA, timeout=120)
+            r.raise_for_status()
+            return r.json()["elements"]
+        except Exception:
+            if i == len(OVERPASS) - 1:
+                raise
+
+def variants(name):
+    """Jméno z tabulky povodí bez přípisků, které v mapách nejsou („F-M“, „- přepočítaná“, „I“)."""
+    clean = re.sub(r"\s*(\(.*?\)|- přepočítaná|F-M)\s*$", "", name)
+    clean = re.sub(r"\s+(\d+|I{1,3})$", "", clean)
+    return ALIASES.get(name, []) + [clean]
+
+def name_pattern(name):
+    """Jméno jako celé slovo, i v přídavném tvaru (Vranov → Vranovská)."""
+    return re.compile(rf"(?<!\w){re.escape(name)}(?:(?:ov|eck|ick)?[sc]?k[áé])?(?!\w)", re.I)
+
+def wikipedia(name):
+    """Souřadnice z článku české Wikipedie o nádrži."""
+    time.sleep(0.5)
+    pages = get("https://cs.wikipedia.org/w/api.php", params={
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{name} nádrž přehrada",
+        "gsrlimit": 10, "prop": "coordinates", "colimit": "max"}).json().get("query", {}).get("pages", {})
+    for page in sorted(pages.values(), key=lambda p: p.get("index", 99)):
+        title = page.get("title", "")
+        if "coordinates" in page and name_pattern(name).search(title) and re.search("nádrž|přehrad|rybník", title, re.I):
+            c = page["coordinates"][0]
+            return c["lat"], c["lon"]
+    return None
 
 def center(r, areas):
-    """Střed vodní plochy (šířka, délka); při více shodách vyhraje největší."""
-    name = re.sub(r"\s*(\(.*\)|\d+)$", "", r["name"])
-    pattern = re.compile(rf"(?<!\w){re.escape(name)}(?!\w)", re.I)
-    hits = [a["bounds"] for a in areas if "bounds" in a and pattern.search(a["tags"]["name"])]
-    if hits:
-        b = max(hits, key=lambda b: (b["maxlat"] - b["minlat"]) * (b["maxlon"] - b["minlon"]))
-        return (b["minlat"] + b["maxlat"]) / 2, (b["minlon"] + b["maxlon"]) / 2
-    for h in nominatim(f"vodní nádrž {name}"):
-        if h.get("category") in ("water", "natural", "waterway", "landuse"):
-            return float(h["lat"]), float(h["lon"])
+    """Střed vodní plochy (šířka, délka). Postupně zkusí obrysy z OpenStreetMap, vyhledávač
+    Nominatim a českou Wikipedii."""
+    names = variants(r["name"])
+    for name in names:
+        hits = [a["bounds"] for a in areas if "bounds" in a and name_pattern(name).search(a["tags"]["name"])]
+        if hits:  # při více shodách vyhraje největší plocha
+            b = max(hits, key=lambda b: (b["maxlat"] - b["minlat"]) * (b["maxlon"] - b["minlon"]))
+            return (b["minlat"] + b["maxlat"]) / 2, (b["minlon"] + b["maxlon"]) / 2
+    for name in names:
+        for query in (f"vodní nádrž {name}", f"přehrada {name}"):
+            for h in nominatim(query):
+                if h.get("category") in ("water", "natural", "waterway", "landuse"):
+                    return float(h["lat"]), float(h["lon"])
+    for name in names:
+        point = wikipedia(name)
+        if point:
+            return point
     return None
 
 def update_distances(data):
@@ -236,7 +280,8 @@ def update_distances(data):
             r["km"] = None
         data["origin"] = ORIGIN
     missing = [r for r in data["reservoirs"] if r.get("km") is None]
-    if not missing or data.get("kmTried") == NOW.date().isoformat():
+    tried = f"{KM_METHOD} {NOW.date().isoformat()}"
+    if not missing or data.get("kmTried") == tried:
         return
     try:
         start = nominatim(ORIGIN)[0]
@@ -246,7 +291,7 @@ def update_distances(data):
     try:
         areas = water_areas()
     except Exception as e:
-        print("overpass", e)
+        data["errors"].append(f"Vzdálenosti, obrysy nádrží (Overpass): {e}")
         areas = []
     failed = 0
     for r in missing:
@@ -265,7 +310,7 @@ def update_distances(data):
     if failed:
         data["errors"].append(f"Vzdálenost se nepodařilo spočítat u {failed} nádrží")
     else:
-        data["kmTried"] = NOW.date().isoformat()
+        data["kmTried"] = tried
 
 if __name__ == "__main__":
     data = json.loads(FILE.read_text(encoding="utf-8"))
