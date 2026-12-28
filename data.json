@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 09:00",
+ "updated": "2026-12-28 09:51",
  "reservoirs": [
   {
    "id": "vltava:České Údolí",
@@ -41,7 +41,7 @@
    "source": "Povodí Vltavy",
    "pct": 85.27,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 140,
    "history": [
     [
      "2026-12-27",
@@ -105,7 +105,7 @@
    "source": "Povodí Vltavy",
    "pct": 54.06,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 72,
    "history": [
     [
      "2026-12-27",
@@ -137,7 +137,7 @@
    "source": "Povodí Vltavy",
    "pct": 96.61,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 84,
    "history": [
     [
      "2026-12-27",
@@ -169,7 +169,7 @@
    "source": "Povodí Vltavy",
    "pct": 77.35,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 131,
    "history": [
     [
      "2026-12-27",
@@ -185,7 +185,7 @@
    "source": "Povodí Vltavy",
    "pct": 88.59,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 84,
    "history": [
     [
      "2026-12-27",
@@ -233,7 +233,7 @@
    "source": "Povodí Vltavy",
    "pct": 78.43,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 162,
    "history": [
     [
      "2026-12-27",
@@ -281,7 +281,7 @@
    "source": "Povodí Vltavy",
    "pct": 20.69,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 75,
    "history": [
     [
      "2026-12-27",
@@ -297,7 +297,7 @@
    "source": "Povodí Vltavy",
    "pct": 79.08,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 68,
    "history": [
     [
      "2026-12-27",
@@ -329,7 +329,7 @@
    "source": "Povodí Vltavy",
    "pct": 60.45,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 167,
    "history": [
     [
      "2026-12-27",
@@ -345,7 +345,7 @@
    "source": "Povodí Vltavy",
    "pct": 85.59,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 105,
    "history": [
     [
      "2026-12-27",
@@ -361,7 +361,7 @@
    "source": "Povodí Vltavy",
    "pct": 72.42,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 53,
    "history": [
     [
      "2026-12-27",
@@ -377,7 +377,7 @@
    "source": "Povodí Vltavy",
    "pct": 79.68,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 191,
    "history": [
     [
      "2026-12-27",
@@ -393,7 +393,7 @@
    "source": "Povodí Vltavy",
    "pct": 95.91,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 161,
    "history": [
     [
      "2026-12-27",
@@ -441,7 +441,7 @@
    "source": "Povodí Vltavy",
    "pct": 70.87,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 33,
    "history": [
     [
      "2026-12-27",
@@ -457,7 +457,7 @@
    "source": "Povodí Vltavy",
    "pct": 77.73,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 73,
    "history": [
     [
      "2026-12-27",
@@ -473,7 +473,7 @@
    "source": "Povodí Vltavy",
    "pct": 86.77,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 100,
    "history": [
     [
      "2026-12-27",
@@ -489,7 +489,7 @@
    "source": "Povodí Vltavy",
    "pct": 30.61,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 21,
    "history": [
     [
      "2026-12-27",
@@ -505,7 +505,7 @@
    "source": "Povodí Vltavy",
    "pct": 97.15,
    "time": "2026-12-27 10:00",
-   "km": null,
+   "km": 101,
    "history": [
     [
      "2026-12-27",
@@ -551,13 +551,13 @@
    "river": "Moravice",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 86.23,
-   "time": "2026-12-28 09:00",
-   "km": null,
+   "pct": 86.14,
+   "time": "2026-12-28 09:40",
+   "km": 286,
    "history": [
     [
      "2026-12-28",
-     86.23
+     86.14
     ]
    ]
   },
@@ -567,13 +567,13 @@
    "river": "Morávka",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 100,
-   "time": "2026-12-28 09:00",
-   "km": null,
+   "pct": 100.0,
+   "time": "2026-12-28 09:40",
+   "km": 358,
    "history": [
     [
      "2026-12-28",
-     100
+     100.0
     ]
    ]
   },
@@ -583,13 +583,13 @@
    "river": "Olešná",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 100,
-   "time": "2026-12-28 09:00",
+   "pct": 100.0,
+   "time": "2026-12-28 09:40",
    "km": null,
    "history": [
     [
      "2026-12-28",
-     100
+     100.0
     ]
    ]
   },
@@ -600,7 +600,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 80.21,
-   "time": "2026-12-28 09:00",
+   "time": "2026-12-28 09:40",
    "km": null,
    "history": [
     [
@@ -615,13 +615,13 @@
    "river": "Ostravice",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 89.62,
-   "time": "2026-12-28 09:00",
-   "km": null,
+   "pct": 89.67,
+   "time": "2026-12-28 09:40",
+   "km": 356,
    "history": [
     [
      "2026-12-28",
-     89.62
+     89.67
     ]
    ]
   },
@@ -631,13 +631,13 @@
    "river": "Stonávka",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 100,
-   "time": "2026-12-28 09:00",
+   "pct": 100.0,
+   "time": "2026-12-28 09:40",
    "km": null,
    "history": [
     [
      "2026-12-28",
-     100
+     100.0
     ]
    ]
   },
@@ -647,18 +647,742 @@
    "river": "Lučina",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 100,
-   "time": "2026-12-28 09:00",
+   "pct": 100.0,
+   "time": "2026-12-28 09:40",
    "km": null,
    "history": [
     [
      "2026-12-28",
-     100
+     100.0
     ]
    ]
+  },
+  {
+   "id": "labe:Bedřichov",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     98.32
+    ]
+   ],
+   "name": "Bedřichov",
+   "river": "Černá Nisa",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 98.32,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Fojtka",
+   "km": 117,
+   "history": [
+    [
+     "2026-12-28",
+     94.98
+    ]
+   ],
+   "name": "Fojtka",
+   "river": "Fojtka",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 94.98,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "labe:Hamry",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     89.79
+    ]
+   ],
+   "name": "Hamry",
+   "river": "Chrudimka",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 89.79,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Harcov",
+   "km": 108,
+   "history": [
+    [
+     "2026-12-28",
+     77.59
+    ]
+   ],
+   "name": "Harcov",
+   "river": "Harcovský potok",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 77.59,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "labe:Josefův Důl",
+   "km": 119,
+   "history": [
+    [
+     "2026-12-28",
+     91.38
+    ]
+   ],
+   "name": "Josefův Důl",
+   "river": "Kamenice",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 91.38,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "labe:Křižanovice",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     83.18
+    ]
+   ],
+   "name": "Křižanovice",
+   "river": "Chrudimka",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 83.18,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "labe:Labská",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Labská",
+   "river": "Labe",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 100.0,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "labe:Les Království",
+   "km": 147,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Les Království",
+   "river": "Labe",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 100.0,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Mlýnice",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     99.15
+    ]
+   ],
+   "name": "Mlýnice",
+   "river": "Albrechtický potok",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 99.15,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Mšeno",
+   "km": 106,
+   "history": [
+    [
+     "2026-12-28",
+     92.36
+    ]
+   ],
+   "name": "Mšeno",
+   "river": "Mšenský potok",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 92.36,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Pařížov",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Pařížov",
+   "river": "Doubrava",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 100.0,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "labe:Pastviny",
+   "km": 183,
+   "history": [
+    [
+     "2026-12-28",
+     82.54
+    ]
+   ],
+   "name": "Pastviny",
+   "river": "Divoká Orlice",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 82.54,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Rozkoš",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     82.17
+    ]
+   ],
+   "name": "Rozkoš",
+   "river": "Rozkošský potok",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 82.17,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Seč",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     78.52
+    ]
+   ],
+   "name": "Seč",
+   "river": "Chrudimka",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 78.52,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "labe:Souš",
+   "km": 123,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Souš",
+   "river": "Černá Desná",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 100.0,
+   "time": "2026-12-28 09:40"
+  },
+  {
+   "id": "labe:Vrchlice",
+   "km": 83,
+   "history": [
+    [
+     "2026-12-28",
+     73.92
+    ]
+   ],
+   "name": "Vrchlice",
+   "river": "Vrchlice",
+   "region": "Čechy",
+   "source": "Povodí Labe",
+   "pct": 73.92,
+   "time": "2026-12-28 09:30"
+  },
+  {
+   "id": "ohre:Blatno F-M",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     34.56
+    ]
+   ],
+   "name": "Blatno F-M",
+   "river": "Podvinecký potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 34.56,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Březová",
+   "km": 130,
+   "history": [
+    [
+     "2026-12-28",
+     90.83
+    ]
+   ],
+   "name": "Březová",
+   "river": "Teplá",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 90.83,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Fláje",
+   "km": 121,
+   "history": [
+    [
+     "2026-12-28",
+     71.11
+    ]
+   ],
+   "name": "Fláje",
+   "river": "Flájský potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 71.11,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Horka",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     80.35
+    ]
+   ],
+   "name": "Horka",
+   "river": "Libocký potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 80.35,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Chřibská",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     90.38
+    ]
+   ],
+   "name": "Chřibská",
+   "river": "Chřibská Kamenice",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 90.38,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Janov",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Janov",
+   "river": "Loupnice",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Jesenice",
+   "km": 167,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Jesenice",
+   "river": "Odrava",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Jezeří F-M",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Jezeří F-M",
+   "river": "Vesnický potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Jirkov",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     86.02
+    ]
+   ],
+   "name": "Jirkov",
+   "river": "Bílina",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 86.02,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Kadaň",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Kadaň",
+   "river": "Ohře",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Kamenička",
+   "km": 103,
+   "history": [
+    [
+     "2026-12-28",
+     64.28
+    ]
+   ],
+   "name": "Kamenička",
+   "river": "Kamenička",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 64.28,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Křímov",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     55.93
+    ]
+   ],
+   "name": "Křímov",
+   "river": "Křímovský potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 55.93,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Mariánské Lázně",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     98.7
+    ]
+   ],
+   "name": "Mariánské Lázně",
+   "river": "Úšovický potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 98.7,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Myslivny F-M",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Myslivny F-M",
+   "river": "Černá",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Nechranice",
+   "km": 95,
+   "history": [
+    [
+     "2026-12-28",
+     97.13
+    ]
+   ],
+   "name": "Nechranice",
+   "river": "Ohře",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 97.13,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Podhora",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Podhora",
+   "river": "Teplá",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Přísečnice",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     65.08
+    ]
+   ],
+   "name": "Přísečnice",
+   "river": "Přísečnice",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 65.08,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Sedlec F-M",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     17.8
+    ]
+   ],
+   "name": "Sedlec F-M",
+   "river": "Dubá I.",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 17.8,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Skalka",
+   "km": 174,
+   "history": [
+    [
+     "2026-12-28",
+     100.0
+    ]
+   ],
+   "name": "Skalka",
+   "river": "Ohře",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 100.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Stanovice",
+   "km": 128,
+   "history": [
+    [
+     "2026-12-28",
+     56.44
+    ]
+   ],
+   "name": "Stanovice",
+   "river": "Lomnický potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 56.44,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Stráž pod Ralskem",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     0.0
+    ]
+   ],
+   "name": "Stráž pod Ralskem",
+   "river": "Ploučnice",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 0.0,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Újezd",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     54.1
+    ]
+   ],
+   "name": "Újezd",
+   "river": "Bílina",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 54.1,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Vidhostice F-M",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     50.14
+    ]
+   ],
+   "name": "Vidhostice F-M",
+   "river": "Mlýnecký potok",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 50.14,
+   "time": "2026-12-28 09:00"
+  },
+  {
+   "id": "ohre:Všechlapy",
+   "km": 97,
+   "history": [
+    [
+     "2026-12-28",
+     99.07
+    ]
+   ],
+   "name": "Všechlapy",
+   "river": "Bouřlivec",
+   "region": "Čechy",
+   "source": "Povodí Ohře",
+   "pct": 99.07,
+   "time": "2026-12-28 09:00"
   }
  ],
  "news": [
+  {
+   "title": "Vyprahlé přehrady, zázrak Jílek i burcující Letná. Rok 2026 očima fotografů",
+   "site": "idnes.cz",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORVJRem1VTzBlZTlzem1KWW1IUE1qcVB0RmZUcnByaGtpVnowYzM4N3JlR3FyaERwb1RBMmFhWkVtQ0EyT0xBcldNblpmQ0xfYnFDY0RkOHVoZEp2R0U2SWFLb282QmZ0MkZUSmM1Z1NDRUEwUnU1SzNCVm85Z0dvekMzYUpLUG9BdzM4TDZYY09pcWlqLXg4LWJvME42dmttamFXbU83Y0tBYTNlLWZWZ1dzQXBWckJNeHNLWks5WHFmOW9teWoxWTRpaFhYX3dpaGxPVTNocGF3UmtXQl96N2w2R20?oc=5"
+  },
+  {
+   "title": "Řidič kamionu prorazil nádrž o obrubník, vyteklo z ní 800 litrů nafty",
+   "site": "idnes.cz",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUl6V1h5TVZhdTlBN0RDMGhjbGgzR0xKVUJ4ZXNwekxYWXNmSmVfajJDV1BpQW15V3Izem5RMXluWklGVU5oQWFaMWxNQ0ZjOWFUWC1vQXhndGJzNWlfeDRQVV8zMmo0eVN3aWs1cHRpTFNLNkVnZzZYN3p6X242Zzc1WjZpdw?oc=5"
+  },
+  {
+   "title": "Nechranická přehrada",
+   "site": "irozhlas.cz",
+   "date": "2026-12-26",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tM2FFTHJQWmdMVTQxck5BTDdWZDBKemtESUtMcnhJVllfX2l1aWhZM1dBSjBMRUFLSDJSSUFtTDY4Z2M4c2hmWnlGWmM0TTBfc3dnRXBRLXlIanVNbUxJaFQwSHQzUQ?oc=5"
+  },
+  {
+   "title": "V jablonecké přehradě našli mrtvého muže, policisté zjišťují jeho totožnost",
+   "site": "idnes.cz",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1RlMUtCMFVJZWp4ME9DUlpFdm5FU25OSV9EaGpseWNfNTluZ2NtR3VTaW1MWTFCcVNKYkpmSE96Zl9ZNGVMUVFXMmdkQmJEVEJHdXFvcnZ4OXc3ZjQ0MjlhcHQ2S1dCNXVRRXZydDRHRVRKeEZnVzQzaDQ0OG9zM3RIenZLci1oMmR4OFg2SmppWnZyNWxuVEw0blJYYkEzbE5KTVZxUG1iV2FUSER3NmRMU0pDaDZYbWNJVWNOOA?oc=5"
+  },
+  {
+   "title": "Sucha i povodně. Zemi sužují od začátku milénia nevídané extrémy",
+   "site": "idnes.cz",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS1VhRzgtU2w4Wklralpyb2RZR1V6eHVOZ29sSC1VU0Q1Q20yRW1VVVJTUkVGcnJhZTZ5eV9JejBTczRKV3NJVmFzZmltUjJxZGVEa0VHaXlTY0RKTUdBSnBfdWxzb1l3WGJ4dFM4bTBiOTdNVGdYMGhMN0kwUHZZZXJhbWxvdw?oc=5"
+  },
+  {
+   "title": "Diskuse: Když ještě v Praze zamrzala Vltava. Hladina řeky lákala v zimě davy bruslařů | Magazín",
+   "site": "lidovky.cz",
+   "date": "2026-12-25",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMmplQWZ1Z3V4bEVPVkptekFKRG1HYU1BRFU4LUhZNlc4OTV5eG52X1JSaGxBaGlFZW9nYTUtMnFYMGNRenRTMnpXeXV0WEkxT3ZxVngzYUxRMWdpc1F2N2tjVS10R1o1aEhoblBZNU1laVpvd0dzMWNxWVZOY3gwTmZUWjltT3JwZG9sdzhreHJzdHZqbUY2NEZfSEhKVzhfYTZxVUF2STRabEYtdWRuQW1lMkNjNUI0QU0tQw?oc=5"
+  },
+  {
+   "title": "VIDEA TÝDNE: Útok žraloka, zničení Kachovské přehrady a záběry z fronty",
+   "site": "idnes.cz",
+   "date": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIN1hIUVh4cUM0clh6SG5YMmYyeDRRbW16OXFhZzN2T1BvZWJxdlAzclY1SVpwVjhJcXJiTnVVcjhOV1BqYkR6ZlhZU29tbVlmT0hFNWNLTkFpT2ZoOUdXeEdkVXlzQVc1R3Y4NnBDTWhndE9u?oc=5"
+  },
+  {
+   "title": "Snímek ze Sečské přehrady ocenila NASA. Je na něm unikátní výjev",
+   "site": "idnes.cz",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yR2xsNjBhZ20zQ1AyV2RPeHFlTGU3TDFlRzhPa0E0T2ZUZzlFRFRJWnA5OGN0MDktcmNmSDZEcWlCUmpya1VHMlJuMkNtTEFrYzJaUEE5WDRCUXNHQlFlNEV4MWZicEg0aHhz?oc=5"
+  },
+  {
+   "title": "Až na dno Lipna. Román Jana Štiftera obsadil dělené šesté místo",
+   "site": "lidovky.cz",
+   "date": "2026-12-23",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcVdOTWduZ2NtaUpldWsxcEx0UTJZRzZWaDdYcDFRSE1wbHZseVp4RXZMVHVHa1FwLU1lOW9MR1gzRERmS29sWWdrVFJaSzdGLTFnR1NZVFhDVFNEd3kzTTdwMDdHMmxKd1dYX1J6RXVGTlJjNW1MTkpXeGhWV0Vtd0FzRFF4WG0xYTZNODhxZ3Fkc0g0SEtkY01hNDF4aDJXM3c?oc=5"
+  },
+  {
+   "title": "Oprava přehrady za 80 milionů má město ochránit před povodní. Koupaliště se už do Brušperka nevrátí",
+   "site": "irozhlas.cz",
+   "date": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZHF6Wnc5S1BIbWpKZjNMeC1aWkt6TlZycDJOSFV3TWlEUzN0UkxnZEZaTWxnXzdRNXdYS1dhQUJwRHBlWlVLQ0MyQThORTR1TkZleGthYW9HRnlxMFdlWDNmYXFpYUVtdEpaZEJlaGx1UzBRSGl0RWtZN1JiRXVZVk9vMnh4b3hEMzBSWHd1MTliSTlPdHprb3hzb0ZxWEFpVmZBVGtNMEtVYTRFWWpCd2hENW5TaFhmNWZNbDRqeDQzbFpxUW1tTlB5OXk?oc=5"
+  },
+  {
+   "title": "Odpočinek kousek od Vranovské přehrady. Prodej chalupy Dešov",
+   "site": "idnes.cz",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5adGRYS3JLTlRIRWJlTkRocGdwaVlmTFdLMnFpUE1ELUxCLXBKazFwV3ZsMlI2cHdTbzk3WEtDLWliYmttcjhGeUJvbXBsSzBybTJWZGpPUEhDOVI2emVzTGN0M1lhdzZFZ1Rmb1RVempfQzN0Z0ZmUjRJanNrNTg?oc=5"
+  },
+  {
+   "title": "Varovat před povodněmi v době sucha bylo těžké, přiznává šéf meteorologů",
+   "site": "idnes.cz",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ0xJZno0QTlaRE9KSnlfeXpHMmNhOTlCaE9xUkw1V285UFRxMzU3OFRLUV9ta3R1MVBWdndJQllNemRhakdjbTRsX050eEJEa0NWTC1HNjFuZFZPWVVqcUN6WnRpZUU0YVNreTIwaFRSM1lac3o3MWplbzdLMHg5NVlfUDEwLTVTU2dUUU1iSEtQQXFWMWJEZ2xtY0pybmZRYnh6U2x6MTJmQ3JzejlqWFVic1I2Z3J5WE8xUTdaT2dRclo5dkU0V0swTzR6ajg?oc=5"
+  },
+  {
+   "title": "Za 2. světové války zachránil Brněnskou přehradu. Zbraň hrázného Šikuly teď dostalo muzeum",
+   "site": "novinky.cz",
+   "date": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQT0dsRzR3TVVsR2NhS1pnclRNU3poYWVRYS0yaDNRZm1xNTRzakhyaFZ0a2VVWHVoYmlwRHpYTXNxcFF1aDNOcnQ1ci1wcEVHMnVCMUZLbEx2RFBYX1luaHhDMWc5cjFRb2JLSXViRWNXSHctTnlfWTg5V29iUkJtUC1JNHFPOUdWX3Y0VUNQMlJnS29uY0pzV0hGU3BhTUhIdG96TjJqb0lTSXVqYjJ4VFBrcENleEZpRUNCem54Y1dBendSa2lfMzR5YzRDMW1Ib1E?oc=5"
+  },
+  {
+   "title": "Na vranovské přehradě jsou letos o poznání... | iROZHLAS - spolehlivé zprávy",
+   "site": "irozhlas.cz",
+   "date": "2026-12-19",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UazgwNnZsamZORXBZbHE3TmgzVWhxd2Ezb3dUSFZfM09kUi1EbU50ZVh4dkpqSXMzUHQ0TVk4MWphOWZFU1RVZjRXc2labjFCUEtxNW53?oc=5"
+  },
   {
    "title": "Po měsících sucha konečně hladina Vranovské přehrady pomalu stoupá, stále je ale naplněna pouze ze čtvrtiny",
    "site": "novinky.cz",
@@ -676,7 +1400,70 @@
    "site": "irozhlas.cz",
    "date": "2026-12-16",
    "url": "https://www.irozhlas.cz/zpravy-domov/vranov-i-letovice-hladiny-jihomoravskych-prehrad-se-zacaly-zvedat-pomohlo-tani_2612161728_vaa"
+  },
+  {
+   "title": "Letošní extrémní sucha likvidují lesy. V Chřibech mizí mladé porosty, počasí navíc svědčí kůrovci",
+   "site": "irozhlas.cz",
+   "date": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT01vX3ZIbDRDbVppVlpqMGlhT09XSzRBSWpOU2JyWjZQWXp0amR6dENQZFlWY0kydm9mZ3htODVKSmloXzBHbl9fbm1nRkRDT1lCMjJFbjNPbGRzWU5zMXFSU2dhYXFlTmFkZjV1QjgxbEZvUkNfZGFBa28zTDVFWFlXM0hjelBaUmFHdXdzQkcwajE0NHNvaFo1ZlJHRlNPb3h3SlByczloS25hLUxPWTl0eDJOU1RlM3FHeG5KTWU5QVhsTXRod0R0NG9aeUdhY0RacGNNRk1xZUpq?oc=5"
+  },
+  {
+   "title": "Podzemní chodba jako první krok. Výstavba přehrady Nové Heřminovy se blíží",
+   "site": "novinky.cz",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQLXNsWmU5VjVHVVVkVjZzUDJpeGx6UDJkNjVFbXFlaHZ4WmhVZFpOT0RucjRJSVdoYkc2X3lnRlVmVHlrMlBzVHJRcGJ2UWtEMnZVcW00dmxuNm5mUGNnQ1Z5dGZxRWp5SXlpMkJqaFlpVVRKd0VZODBiYUtmbmZTbVcxN2lhakRkMUFKRTR5VzNOU0xHbFk2cTdKVzNnU3BtR1pVeFNtWEtYdWc0V2tRQ2xtajF5eS1ra1JYcUpuOWxTRXc1R1NCSEl5NkVIaEgzcHBfdzQzQmxQWnZISjNpYw?oc=5"
+  },
+  {
+   "title": "Ochránit Nové Heřminovy před povodněmi má nová přehrada v povodí Odry. Začaly přípravné práce",
+   "site": "irozhlas.cz",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUNaTkVXRFJuNzgxUlVNeGxVTGhyTUlCeWZYVVJJX0NtelJMTno2ZHZXY2FGZDZmRTZXNzR3V3JibVAxVXJuc2VZTjF5NlU2OHMydmVSME5IaGI3STJaRXJHbEZtMDZFQmZodUxHTm9BanRrNHViVzVaT1hsaHgtR3ktYlQ5eDRFNGx6UGlGc3lNQ0s0SGRqZlZuYUVIQXdpbGRFQ0lXb2JVSFlfTXZqNC1QR3k5RUJ0Zm9RQmZkTzRSWENYeEhJ?oc=5"
+  },
+  {
+   "title": "Zamrzlé hladiny lákají k bruslení nebo k procházkám. Hasiči a záchranáři před nimi ale varují",
+   "site": "irozhlas.cz",
+   "date": "2026-12-09",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS0Rjd1ltMzhGdzU2UHJ0WjlSUzVUZ0FrSHpXNFc0ZktYbU43T3JPVGs1eHpVR3NjVjYtX002V3RScWJtcEVXVHJmTjlVb0ZGMFY5TU95RzRJd3VFLWZTdE10SHQwYVhqYVZvbXBkZWV6VWdXT0lldG5vYm5UeTlqaExwQ3VmY3RjeERHbkpxaEtvUllOUVRTYmxmbFBya0pHMldOUk50M1BhWkJneFZoYTZ5ZUpWYkc1ZGlBT0dDbncxbWpKOElz?oc=5"
+  },
+  {
+   "title": "Bruslaři po zrádném ledu uprostřed Lipna táhnou sáňky s dítětem. Neomluvitelná hloupost, říká záchranářka",
+   "site": "novinky.cz",
+   "date": "2026-12-07",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORy0tM0tnV1hiLW53QVNvd0g3b0JvS29xNU9NaDMtUDR6b2owTEtNTWl6eW5GZ25xNGtBUGt2WmZ4SjdVZ2lMRUlOcjhTOWFpZ09QbjhlVkR5Z0ZOR2xZRVBBNWNfdWZjbjM4UnQ2LVB1WEgzX1JCVmZBc2xEYlUzUFVaZEtqSmpoRU5oTDl1T3FHam5pV0VJMWo1dzRmdGU5aGpoLU1Lbmp4R3VabFgxdmFlTlA1cmFsVEliUTRUVG1hTUhZd2xzSGZXZ3ctWG5UQUJCenVDSUNsYWV3OXdwTVJ1cw?oc=5"
+  },
+  {
+   "title": "Hladina Vranovské přehrady dál klesá. Vodohospodáři ještě snížili odtok, stačit to rozhodně nebude",
+   "site": "novinky.cz",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYU5rTHNzLUQxdWFZdkxwdlhwVzE3U3FYVEJaX0xMYlNXNzZKYVU1Wk44NmxpYWY3SkFYX0Q2eS1LZFVYdUY2T3pra1ptYnF0b19PdVZfby1rTGg4YTRkYnV5ZlVoM0p3enhBcVNKTEtkeVp4d01JMHBFSkpxODRDSVNXWldKVFd1aTMySDFqYTg4d3MweF90TTJBY1JaV28yNHZuVTYxbDRjMzd2TEgtVWdBY2lQOWdJMkFmbXFTLTRqek9JMlRCVkxVc0ZmRjFDSzRzMnduWkQ2cENOSHNRRHI5VU5raGVqUHQ3bkplanMxbTBZb0N2aXRZNA?oc=5"
+  },
+  {
+   "title": "Místo pole znovu rybník. Na Velehradě chtějí obnovit vodní nádrž, kterou vybudovali středověcí mniši",
+   "site": "irozhlas.cz",
+   "date": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTM4dGJaX0pXUWpZZnN3Z2s1WXVvZFkwZkdfNHBNWGJZUWtFVUZxYkJxYVdIM2pQZUNiUlNWbFJ1WVpPZUJXSjYtTHE3RkJhOUJUNFhDc2I5WUl5Z1Q0SmJNMmY3TVROVHFBdkZUYUZ0S2tJZ3dUdTcyWm9xdWlmdVlfUmFxNnktbEJVVlFLZURrNG45MUlnVkUzeEhqckpub0Q1WFcwNGlZa2U5YUZZMk4tVkFvS0VUblRrcXM5aGl5dw?oc=5"
+  },
+  {
+   "title": "Hladina nádrže Římov stoupla o 13 centimetrů",
+   "site": "novinky.cz",
+   "date": "2026-11-30",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkdNQ29HVVRBMjR1U2VVVFpUWFJJYkl0X0VUTDI5bVZ2NjgxZXJMdS1TSzZTbXJXVUpzVWl3aGJmZWE3aUh2ZWFtR3BwNFV3NGpCWEVXaURoa3M5TGgxZWhxY2drS19mVlNNUEJCYjZlTzc4OHFfVmV3akxRSzNHZG9GMXlEUHdXZ0lLQ0lhTnVKbVVIY3UzY1QzVERZUXQ4MFluZFRLdmJrdFhBMl9ad2NQZ3dzSm1nenR2NzVWdzd2N0lrRk00T1g3TmQzckhVb0l2RlFmeGRYdG1yWFdmRUZ4Nm8?oc=5"
+  },
+  {
+   "title": "Vodní nádrž Buč v Komárově na Karlovarsku prošla obnovou za 3 miliony. Lesy ČR opravily hráz",
+   "site": "irozhlas.cz",
+   "date": "2026-11-29",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbk5td0pxdEtILXk3UF9lTlJWZDE2SUVLa3FwS2pFSWVpd21rRXVMeHdwMVBPVVh0azNHY0hGcnQ1NktVSGVDNzR2a3ctRkpDc3dwejVNMGRmbkpNV1dURXFoa2lzdXloWmc0SjNrYUxwTkJxTHQ5TU1pN0lDdkQ3bEpTc2ZDZkNEQ2pGXzhjZm5MUUl3OHc3RTlFX19fTGdlX1A1eUhEdWpHOWhlZ1ZzcVRBSGhNOHI3WmJESi02dndNdzNkdGl0Tw?oc=5"
+  },
+  {
+   "title": "Sucho odkrylo pozůstatky zatopené vesnice na Slovensku",
+   "site": "novinky.cz",
+   "date": "2026-11-28",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzR6WjNHRmV4a3NOU2VXWE15c0RLQWR3aTJzUHRORjhqVnVhSWdEYkRWUW5CN2xOOFIwVVgwNGVNVnVZTUR0UGVlUmlyT19IM0tRMGV6QjdaNktpZ2hrLW1YdFFHSGY5OG9MTGs3OXlwdGsxU2h5VVpwdnVock5icEhnX3EtaFB3OG9SSGdvZWE4NFJxU3RIQzVMZkNmbXc5MWc?oc=5"
   }
  ],
- "errors": []
+ "errors": [
+  "Povodí Vltavy: HTTPSConnectionPool(host='www.pvl.cz', port=443): Max retries exceeded with url: /portal/nadrze/cz/pc/Objemy.aspx (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+  "Povodí Moravy: HTTPSConnectionPool(host='sap.pmo.cz', port=443): Max retries exceeded with url: /portal/Nadrze/cz/pc/Objemy.aspx (Caused by NewConnectionError(\"HTTPSConnection(host='sap.pmo.cz', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))"
+ ]
 }
