@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 14:23",
+ "updated": "2026-12-28 17:01",
  "reservoirs": [
   {
    "id": "vltava:České Údolí",
@@ -688,7 +688,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 86.14,
-   "time": "2026-12-28 11:00",
+   "time": "2026-12-28 16:40",
    "km": 286,
    "history": [
     [
@@ -704,7 +704,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 100.0,
-   "time": "2026-12-28 11:00",
+   "time": "2026-12-28 16:40",
    "km": 358,
    "history": [
     [
@@ -720,7 +720,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 100.0,
-   "time": "2026-12-28 11:00",
+   "time": "2026-12-28 16:40",
    "km": null,
    "history": [
     [
@@ -735,13 +735,13 @@
    "river": "Moravice",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 80.21,
-   "time": "2026-12-28 11:00",
+   "pct": 80.25,
+   "time": "2026-12-28 16:40",
    "km": null,
    "history": [
     [
      "2026-12-28",
-     80.21
+     80.25
     ]
    ]
   },
@@ -751,13 +751,13 @@
    "river": "Ostravice",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 89.73,
-   "time": "2026-12-28 11:00",
+   "pct": 89.97,
+   "time": "2026-12-28 16:40",
    "km": 356,
    "history": [
     [
      "2026-12-28",
-     89.73
+     89.97
     ]
    ]
   },
@@ -768,7 +768,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 100.0,
-   "time": "2026-12-28 11:00",
+   "time": "2026-12-28 16:40",
    "km": null,
    "history": [
     [
@@ -784,7 +784,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 100.0,
-   "time": "2026-12-28 11:00",
+   "time": "2026-12-28 16:40",
    "km": null,
    "history": [
     [
@@ -799,15 +799,15 @@
    "history": [
     [
      "2026-12-28",
-     98.57
+     98.83
     ]
    ],
    "name": "Bedřichov",
    "river": "Černá Nisa",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 98.57,
-   "time": "2026-12-28 14:10"
+   "pct": 98.83,
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Fojtka",
@@ -823,7 +823,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 94.54,
-   "time": "2026-12-28 14:10"
+   "time": "2026-12-28 16:40"
   },
   {
    "id": "labe:Hamry",
@@ -831,15 +831,15 @@
    "history": [
     [
      "2026-12-28",
-     89.75
+     89.82
     ]
    ],
    "name": "Hamry",
    "river": "Chrudimka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 89.75,
-   "time": "2026-12-28 14:10"
+   "pct": 89.82,
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Harcov",
@@ -847,15 +847,15 @@
    "history": [
     [
      "2026-12-28",
-     78.26
+     78.61
     ]
    ],
    "name": "Harcov",
    "river": "Harcovský potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 78.26,
-   "time": "2026-12-28 14:10"
+   "pct": 78.61,
+   "time": "2026-12-28 16:40"
   },
   {
    "id": "labe:Josefův Důl",
@@ -863,15 +863,15 @@
    "history": [
     [
      "2026-12-28",
-     91.49
+     91.57
     ]
    ],
    "name": "Josefův Důl",
    "river": "Kamenice",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 91.49,
-   "time": "2026-12-28 14:10"
+   "pct": 91.57,
+   "time": "2026-12-28 16:40"
   },
   {
    "id": "labe:Křižanovice",
@@ -879,15 +879,15 @@
    "history": [
     [
      "2026-12-28",
-     83.88
+     84.28
     ]
    ],
    "name": "Křižanovice",
    "river": "Chrudimka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 83.88,
-   "time": "2026-12-28 14:10"
+   "pct": 84.28,
+   "time": "2026-12-28 16:40"
   },
   {
    "id": "labe:Labská",
@@ -903,7 +903,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 100.0,
-   "time": "2026-12-28 14:10"
+   "time": "2026-12-28 16:40"
   },
   {
    "id": "labe:Les Království",
@@ -919,7 +919,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 100.0,
-   "time": "2026-12-28 14:10"
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Mlýnice",
@@ -927,15 +927,15 @@
    "history": [
     [
      "2026-12-28",
-     98.9
+     98.74
     ]
    ],
    "name": "Mlýnice",
    "river": "Albrechtický potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 98.9,
-   "time": "2026-12-28 14:20"
+   "pct": 98.74,
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Mšeno",
@@ -943,15 +943,15 @@
    "history": [
     [
      "2026-12-28",
-     92.66
+     92.81
     ]
    ],
    "name": "Mšeno",
    "river": "Mšenský potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 92.66,
-   "time": "2026-12-28 14:10"
+   "pct": 92.81,
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Pařížov",
@@ -967,7 +967,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 100.0,
-   "time": "2026-12-28 14:10"
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Pastviny",
@@ -975,15 +975,15 @@
    "history": [
     [
      "2026-12-28",
-     81.52
+     81.15
     ]
    ],
    "name": "Pastviny",
    "river": "Divoká Orlice",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 81.52,
-   "time": "2026-12-28 14:10"
+   "pct": 81.15,
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Rozkoš",
@@ -991,15 +991,15 @@
    "history": [
     [
      "2026-12-28",
-     82.38
+     82.52
     ]
    ],
    "name": "Rozkoš",
    "river": "Rozkošský potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 82.38,
-   "time": "2026-12-28 14:10"
+   "pct": 82.52,
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Seč",
@@ -1007,15 +1007,15 @@
    "history": [
     [
      "2026-12-28",
-     78.86
+     78.88
     ]
    ],
    "name": "Seč",
    "river": "Chrudimka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 78.86,
-   "time": "2026-12-28 14:00"
+   "pct": 78.88,
+   "time": "2026-12-28 16:40"
   },
   {
    "id": "labe:Souš",
@@ -1031,7 +1031,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 100.0,
-   "time": "2026-12-28 14:20"
+   "time": "2026-12-28 16:50"
   },
   {
    "id": "labe:Vrchlice",
@@ -1039,15 +1039,15 @@
    "history": [
     [
      "2026-12-28",
-     73.97
+     74.03
     ]
    ],
    "name": "Vrchlice",
    "river": "Vrchlice",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 73.97,
-   "time": "2026-12-28 14:00"
+   "pct": 74.03,
+   "time": "2026-12-28 16:40"
   },
   {
    "id": "ohre:Blatno F-M",
@@ -1063,7 +1063,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 34.56,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Březová",
@@ -1071,15 +1071,15 @@
    "history": [
     [
      "2026-12-28",
-     89.5
+     89.63
     ]
    ],
    "name": "Březová",
    "river": "Teplá",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 89.5,
-   "time": "2026-12-28 14:00"
+   "pct": 89.63,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Fláje",
@@ -1087,15 +1087,15 @@
    "history": [
     [
      "2026-12-28",
-     71.37
+     71.54
     ]
    ],
    "name": "Fláje",
    "river": "Flájský potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 71.37,
-   "time": "2026-12-28 14:00"
+   "pct": 71.54,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Horka",
@@ -1103,15 +1103,15 @@
    "history": [
     [
      "2026-12-28",
-     80.46
+     80.55
     ]
    ],
    "name": "Horka",
    "river": "Libocký potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 80.46,
-   "time": "2026-12-28 14:00"
+   "pct": 80.55,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Chřibská",
@@ -1119,15 +1119,15 @@
    "history": [
     [
      "2026-12-28",
-     90.44
+     90.47
     ]
    ],
    "name": "Chřibská",
    "river": "Chřibská Kamenice",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 90.44,
-   "time": "2026-12-28 14:00"
+   "pct": 90.47,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Janov",
@@ -1143,7 +1143,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 100.0,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Jesenice",
@@ -1159,7 +1159,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 100.0,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Jezeří F-M",
@@ -1175,7 +1175,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 100.0,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Jirkov",
@@ -1183,15 +1183,15 @@
    "history": [
     [
      "2026-12-28",
-     86.45
+     86.61
     ]
    ],
    "name": "Jirkov",
    "river": "Bílina",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 86.45,
-   "time": "2026-12-28 14:00"
+   "pct": 86.61,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Kadaň",
@@ -1199,15 +1199,15 @@
    "history": [
     [
      "2026-12-28",
-     100.0
+     99.71
     ]
    ],
    "name": "Kadaň",
    "river": "Ohře",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 100.0,
-   "time": "2026-12-28 14:00"
+   "pct": 99.71,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Kamenička",
@@ -1215,15 +1215,15 @@
    "history": [
     [
      "2026-12-28",
-     65.24
+     65.66
     ]
    ],
    "name": "Kamenička",
    "river": "Kamenička",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 65.24,
-   "time": "2026-12-28 14:00"
+   "pct": 65.66,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Křímov",
@@ -1231,15 +1231,15 @@
    "history": [
     [
      "2026-12-28",
-     56.43
+     56.64
     ]
    ],
    "name": "Křímov",
    "river": "Křímovský potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 56.43,
-   "time": "2026-12-28 14:00"
+   "pct": 56.64,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Mariánské Lázně",
@@ -1247,15 +1247,15 @@
    "history": [
     [
      "2026-12-28",
-     99.18
+     99.47
     ]
    ],
    "name": "Mariánské Lázně",
    "river": "Úšovický potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 99.18,
-   "time": "2026-12-28 14:00"
+   "pct": 99.47,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Myslivny F-M",
@@ -1271,7 +1271,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 100.0,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Nechranice",
@@ -1279,15 +1279,15 @@
    "history": [
     [
      "2026-12-28",
-     97.3
+     97.38
     ]
    ],
    "name": "Nechranice",
    "river": "Ohře",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 97.3,
-   "time": "2026-12-28 14:00"
+   "pct": 97.38,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Podhora",
@@ -1303,7 +1303,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 100.0,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Přísečnice",
@@ -1311,15 +1311,15 @@
    "history": [
     [
      "2026-12-28",
-     65.24
+     65.29
     ]
    ],
    "name": "Přísečnice",
    "river": "Přísečnice",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 65.24,
-   "time": "2026-12-28 14:00"
+   "pct": 65.29,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Sedlec F-M",
@@ -1335,7 +1335,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 17.8,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Skalka",
@@ -1351,7 +1351,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 100.0,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Stanovice",
@@ -1359,15 +1359,15 @@
    "history": [
     [
      "2026-12-28",
-     56.47
+     56.49
     ]
    ],
    "name": "Stanovice",
    "river": "Lomnický potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 56.47,
-   "time": "2026-12-28 14:00"
+   "pct": 56.49,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Stráž pod Ralskem",
@@ -1383,7 +1383,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 0.0,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Újezd",
@@ -1391,15 +1391,15 @@
    "history": [
     [
      "2026-12-28",
-     54.21
+     54.27
     ]
    ],
    "name": "Újezd",
    "river": "Bílina",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 54.21,
-   "time": "2026-12-28 14:00"
+   "pct": 54.27,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Vidhostice F-M",
@@ -1415,7 +1415,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 50.14,
-   "time": "2026-12-28 14:00"
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "ohre:Všechlapy",
@@ -1423,15 +1423,15 @@
    "history": [
     [
      "2026-12-28",
-     99.46
+     99.65
     ]
    ],
    "name": "Všechlapy",
    "river": "Bouřlivec",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 99.46,
-   "time": "2026-12-28 14:00"
+   "pct": 99.65,
+   "time": "2026-12-28 16:00"
   },
   {
    "id": "vltava:Žlutice",
@@ -1456,6 +1456,12 @@
    "site": "idnes.cz",
    "date": "2026-12-28",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnJKMXhJSklTTXFINGpkT0o0bUg0emxpUlBxLUVET2FvUWE2TGtyOVlyOFUwODZfaFBIX3dtQ3VRUl9KM3RtRC1zemFfeDJtdmx3MFRoMFRzbWYxOFV2X3R1M1V0ZHQtODhvQnEweUwzU1pJdDdKRk1QdVJIdy1ndURVRVFEYlUwbkZDelZDMWI1S2wzY3hCYVE2YmU2QWg0ZXdubDJyeUtCcUE3RWg3ZXZxWmNfSmc?oc=5"
+  },
+  {
+   "title": "Dům 3+kk s krytou terasou a panoramatickým výhledem na Lipenskou přehradu",
+   "site": "idnes.cz",
+   "date": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa1A0eHJzd01CTXItNnZQVHp5d3VOZm5BdUdxN0FxWVZIdzFvNnVKZnlrVzRFZHBfVEF4eS1taDZxeFZsUE1ZS1dCOFoxNy1meVZHSHhFdHVDSEhnTU9xWHZHSmRlY0dxWHdNb2JKOGtfMDBrbkVxaldrQUEwVXJDVVJoQnl3Z3FBUVFjUjNZTQ?oc=5"
   },
   {
    "title": "Vyprahlé přehrady, zázrak Jílek i burcující Letná. Rok 2026 očima fotografů",
@@ -1621,7 +1627,8 @@
   }
  ],
  "errors": [
+  "Povodí Vltavy: v tabulce nebyla rozpoznána žádná nádrž",
   "Povodí Moravy: HTTPConnectionPool(host='sap.pmo.cz', port=80): Max retries exceeded with url: /portal/Nadrze/cz/pc/Objemy.aspx (Caused by NewConnectionError(\"HTTPConnection(host='sap.pmo.cz', port=80): Failed to establish a new connection: [Errno 111] Connection refused\"))",
-  "Povodí Odry: v tabulce nebyla rozpoznána žádná nádrž"
+  "Zprávy lidovky.cz: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28p%C5%99ehrada+OR+p%C5%99ehrady+OR+%22vodn%C3%AD+n%C3%A1dr%C5%BE%22%29+site%3Alidovky.cz+when%3A31d&hl=cs&gl=CZ&ceid=CZ%3Acs"
  ]
 }
