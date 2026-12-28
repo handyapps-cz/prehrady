@@ -12,8 +12,11 @@
 <title>Přehrady</title>
 <style>
 *{box-sizing:border-box}
+html,body{height:100%;overflow:hidden}
 body{margin:0;background:#f4f8fb;color:#0f2233;font-family:-apple-system,system-ui,sans-serif}
-main{max-width:600px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 20px) 16px calc(env(safe-area-inset-bottom) + 100px)}
+#app{position:fixed;inset:0;display:flex;flex-direction:column}
+#scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+main{max-width:600px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 20px) 16px 24px}
 header{display:flex;align-items:center;justify-content:space-between}
 header img{width:44px;height:44px;border-radius:10px}
 h1{font-size:32px;margin:8px 0 14px}
@@ -47,19 +50,23 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .two b{display:block;font-size:24px}
 a.news{display:block;text-decoration:none;color:inherit}
 a.news b{display:block;margin:4px 0;line-height:1.35}
-nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #dbe4ec;display:flex;justify-content:space-around;padding:8px 0 calc(env(safe-area-inset-bottom) + 8px)}
-nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;color:#5b6b7a;min-width:80px}
+nav{flex:none;background:#fff;border-top:1px solid #dbe4ec;display:flex;justify-content:space-around;padding:8px 0 calc(env(safe-area-inset-bottom) + 8px)}
+nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;color:#5b6b7a;min-width:72px;position:relative}
+.badge{position:absolute;top:-4px;right:12px;min-width:18px;border-radius:9px;background:#b3261e;color:#fff;font-size:11px;line-height:18px;font-style:normal}
 nav button[aria-current]{color:#0b5c99;font-weight:600}
 nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2}
 </style>
 </head>
 <body>
-<main id="view">Načítám…</main>
+<div id="app">
+<div id="scroll"><main id="view">Načítám…</main></div>
 <nav>
 <button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Domů</button>
 <button data-tab="list"><svg viewBox="0 0 24 24"><path d="M2 7q3-3 5 0t5 0 5 0 5 0M2 13q3-3 5 0t5 0 5 0 5 0M2 19q3-3 5 0t5 0 5 0 5 0"/></svg>Nádrže</button>
 <button data-tab="news"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>Zprávy</button>
+<button data-tab="errors"><svg viewBox="0 0 24 24"><path d="M12 3L2 21h20zM12 10v5M12 17v2"/></svg>Chyby</button>
 </nav>
+</div>
 <script>
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -113,7 +120,7 @@ document.addEventListener('pointerdown', e => {
 });
 document.addEventListener('pointermove', e => {
   if (!drag) return;
-  if (e.clientY < 90) scrollBy(0, -12); else if (e.clientY > innerHeight - 130) scrollBy(0, 12);
+  if (e.clientY < 90) $('#scroll').scrollBy(0, -12); else if (e.clientY > innerHeight - 130) $('#scroll').scrollBy(0, 12);
   const over = document.elementFromPoint(e.clientX, e.clientY)?.closest('.grid .card');
   if (!over || over === drag) return;
   const box = drag.parentElement, cards = () => [...box.children];
@@ -139,8 +146,7 @@ document.addEventListener('input', e => {
 function render() {
   if (!data || drag) return;
   const head = t => `<header><h1>${t}</h1><img src="icons/apple-touch-icon.png" alt=""></header>`;
-  const stamp = `<p class="sub">Data zkontrolována ${day(data.updated)} ${esc(data.updated.slice(11))}</p>` +
-    (data.errors.length ? `<p class="sub down">Nepodařilo se načíst: ${data.errors.map(esc).join('; ')}</p>` : '');
+  const stamp = `<p class="sub">Data zkontrolována ${day(data.updated)} ${esc(data.updated.slice(11))}</p>`;
   const r = data.reservoirs.find(x => x.id === detail);
   let html;
   if (r) {
@@ -168,12 +174,19 @@ function render() {
         <span class="nm">${esc(x.name)}${bar(x)}</span><span class="num"><b>${pct(x)}</b><small>${delta(change(x, 7))}</small></span></button>${star(x)}</div>`).join('')
         : '<div class="box sub">Zatím bez dat.</div>') + '</div>';
     }).join('') + note() + stamp;
+  } else if (tab === 'errors') {
+    html = head('Chyby') + (data.errors.length
+      ? data.errors.map(x => `<div class="box down" style="overflow-wrap:anywhere">${esc(x)}</div>`).join('')
+      : '<div class="box">Při poslední aktualizaci nedošlo k žádné chybě.</div>') + stamp;
   } else {
     html = head('Zprávy') + (data.news.length ? data.news.filter(n => n.url.startsWith('https://')).map(n =>
       `<a class="box news" href="${esc(n.url)}" target="_blank" rel="noopener"><span class="sub">${esc(n.site)} · ${day(n.date)}</span><b>${esc(n.title)}</b><span class="sub" style="color:#0b5c99">Otevřít článek ›</span></a>`).join('')
       : '<div class="box">Za poslední měsíc žádné články.</div>') + stamp;
   }
   $('#view').innerHTML = html;
+  const errorsTab = $('nav [data-tab=errors]');
+  errorsTab.querySelector('.badge')?.remove();
+  if (data.errors.length) errorsTab.insertAdjacentHTML('beforeend', `<i class="badge">${data.errors.length}</i>`);
   document.querySelectorAll('nav button').forEach(b => b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
 }
 
@@ -184,8 +197,8 @@ document.addEventListener('click', e => {
     const id = b.dataset.fav;
     fav = fav.includes(id) ? fav.filter(x => x !== id) : [...fav, id];
     try { localStorage.setItem('fav', JSON.stringify(fav)); } catch {}
-  } else if (b.dataset.open) { detail = b.dataset.open; scrollTo(0, 0); }
-  else if (b.dataset.tab) { tab = b.dataset.tab; detail = null; scrollTo(0, 0); }
+  } else if (b.dataset.open) { detail = b.dataset.open; $('#scroll').scrollTo(0, 0); }
+  else if (b.dataset.tab) { tab = b.dataset.tab; detail = null; $('#scroll').scrollTo(0, 0); }
   else if ('back' in b.dataset) detail = null;
   render();
 });

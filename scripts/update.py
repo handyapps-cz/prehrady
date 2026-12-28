@@ -18,7 +18,15 @@ SOURCES = [
 ]
 DATE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})(?:\s+(\d{1,2}):(\d{2}))?")
 SITES = ["idnes.cz", "novinky.cz", "irozhlas.cz", "lidovky.cz"]
-TOPIC = re.compile(r"přehrad|nádrž|hladin|such[oa]\b|zásob\w* vody|lipn|orlík|vranov|slap", re.I)
+# Zprávy: Google hledá oba dotazy, titulek pak musí projít přes TOPIC a nesmí obsahovat SKIP.
+QUERIES = ['přehrada OR přehrady OR "vodní nádrž"',
+           'sucho OR "množství vody" OR "zásoby vody" OR "hladina vody" OR přítok OR odtok']
+TOPIC = re.compile(r"přehrad|nádrž|\bsuch(?:o|a|u|em)\b|(?:množství|zásob\w*|nedostatek|úbytek) (?:\w+ )?vody"
+                   r"|\bpřítok\w*|\bodtok\w*|hladin\w* (?:vody|řek|přehrad|nádrž|rybník|Vltav|Labe|Morav|Odry|Ohře|Lipn|Orlík)", re.I)
+SKIP = re.compile(r"naft|benz[ií]n|palivov|\bLPG\b|\d\+(?:kk|1)\b|chalup|na prodej|mrtv|utonul|\bromán", re.I)
+
+def relevant(title):
+    return bool(TOPIC.search(title)) and not SKIP.search(title)
 
 def openssl(*args, data=None):
     return subprocess.run(["openssl", *args], input=data, capture_output=True, check=True, timeout=30).stdout
@@ -145,9 +153,11 @@ def update_reservoirs(data):
         rows = []
         for attempt in (1, 2):
             try:
-                rows = parse_volumes(fetch(key, url).text)
-                if not rows:
-                    raise ValueError("v tabulce nebyla rozpoznána žádná nádrž")
+                page = fetch(key, url).text
+                rows = parse_volumes(page)
+                if not rows:  # začátek odpovědi pomůže poznat, co server místo tabulky poslal
+                    start = " ".join(BeautifulSoup(page[:20000], "html.parser").get_text(" ").split())[:150]
+                    raise ValueError(f"v tabulce nebyla rozpoznána žádná nádrž (odpověď: {start or 'prázdná'})")
                 break
             except Exception as e:
                 if attempt == 2:
@@ -185,9 +195,9 @@ def update_reservoirs(data):
     print("Bez výpočtu z hladiny:", len(missing), missing)
 
 def update_news(data):
-    items = {n["title"]: n for n in data["news"]}
-    for site in SITES:
-        q = f'(přehrada OR přehrady OR "vodní nádrž") site:{site} when:31d'
+    items = {n["title"]: n for n in data["news"] if relevant(n["title"])}  # i dříve uložené
+    for site, words in ((s, w) for s in SITES for w in QUERIES):
+        q = f'({words}) site:{site} when:31d'
         try:
             time.sleep(5)  # jinak Google odpovídá „příliš mnoho dotazů“
             xml = get("https://news.google.com/rss/search", params={"q": q, "hl": "cs", "gl": "CZ", "ceid": "CZ:cs"}).content
@@ -196,7 +206,7 @@ def update_news(data):
             continue
         for it in BeautifulSoup(xml, "xml").find_all("item"):
             title = it.title.text.rsplit(" - ", 1)[0].strip()
-            if not TOPIC.search(title) or title in items:
+            if not relevant(title) or title in items:
                 continue
             day = email.utils.parsedate_to_datetime(it.pubDate.text).date().isoformat()
             items[title] = {"title": title, "site": site, "date": day, "url": it.link.text}
