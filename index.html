@@ -26,7 +26,15 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .big{font-size:44px;font-weight:700;color:#0b5c99}
 .bar{display:block;height:12px;background:#dcebf6}.bar i{display:block;height:100%;background:#1678c2}
 .star{color:#b86e00;font-size:24px;min-width:44px;min-height:44px}
-.card>.star{position:absolute;top:8px;right:8px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(var(--tile),1fr));align-items:start}
+.grid .card{margin:0;container-type:inline-size;-webkit-user-select:none;user-select:none}
+.grid .top{display:block;padding:clamp(8px,4cqw,18px) 36px 4px clamp(8px,4cqw,18px);overflow-wrap:anywhere}
+.grid .top b{font-size:clamp(13px,7cqw,22px)}.grid .sub{font-size:clamp(11px,4cqw,14px)}
+.grid .val{flex-wrap:wrap;padding:0 clamp(8px,4cqw,18px) 10px}.grid .big{font-size:clamp(22px,13cqw,54px);white-space:nowrap}
+.grid .bar{height:clamp(8px,4cqw,16px)}
+.grip{position:absolute;top:0;right:0;width:40px;height:44px;font-size:20px;color:#8796a5;touch-action:none;cursor:grab}
+.card.drag{opacity:.6;outline:3px solid #1678c2}
+.size{display:flex;align-items:center;gap:10px;margin:0 4px 14px;color:#52667a}.size input{flex:1;height:32px}
 .list{background:#fff;border-radius:16px}
 .row{display:flex;align-items:center;border-bottom:1px solid #edf2f6}
 .row .open{flex:1;display:flex;align-items:center;gap:10px;padding:10px 0 10px 14px}
@@ -57,7 +65,10 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const num = (v, d = 2) => v.toLocaleString('cs-CZ', {minimumFractionDigits: d, maximumFractionDigits: d});
 const day = s => s.slice(8,10).replace(/^0/,'') + '. ' + s.slice(5,7).replace(/^0/,'') + '. ' + s.slice(0,4);
 let data, tab = 'home', detail = null, fav = [];
-try { fav = JSON.parse(localStorage.getItem('fav')) || []; } catch {}
+let tile = 340;
+try { fav = JSON.parse(localStorage.getItem('fav')) || []; tile = Number(localStorage.getItem('tile')) || 340; } catch {}
+const save = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+const pct = r => num(r.pct) + ' %' + (r.basis === 'level' ? '' : '*');
 
 /* Rozdíl v % naplnění proti záznamu starému `days` dní (tolerance 3 dny). */
 function change(r, days) {
@@ -88,8 +99,44 @@ function chart(r) {
   <div class="sub" style="display:flex;justify-content:space-between"><span>${day(pts[0][0])}</span><span>${day(pts.at(-1)[0])}</span></div></div>`;
 }
 
+const note = () => data.reservoirs.some(r => r.basis !== 'level') ? '<p class="sub">* kóty hladin chybí, zobrazen objem zásobního prostoru</p>' : '';
+
+/* Řazení tažením za ⠿. Tažený prvek zůstává v DOM, přesouvají se jeho sousedé. */
+let drag = null;
+document.addEventListener('pointerdown', e => {
+  const g = e.target.closest('.grip');
+  if (!g) return;
+  e.preventDefault();
+  drag = g.parentElement; drag.classList.add('drag');
+  g.setPointerCapture(e.pointerId);
+});
+document.addEventListener('pointermove', e => {
+  if (!drag) return;
+  if (e.clientY < 90) scrollBy(0, -12); else if (e.clientY > innerHeight - 130) scrollBy(0, 12);
+  const over = document.elementFromPoint(e.clientX, e.clientY)?.closest('.grid .card');
+  if (!over || over === drag) return;
+  const box = drag.parentElement, cards = () => [...box.children];
+  const to = cards().indexOf(over);
+  while (cards().indexOf(drag) < to) box.insertBefore(drag.nextElementSibling, drag);
+  while (cards().indexOf(drag) > to) box.insertBefore(drag.previousElementSibling, drag.nextElementSibling);
+});
+function drop() {
+  if (!drag) return;
+  const order = [...drag.parentElement.children].map(c => c.dataset.id);
+  fav = [...order, ...fav.filter(id => !order.includes(id))];
+  save('fav', JSON.stringify(fav));
+  drag.classList.remove('drag'); drag = null;
+}
+document.addEventListener('pointerup', drop);
+document.addEventListener('pointercancel', drop);
+document.addEventListener('input', e => {
+  if (e.target.id !== 'size') return;
+  tile = Number(e.target.value); save('tile', tile);
+  document.querySelector('.grid').style.setProperty('--tile', tile + 'px');
+});
+
 function render() {
-  if (!data) return;
+  if (!data || drag) return;
   const head = t => `<header><h1>${t}</h1><img src="icons/apple-touch-icon.png" alt=""></header>`;
   const stamp = `<p class="sub">Data zkontrolována ${day(data.updated)} ${esc(data.updated.slice(11))}</p>` +
     (data.errors.length ? `<p class="sub down">Nepodařilo se načíst: ${data.errors.map(esc).join('; ')}</p>` : '');
@@ -99,23 +146,27 @@ function render() {
     html = `<button data-back class="sub" style="min-height:44px">‹ Zpět</button>
     <header><h1>${esc(r.name)}</h1>${star(r)}</header>
     <div class="box"><div class="sub">${esc(r.river)} · ${esc(r.source)} · ${day(r.time)} ${esc(r.time.slice(11))}</div>
-    <div class="big">${num(r.pct)} %</div><div class="sub">naplnění zásobního prostoru</div>${bar(r)}</div>
+    <div class="big">${pct(r)}</div><div class="sub">${r.basis === 'level'
+      ? `hladina ${num(r.level)} m n. m.<br>0 % = ${num(r.zero)} (stálé nadržení) · 100 % = ${num(r.full)} (maximum)`
+      : '* objem zásobního prostoru (kóty hladin nejsou k dispozici)'}</div>${bar(r)}</div>
     ${chart(r)}
     <div class="two"><div class="box">Za týden<b>${delta(change(r, 7))}</b></div><div class="box">Za měsíc<b>${delta(change(r, 30))}</b></div></div>
-    <div class="box">Autem z centra Prahy k hrázi: <b>${r.km == null ? '–' : num(r.km, 0) + ' km'}</b></div>`;
+    <div class="box">Autem ze Slezské 13 do středu nádrže: <b>${r.km == null ? '–' : num(r.km, 0) + ' km'}</b></div>`;
   } else if (tab === 'home') {
-    const mine = data.reservoirs.filter(x => fav.includes(x.id));
-    html = head('Oblíbené') + (mine.length ? mine.map(x => `<div class="card"><button class="open" data-open="${esc(x.id)}">
-      <span class="top" style="display:block"><b>${esc(x.name)}</b><span class="sub" style="display:block">${esc(x.river)}</span></span>
-      <span class="val"><span class="big">${num(x.pct)} %</span><span>${delta(change(x, 7))} / týden</span></span>${bar(x)}</button>${star(x)}</div>`).join('')
-      : '<div class="box">Zatím nemáte žádnou oblíbenou přehradu. Přidejte ji hvězdičkou na záložce Nádrže.</div>') + stamp;
+    const mine = fav.map(id => data.reservoirs.find(x => x.id === id)).filter(Boolean);
+    html = head('Oblíbené') + (mine.length ? `<label class="size">Menší<input type="range" id="size" min="105" max="340" value="${tile}" aria-label="Velikost dlaždic">Větší</label>
+      <div class="grid" style="--tile:${tile}px">` + mine.map(x => `<div class="card" data-id="${esc(x.id)}"><button class="open" data-open="${esc(x.id)}">
+      <span class="top"><b>${esc(x.name)}</b><span class="sub" style="display:block">${esc(x.river)}</span></span>
+      <span class="val"><span class="big">${pct(x)}</span><span class="sub">${delta(change(x, 7))} / týden</span></span>${bar(x)}</button>
+      <button class="grip" aria-label="Přesunout: ${esc(x.name)}">⠿</button></div>`).join('') + '</div>'
+      : '<div class="box">Zatím nemáte žádnou oblíbenou přehradu. Přidejte ji hvězdičkou na záložce Nádrže.</div>') + note() + stamp;
   } else if (tab === 'list') {
     html = head('Nádrže') + ['Čechy','Morava','Slezsko'].map(g => {
       const rows = data.reservoirs.filter(x => x.region === g).sort((a, b) => a.name.localeCompare(b.name, 'cs'));
       return `<h2>${g}</h2><div class="list">` + (rows.length ? rows.map(x => `<div class="row"><button class="open" data-open="${esc(x.id)}">
-        <span class="nm">${esc(x.name)}${bar(x)}</span><span class="num"><b>${num(x.pct)} %</b><small>${delta(change(x, 7))}</small></span></button>${star(x)}</div>`).join('')
+        <span class="nm">${esc(x.name)}${bar(x)}</span><span class="num"><b>${pct(x)}</b><small>${delta(change(x, 7))}</small></span></button>${star(x)}</div>`).join('')
         : '<div class="box sub">Zatím bez dat.</div>') + '</div>';
-    }).join('') + stamp;
+    }).join('') + note() + stamp;
   } else {
     html = head('Zprávy') + (data.news.length ? data.news.filter(n => n.url.startsWith('https://')).map(n =>
       `<a class="box news" href="${esc(n.url)}" target="_blank" rel="noopener"><span class="sub">${esc(n.site)} · ${day(n.date)}</span><b>${esc(n.title)}</b><span class="sub" style="color:#0b5c99">Otevřít článek ›</span></a>`).join('')
