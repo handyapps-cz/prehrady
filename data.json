@@ -1,0 +1,682 @@
+{
+ "updated": "2026-12-28 09:00",
+ "reservoirs": [
+  {
+   "id": "vltava:České Údolí",
+   "name": "České Údolí",
+   "river": "Radbuza",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 94.52,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     94.52
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Dráteník",
+   "name": "Dráteník",
+   "river": "Červený potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 100,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Hněvkovice",
+   "name": "Hněvkovice",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 85.27,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     85.27
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Hracholusky",
+   "name": "Hracholusky",
+   "river": "Mže",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 60.45,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     60.45
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Humenice",
+   "name": "Humenice",
+   "river": "Stropnice",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 96.21,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     96.21
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Husinec",
+   "name": "Husinec",
+   "river": "Blanice",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 93.95,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     93.95
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Kamýk",
+   "name": "Kamýk",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 54.06,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     54.06
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Karhof",
+   "name": "Karhof",
+   "river": "Studenský potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 81.65,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     81.65
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Klabava",
+   "name": "Klabava",
+   "river": "Klabava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 96.61,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     96.61
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Klíčava",
+   "name": "Klíčava",
+   "river": "Klíčava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 86.33,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     86.33
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Kořensko",
+   "name": "Kořensko",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 77.35,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     77.35
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Láz",
+   "name": "Láz",
+   "river": "Litavka",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 88.59,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     88.59
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Lipno 1",
+   "name": "Lipno 1",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 50.03,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     50.03
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Lipno 2",
+   "name": "Lipno 2",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 43.51,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     43.51
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Lučina",
+   "name": "Lučina",
+   "river": "Mže",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 78.43,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     78.43
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Nýrsko",
+   "name": "Nýrsko",
+   "river": "Úhlava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 77.56,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     77.56
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Obecnice",
+   "name": "Obecnice",
+   "river": "Obecnický potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 84.6,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     84.6
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Orlík",
+   "name": "Orlík",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 20.69,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     20.69
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Pilská (u Příbramě)",
+   "name": "Pilská (u Příbramě)",
+   "river": "Pilský potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 79.08,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     79.08
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Pilská u Žďáru",
+   "name": "Pilská u Žďáru",
+   "river": "Sázava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 67.79,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     67.79
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Římov",
+   "name": "Římov",
+   "river": "Malše",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 60.45,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     60.45
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Sedlice",
+   "name": "Sedlice",
+   "river": "Želivka",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 85.59,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     85.59
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Slapy",
+   "name": "Slapy",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 72.42,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     72.42
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Soběnov",
+   "name": "Soběnov",
+   "river": "Černá",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 79.68,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     79.68
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Staviště",
+   "name": "Staviště",
+   "river": "Staviště",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 95.91,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     95.91
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Strž",
+   "name": "Strž",
+   "river": "Stržský potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 98.9,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     98.9
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Suchomasty",
+   "name": "Suchomasty",
+   "river": "Suchomastský potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 99.98,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     99.98
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Štěchovice",
+   "name": "Štěchovice",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 70.87,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     70.87
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Švihov (Želivka)",
+   "name": "Švihov (Želivka)",
+   "river": "Želivka",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 77.73,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     77.73
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Trnávka",
+   "name": "Trnávka",
+   "river": "Trnava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 86.77,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     86.77
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Vrané",
+   "name": "Vrané",
+   "river": "Vltava",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 30.61,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     30.61
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Vřesník",
+   "name": "Vřesník",
+   "river": "Želivka",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 97.15,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     97.15
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Záskalská",
+   "name": "Záskalská",
+   "river": "Červený potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 100,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "vltava:Zhejral",
+   "name": "Zhejral",
+   "river": "Studenský potok",
+   "region": "Čechy",
+   "source": "Povodí Vltavy",
+   "pct": 88.39,
+   "time": "2026-12-27 10:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-27",
+     88.39
+    ]
+   ]
+  },
+  {
+   "id": "odra:Kružberk",
+   "name": "Kružberk",
+   "river": "Moravice",
+   "region": "Slezsko",
+   "source": "Povodí Odry",
+   "pct": 86.23,
+   "time": "2026-12-28 09:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     86.23
+    ]
+   ]
+  },
+  {
+   "id": "odra:Morávka",
+   "name": "Morávka",
+   "river": "Morávka",
+   "region": "Slezsko",
+   "source": "Povodí Odry",
+   "pct": 100,
+   "time": "2026-12-28 09:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "odra:Olešná",
+   "name": "Olešná",
+   "river": "Olešná",
+   "region": "Slezsko",
+   "source": "Povodí Odry",
+   "pct": 100,
+   "time": "2026-12-28 09:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "odra:Slezská Harta",
+   "name": "Slezská Harta",
+   "river": "Moravice",
+   "region": "Slezsko",
+   "source": "Povodí Odry",
+   "pct": 80.21,
+   "time": "2026-12-28 09:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     80.21
+    ]
+   ]
+  },
+  {
+   "id": "odra:Šance",
+   "name": "Šance",
+   "river": "Ostravice",
+   "region": "Slezsko",
+   "source": "Povodí Odry",
+   "pct": 89.62,
+   "time": "2026-12-28 09:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     89.62
+    ]
+   ]
+  },
+  {
+   "id": "odra:Těrlicko",
+   "name": "Těrlicko",
+   "river": "Stonávka",
+   "region": "Slezsko",
+   "source": "Povodí Odry",
+   "pct": 100,
+   "time": "2026-12-28 09:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100
+    ]
+   ]
+  },
+  {
+   "id": "odra:Žermanice",
+   "name": "Žermanice",
+   "river": "Lučina",
+   "region": "Slezsko",
+   "source": "Povodí Odry",
+   "pct": 100,
+   "time": "2026-12-28 09:00",
+   "km": null,
+   "history": [
+    [
+     "2026-12-28",
+     100
+    ]
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "Po měsících sucha konečně hladina Vranovské přehrady pomalu stoupá, stále je ale naplněna pouze ze čtvrtiny",
+   "site": "novinky.cz",
+   "date": "2026-12-17",
+   "url": "https://www.novinky.cz/clanek/domaci-zpravy-jihomoravsky-kraj-po-mesicich-sucha-konecne-hladina-vranovske-prehrady-pomalu-stoupa-stale-je-ale-naplnena-pouze-ze-ctvrtiny-40614435"
+  },
+  {
+   "title": "Sněhové zásoby v Česku jsou více než dvojnásobné. Sucho odeznívá",
+   "site": "novinky.cz",
+   "date": "2026-12-17",
+   "url": "https://www.novinky.cz/clanek/pocasi-snehove-zasoby-v-cesku-jsou-vice-nez-dvojnasobne-sucho-odezniva-40614110"
+  },
+  {
+   "title": "Vranov i Letovice. Hladiny jihomoravských přehrad se začaly zvedat, pomohlo tání sněhu a déšť",
+   "site": "irozhlas.cz",
+   "date": "2026-12-16",
+   "url": "https://www.irozhlas.cz/zpravy-domov/vranov-i-letovice-hladiny-jihomoravskych-prehrad-se-zacaly-zvedat-pomohlo-tani_2612161728_vaa"
+  }
+ ],
+ "errors": []
+}

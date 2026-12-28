@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Přehrady">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Přehrady</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f8fb;color:#0f2233;font-family:-apple-system,system-ui,sans-serif}
+main{max-width:600px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 20px) 16px calc(env(safe-area-inset-bottom) + 100px)}
+header{display:flex;align-items:center;justify-content:space-between}
+header img{width:44px;height:44px;border-radius:10px}
+h1{font-size:32px;margin:8px 0 14px}
+h2{font-size:13px;color:#52667a;margin:18px 4px 6px;text-transform:uppercase}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.card{background:#fff;border-radius:20px;overflow:hidden;margin-bottom:14px;position:relative}
+.open{display:block;width:100%;text-align:left}
+.top{padding:16px 56px 8px 18px}.top b{font-size:20px}
+.sub{font-size:13px;color:#52667a}
+.val{display:flex;justify-content:space-between;align-items:baseline;padding:0 18px 14px}
+.big{font-size:44px;font-weight:700;color:#0b5c99}
+.bar{display:block;height:12px;background:#dcebf6}.bar i{display:block;height:100%;background:#1678c2}
+.star{color:#b86e00;font-size:24px;min-width:44px;min-height:44px}
+.card>.star{position:absolute;top:8px;right:8px}
+.list{background:#fff;border-radius:16px}
+.row{display:flex;align-items:center;border-bottom:1px solid #edf2f6}
+.row .open{flex:1;display:flex;align-items:center;gap:10px;padding:10px 0 10px 14px}
+.row .nm{flex:1;font-weight:600}.row .bar{height:5px;border-radius:3px;margin-top:6px;overflow:hidden}
+.num{width:92px;text-align:right}.num b{font-size:17px}.num small{display:block;font-size:12px}
+.up{color:#14733c}.down{color:#b3261e}.none{color:#52667a}
+.box{background:#fff;border-radius:16px;padding:14px;margin-bottom:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two b{display:block;font-size:24px}
+a.news{display:block;text-decoration:none;color:inherit}
+a.news b{display:block;margin:4px 0;line-height:1.35}
+nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #dbe4ec;display:flex;justify-content:space-around;padding:8px 0 calc(env(safe-area-inset-bottom) + 8px)}
+nav button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;color:#5b6b7a;min-width:80px}
+nav button[aria-current]{color:#0b5c99;font-weight:600}
+nav svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2}
+</style>
+</head>
+<body>
+<main id="view">Načítám…</main>
+<nav>
+<button data-tab="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Domů</button>
+<button data-tab="list"><svg viewBox="0 0 24 24"><path d="M2 7q3-3 5 0t5 0 5 0 5 0M2 13q3-3 5 0t5 0 5 0 5 0M2 19q3-3 5 0t5 0 5 0 5 0"/></svg>Nádrže</button>
+<button data-tab="news"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>Zprávy</button>
+</nav>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num = (v, d = 2) => v.toLocaleString('cs-CZ', {minimumFractionDigits: d, maximumFractionDigits: d});
+const day = s => s.slice(8,10).replace(/^0/,'') + '. ' + s.slice(5,7).replace(/^0/,'') + '. ' + s.slice(0,4);
+let data, tab = 'home', detail = null, fav = [];
+try { fav = JSON.parse(localStorage.getItem('fav')) || []; } catch {}
+
+/* Rozdíl v % naplnění proti záznamu starému `days` dní (tolerance 3 dny). */
+function change(r, days) {
+  const last = r.history.filter(h => h[1] != null).pop();
+  if (!last) return null;
+  const target = Date.parse(last[0]) - days * 864e5;
+  const old = r.history.filter(h => h[1] != null && Date.parse(h[0]) <= target && Date.parse(h[0]) >= target - 3 * 864e5).pop();
+  return old ? last[1] - old[1] : null;
+}
+function delta(v) {
+  if (v == null) return '<span class="none">–</span>';
+  const x = Math.round(v * 100) / 100;
+  return `<span class="${x > 0 ? 'up' : x < 0 ? 'down' : 'none'}">${x > 0 ? '+' : x < 0 ? '−' : ''}${num(Math.abs(x))} %</span>`;
+}
+const star = r => `<button class="star" data-fav="${esc(r.id)}" aria-label="${fav.includes(r.id) ? 'Odebrat z oblíbených' : 'Přidat do oblíbených'}: ${esc(r.name)}">${fav.includes(r.id) ? '★' : '☆'}</button>`;
+const bar = r => `<span class="bar"><i style="width:${Number(r.pct)}%"></i></span>`;
+
+function chart(r) {
+  const pts = r.history.filter(h => h[1] != null).slice(-31);
+  const title = 'Naplnění přehrady (%)';
+  if (pts.length < 2) return `<div class="box"><b>${title}</b><p class="sub">Graf se zobrazí, až budou uložena měření alespoň ze dvou dnů.</p></div>`;
+  const t0 = Date.parse(pts[0][0]), span = Date.parse(pts.at(-1)[0]) - t0;
+  const Y = v => (130 - v * 1.2).toFixed(1);
+  const xy = pts.map(p => `${((Date.parse(p[0]) - t0) / span * 290 + 35).toFixed(1)},${Y(p[1])}`).join(' ');
+  const grid = [0, 50, 100].map(v => `<path d="M35 ${Y(v)}H325" stroke="#e3ebf2"/><text x="0" y="${+Y(v) + 4}" font-size="11" fill="#52667a">${v} %</text>`).join('');
+  return `<div class="box"><b>${title}</b>
+  <svg width="100%" viewBox="0 0 330 140" role="img" aria-label="${title}">${grid}<polyline points="${xy}" fill="none" stroke="#1678c2" stroke-width="3"/></svg>
+  <div class="sub" style="display:flex;justify-content:space-between"><span>${day(pts[0][0])}</span><span>${day(pts.at(-1)[0])}</span></div></div>`;
+}
+
+function render() {
+  if (!data) return;
+  const head = t => `<header><h1>${t}</h1><img src="icons/apple-touch-icon.png" alt=""></header>`;
+  const stamp = `<p class="sub">Data zkontrolována ${day(data.updated)} ${esc(data.updated.slice(11))}</p>` +
+    (data.errors.length ? `<p class="sub down">Nepodařilo se načíst: ${data.errors.map(esc).join('; ')}</p>` : '');
+  const r = data.reservoirs.find(x => x.id === detail);
+  let html;
+  if (r) {
+    html = `<button data-back class="sub" style="min-height:44px">‹ Zpět</button>
+    <header><h1>${esc(r.name)}</h1>${star(r)}</header>
+    <div class="box"><div class="sub">${esc(r.river)} · ${esc(r.source)} · ${day(r.time)} ${esc(r.time.slice(11))}</div>
+    <div class="big">${num(r.pct)} %</div><div class="sub">naplnění zásobního prostoru</div>${bar(r)}</div>
+    ${chart(r)}
+    <div class="two"><div class="box">Za týden<b>${delta(change(r, 7))}</b></div><div class="box">Za měsíc<b>${delta(change(r, 30))}</b></div></div>
+    <div class="box">Autem z centra Prahy k hrázi: <b>${r.km == null ? '–' : num(r.km, 0) + ' km'}</b></div>`;
+  } else if (tab === 'home') {
+    const mine = data.reservoirs.filter(x => fav.includes(x.id));
+    html = head('Oblíbené') + (mine.length ? mine.map(x => `<div class="card"><button class="open" data-open="${esc(x.id)}">
+      <span class="top" style="display:block"><b>${esc(x.name)}</b><span class="sub" style="display:block">${esc(x.river)}</span></span>
+      <span class="val"><span class="big">${num(x.pct)} %</span><span>${delta(change(x, 7))} / týden</span></span>${bar(x)}</button>${star(x)}</div>`).join('')
+      : '<div class="box">Zatím nemáte žádnou oblíbenou přehradu. Přidejte ji hvězdičkou na záložce Nádrže.</div>') + stamp;
+  } else if (tab === 'list') {
+    html = head('Nádrže') + ['Čechy','Morava','Slezsko'].map(g => {
+      const rows = data.reservoirs.filter(x => x.region === g).sort((a, b) => a.name.localeCompare(b.name, 'cs'));
+      return `<h2>${g}</h2><div class="list">` + (rows.length ? rows.map(x => `<div class="row"><button class="open" data-open="${esc(x.id)}">
+        <span class="nm">${esc(x.name)}${bar(x)}</span><span class="num"><b>${num(x.pct)} %</b><small>${delta(change(x, 7))}</small></span></button>${star(x)}</div>`).join('')
+        : '<div class="box sub">Zatím bez dat.</div>') + '</div>';
+    }).join('') + stamp;
+  } else {
+    html = head('Zprávy') + (data.news.length ? data.news.filter(n => n.url.startsWith('https://')).map(n =>
+      `<a class="box news" href="${esc(n.url)}" target="_blank" rel="noopener"><span class="sub">${esc(n.site)} · ${day(n.date)}</span><b>${esc(n.title)}</b><span class="sub" style="color:#0b5c99">Otevřít článek ›</span></a>`).join('')
+      : '<div class="box">Za poslední měsíc žádné články.</div>') + stamp;
+  }
+  $('#view').innerHTML = html;
+  document.querySelectorAll('nav button').forEach(b => b.dataset.tab === tab ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.fav) {
+    const id = b.dataset.fav;
+    fav = fav.includes(id) ? fav.filter(x => x !== id) : [...fav, id];
+    try { localStorage.setItem('fav', JSON.stringify(fav)); } catch {}
+  } else if (b.dataset.open) { detail = b.dataset.open; scrollTo(0, 0); }
+  else if (b.dataset.tab) { tab = b.dataset.tab; detail = null; scrollTo(0, 0); }
+  else if ('back' in b.dataset) detail = null;
+  render();
+});
+
+async function load() {
+  try {
+    const res = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
+    if (!res.ok) throw new Error(res.status);
+    data = await res.json();
+    render();
+  } catch { if (!data) $('#view').textContent = 'Data se nepodařilo načíst. Zkontrolujte připojení.'; }
+}
+load();
+document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>
