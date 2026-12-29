@@ -132,6 +132,34 @@ def parse_detail(html):
                     days[stamp[:10]] = (stamp, level)
     return limits[0], limits[1], days
 
+NORMAL_LABEL = "Hladina zásobního prostoru"  # běžná plná hladina
+
+def parse_extra(html):
+    """Ze stránky Mereni vrátí (běžnou plnou hladinu, aktuální přítok, aktuální odtok); co chybí, je None."""
+    soup = BeautifulSoup(html, "lxml")
+    text = " ".join(soup.get_text(" ").split())
+    m = re.search(NORMAL_LABEL + LEVEL, text)
+    flows = {"Přítok": None, "Odtok": None}
+    for tr in soup.find_all("tr"):
+        cells = [td.get_text(" ", strip=True) for td in tr.find_all("td", recursive=False)]
+        if len(cells) == 2:
+            for label in flows:
+                if cells[0].startswith(label) and flows[label] is None:
+                    flows[label] = number(cells[1])
+    return float(m[1].replace(",", ".")) if m else None, flows["Přítok"], flows["Odtok"]
+
+def thin(history):
+    """Posledních 100 dní po dnech, starší po týdnech, nejdéle 800 dní."""
+    today, out, weeks = NOW.date(), [], {}
+    for d, p in sorted(history.items()):
+        day = dt.date.fromisoformat(d)
+        age = (today - day).days
+        if age <= 100:
+            out.append([d, p])
+        elif age <= 800:
+            weeks[day.isocalendar()[:2]] = [d, p]
+    return sorted(list(weeks.values()) + out)
+
 def percent(level, zero, full):
     return round(max(0, min(100, (level - zero) / (full - zero) * 100)), 2)
 
@@ -169,13 +197,25 @@ def update_reservoirs(data):
             r = known.setdefault(rid, {"id": rid, "km": None, "history": []})
             r.update(name=name, river=river, region=region, source=source)
             zero, full, days = r.get("zero"), r.get("full"), {}
+            extra = None
             try:
-                new_zero, new_full, days = parse_detail(fetch(key, urllib.parse.urljoin(url, href)).text)
+                page = fetch(key, urllib.parse.urljoin(url, href)).text
+                new_zero, new_full, days = parse_detail(page)
+                extra = parse_extra(page)
                 if new_zero and new_full and new_full > new_zero:
                     zero, full = new_zero, new_full
                 time.sleep(0.3)
             except Exception as e:
                 print("hladina", rid, e)
+            if extra:  # při výpadku stránky zůstanou poslední hodnoty i s jejich časem
+                normal, inflow, outflow = extra
+                if normal and zero and full and zero < normal <= full:
+                    r["normal"] = percent(normal, zero, full)
+                r.update(inflow=inflow, outflow=outflow, flowTime=NOW.strftime("%Y-%m-%d %H:%M"))
+                if inflow is not None or outflow is not None:  # historie pro pozdější grafy
+                    flows = {d: [i, o] for d, i, o in r.get("flows", [])}
+                    flows[NOW.date().isoformat()] = [inflow, outflow]
+                    r["flows"] = [[d, *v] for d, v in sorted(flows.items())][-100:]
             if zero and full and days:
                 basis, values = "level", {d: percent(v, zero, full) for d, (_, v) in days.items()}
                 stamp, level = days[max(days)]
@@ -188,8 +228,7 @@ def update_reservoirs(data):
             history = dict(r["history"]) if r.get("basis") == basis else {}
             history.update(values)
             r["basis"] = basis
-            limit = (NOW - dt.timedelta(days=70)).date().isoformat()
-            r["history"] = [[d, p] for d, p in sorted(history.items()) if d >= limit]
+            r["history"] = thin(history)
     data["reservoirs"] = list(known.values())
     missing = [r["name"] for r in known.values() if r.get("basis") != "level"]
     print("Bez výpočtu z hladiny:", len(missing), missing)
@@ -226,7 +265,7 @@ ALIASES = {  # nádrže, které mapy vedou pod jiným jménem
     "Nové Mlýny - Střední nádrž": ["Věstonická"],
     "Nové Mlýny - Dolní nádrž": ["Novomlýnská"],
 }
-KM_METHOD = "2"  # po změně hledání zvýšit, chybějící vzdálenosti se pak zkusí hned znovu
+KM_METHOD = "3"  # po změně hledání zvýšit, chybějící vzdálenosti se pak zkusí hned znovu
 
 def water_areas():
     query = ('[out:json][timeout:90];area["ISO3166-1"="CZ"][admin_level=2]->.c;'
@@ -289,7 +328,7 @@ def update_distances(data):
         for r in data["reservoirs"]:
             r["km"] = None
         data["origin"] = ORIGIN
-    missing = [r for r in data["reservoirs"] if r.get("km") is None]
+    missing = [r for r in data["reservoirs"] if r.get("km") is None or r.get("lat") is None]
     tried = f"{KM_METHOD} {NOW.date().isoformat()}"
     if not missing or data.get("kmTried") == tried:
         return
@@ -310,6 +349,7 @@ def update_distances(data):
             if not point:
                 print("poloha nenalezena:", r["name"])
                 continue
+            r["lat"], r["lon"] = round(point[0], 4), round(point[1], 4)
             url = (f"https://router.project-osrm.org/route/v1/driving/{start['lon']},{start['lat']};"
                    f"{point[1]},{point[0]}?overview=false")
             r["km"] = round(get(url).json()["routes"][0]["distance"] / 1000)
@@ -329,5 +369,5 @@ if __name__ == "__main__":
     update_news(data)
     update_distances(data)
     data["updated"] = NOW.strftime("%Y-%m-%d %H:%M")
-    FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    FILE.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(len(data["reservoirs"]), "nádrží,", len(data["news"]), "článků, chyby:", data["errors"])
