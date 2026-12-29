@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 02:58",
+ "updated": "2026-12-29 05:08",
  "reservoirs": [
   {
    "id": "vltava:České Údolí",
@@ -8,7 +8,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 62.39,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 102,
    "history": [
     [
@@ -56,7 +56,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 72.36,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": null,
    "history": [
     [
@@ -104,7 +104,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 88.73,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 141,
    "history": [
     [
@@ -151,8 +151,8 @@
    "river": "Mže",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 59.72,
-   "time": "2026-12-29 02:50",
+   "pct": 59.77,
+   "time": "2026-12-29 05:00",
    "km": 114,
    "history": [
     [
@@ -185,13 +185,13 @@
     ],
     [
      "2026-12-29",
-     59.72
+     59.77
     ]
    ],
    "basis": "level",
    "zero": 339.6,
    "full": 357.97,
-   "level": 350.57
+   "level": 350.58
   },
   {
    "id": "vltava:Humenice",
@@ -200,7 +200,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 36.85,
-   "time": "2026-12-29 02:40",
+   "time": "2026-12-29 04:00",
    "km": 180,
    "history": [
     [
@@ -247,8 +247,8 @@
    "river": "Blanice (PI)",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 47.35,
-   "time": "2026-12-29 02:50",
+   "pct": 47.42,
+   "time": "2026-12-29 05:00",
    "km": 145,
    "history": [
     [
@@ -281,13 +281,13 @@
     ],
     [
      "2026-12-29",
-     47.35
+     47.42
     ]
    ],
    "basis": "level",
    "zero": 515.33,
    "full": 529.88,
-   "level": 522.22
+   "level": 522.23
   },
   {
    "id": "vltava:Kamýk",
@@ -295,8 +295,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 57.6,
-   "time": "2026-12-29 02:50",
+   "pct": 58.0,
+   "time": "2026-12-29 05:00",
    "km": 74,
    "history": [
     [
@@ -329,13 +329,13 @@
     ],
     [
      "2026-12-29",
-     57.6
+     58.0
     ]
    ],
    "basis": "level",
    "zero": 282.1,
    "full": 284.6,
-   "level": 283.54
+   "level": 283.55
   },
   {
    "id": "vltava:Karhof",
@@ -344,7 +344,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 63.48,
-   "time": "2026-12-29 02:40",
+   "time": "2026-12-29 04:50",
    "km": null,
    "history": [
     [
@@ -392,7 +392,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 13.28,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 84,
    "history": [
     [
@@ -440,7 +440,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 83.01,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 51,
    "history": [
     [
@@ -487,8 +487,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 64.66,
-   "time": "2026-12-29 02:50",
+   "pct": 64.48,
+   "time": "2026-12-29 05:00",
    "km": 136,
    "history": [
     [
@@ -521,13 +521,13 @@
     ],
     [
      "2026-12-29",
-     64.66
+     64.48
     ]
    ],
    "basis": "level",
    "zero": 347.8,
    "full": 353.6,
-   "level": 351.55
+   "level": 351.54
   },
   {
    "id": "vltava:Láz",
@@ -536,7 +536,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 88.89,
-   "time": "2026-12-29 02:30",
+   "time": "2026-12-29 04:50",
    "km": 83,
    "history": [
     [
@@ -584,7 +584,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 60.53,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 197,
    "history": [
     [
@@ -631,8 +631,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 21.57,
-   "time": "2026-12-29 02:50",
+   "pct": 17.74,
+   "time": "2026-12-29 05:00",
    "km": 197,
    "history": [
     [
@@ -665,13 +665,13 @@
     ],
     [
      "2026-12-29",
-     21.57
+     17.74
     ]
    ],
    "basis": "level",
    "zero": 557.6,
    "full": 563.35,
-   "level": 558.84
+   "level": 558.62
   },
   {
    "id": "vltava:Lučina",
@@ -679,8 +679,8 @@
    "river": "Mže",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 67.72,
-   "time": "2026-12-29 02:50",
+   "pct": 67.81,
+   "time": "2026-12-29 05:00",
    "km": 162,
    "history": [
     [
@@ -713,13 +713,13 @@
     ],
     [
      "2026-12-29",
-     67.72
+     67.81
     ]
    ],
    "basis": "level",
    "zero": 523.0,
    "full": 534.68,
-   "level": 530.91
+   "level": 530.92
   },
   {
    "id": "vltava:Nýrsko",
@@ -727,8 +727,8 @@
    "river": "Úhlava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 77.18,
-   "time": "2026-12-29 02:50",
+   "pct": 77.22,
+   "time": "2026-12-29 05:00",
    "km": 155,
    "history": [
     [
@@ -761,13 +761,13 @@
     ],
     [
      "2026-12-29",
-     77.18
+     77.22
     ]
    ],
    "basis": "level",
    "zero": 501.2,
    "full": 524.25,
-   "level": 518.99
+   "level": 519.0
   },
   {
    "id": "vltava:Obecnice",
@@ -775,8 +775,8 @@
    "river": "Obecnický potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 79.84,
-   "time": "2026-12-29 02:50",
+   "pct": 79.94,
+   "time": "2026-12-29 04:00",
    "km": 76,
    "history": [
     [
@@ -809,13 +809,13 @@
     ],
     [
      "2026-12-29",
-     79.84
+     79.94
     ]
    ],
    "basis": "level",
    "zero": 555.65,
    "full": 565.87,
-   "level": 563.81
+   "level": 563.82
   },
   {
    "id": "vltava:Orlík",
@@ -823,8 +823,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 23.42,
-   "time": "2026-12-29 02:50",
+   "pct": 23.5,
+   "time": "2026-12-29 05:00",
    "km": 100,
    "history": [
     [
@@ -857,13 +857,13 @@
     ],
     [
      "2026-12-29",
-     23.42
+     23.5
     ]
    ],
    "basis": "level",
    "zero": 329.6,
    "full": 353.6,
-   "level": 335.22
+   "level": 335.24
   },
   {
    "id": "vltava:Pilská (u Příbramě)",
@@ -871,8 +871,8 @@
    "river": "Pilský potok",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 76.27,
-   "time": "2026-12-29 02:40",
+   "pct": 76.36,
+   "time": "2026-12-29 05:00",
    "km": 161,
    "history": [
     [
@@ -905,13 +905,13 @@
     ],
     [
      "2026-12-29",
-     76.27
+     76.36
     ]
    ],
    "basis": "level",
    "zero": 661.7,
    "full": 672.7,
-   "level": 670.09
+   "level": 670.1
   },
   {
    "id": "vltava:Pilská u Žďáru",
@@ -919,8 +919,8 @@
    "river": "Sázava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 71.27,
-   "time": "2026-12-29 02:50",
+   "pct": 71.45,
+   "time": "2026-12-29 05:00",
    "km": null,
    "history": [
     [
@@ -953,13 +953,13 @@
     ],
     [
      "2026-12-29",
-     71.27
+     71.45
     ]
    ],
    "basis": "level",
    "zero": 571.8,
    "full": 577.3,
-   "level": 575.72
+   "level": 575.73
   },
   {
    "id": "vltava:Římov",
@@ -967,8 +967,8 @@
    "river": "Malše",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 75.33,
-   "time": "2026-12-29 02:50",
+   "pct": 75.36,
+   "time": "2026-12-29 04:50",
    "km": 167,
    "history": [
     [
@@ -1001,13 +1001,13 @@
     ],
     [
      "2026-12-29",
-     75.33
+     75.36
     ]
    ],
    "basis": "level",
    "zero": 442.5,
    "full": 471.48,
-   "level": 464.33
+   "level": 464.34
   },
   {
    "id": "vltava:Sedlice",
@@ -1016,7 +1016,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 65.61,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 103,
    "history": [
     [
@@ -1064,7 +1064,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 81.12,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 53,
    "history": [
     [
@@ -1111,8 +1111,8 @@
    "river": "Černá",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 46.09,
-   "time": "2026-12-29 02:00",
+   "pct": 49.28,
+   "time": "2026-12-29 04:00",
    "km": 189,
    "history": [
     [
@@ -1145,13 +1145,13 @@
     ],
     [
      "2026-12-29",
-     46.09
+     49.28
     ]
    ],
    "basis": "level",
    "zero": 579.81,
    "full": 583.26,
-   "level": 581.4
+   "level": 581.51
   },
   {
    "id": "vltava:Staviště",
@@ -1160,7 +1160,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 86.29,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 04:00",
    "km": 159,
    "history": [
     [
@@ -1208,7 +1208,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 77.31,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 04:50",
    "km": 165,
    "history": [
     [
@@ -1256,7 +1256,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 92.79,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 04:50",
    "km": 41,
    "history": [
     [
@@ -1303,8 +1303,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 34.17,
-   "time": "2026-12-29 02:50",
+   "pct": 33.61,
+   "time": "2026-12-29 05:00",
    "km": 42,
    "history": [
     [
@@ -1337,13 +1337,13 @@
     ],
     [
      "2026-12-29",
-     34.17
+     33.61
     ]
    ],
    "basis": "level",
    "zero": 215.8,
    "full": 219.4,
-   "level": 217.03
+   "level": 217.01
   },
   {
    "id": "vltava:Švihov (Želivka)",
@@ -1351,8 +1351,8 @@
    "river": "Želivka",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 81.12,
-   "time": "2026-12-29 02:50",
+   "pct": 81.14,
+   "time": "2026-12-29 05:00",
    "km": 85,
    "history": [
     [
@@ -1385,13 +1385,13 @@
     ],
     [
      "2026-12-29",
-     81.12
+     81.14
     ]
    ],
    "basis": "level",
    "zero": 343.1,
    "full": 379.8,
-   "level": 372.87
+   "level": 372.88
   },
   {
    "id": "vltava:Trnávka",
@@ -1400,7 +1400,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 25.2,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 101,
    "history": [
     [
@@ -1447,8 +1447,8 @@
    "river": "Vltava",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 28.0,
-   "time": "2026-12-29 02:50",
+   "pct": 17.0,
+   "time": "2026-12-29 05:00",
    "km": 29,
    "history": [
     [
@@ -1481,13 +1481,13 @@
     ],
     [
      "2026-12-29",
-     28.0
+     17.0
     ]
    ],
    "basis": "level",
    "zero": 199.1,
    "full": 200.1,
-   "level": 199.38
+   "level": 199.27
   },
   {
    "id": "vltava:Vřesník",
@@ -1495,8 +1495,8 @@
    "river": "Želivka",
    "region": "Čechy",
    "source": "Povodí Vltavy",
-   "pct": 34.08,
-   "time": "2026-12-29 02:50",
+   "pct": 33.18,
+   "time": "2026-12-29 05:00",
    "km": 99,
    "history": [
     [
@@ -1529,13 +1529,13 @@
     ],
     [
      "2026-12-29",
-     34.08
+     33.18
     ]
    ],
    "basis": "level",
    "zero": 406.85,
    "full": 409.08,
-   "level": 407.61
+   "level": 407.59
   },
   {
    "id": "vltava:Záskalská",
@@ -1544,7 +1544,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 93.9,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "km": 62,
    "history": [
     [
@@ -1592,7 +1592,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 70.44,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 04:50",
    "km": null,
    "history": [
     [
@@ -1640,7 +1640,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 77.03,
-   "time": "2026-12-29 02:40",
+   "time": "2026-12-29 05:00",
    "km": 286,
    "history": [
     [
@@ -1687,8 +1687,8 @@
    "river": "Morávka",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 64.92,
-   "time": "2026-12-29 02:40",
+   "pct": 64.88,
+   "time": "2026-12-29 05:00",
    "km": 391,
    "history": [
     [
@@ -1721,13 +1721,13 @@
     ],
     [
      "2026-12-29",
-     64.92
+     64.88
     ]
    ],
    "basis": "level",
    "zero": 491.1,
    "full": 516.9,
-   "level": 507.85
+   "level": 507.84
   },
   {
    "id": "odra:Olešná",
@@ -1735,8 +1735,8 @@
    "river": "Olešná",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 82.45,
-   "time": "2026-12-29 02:40",
+   "pct": 82.34,
+   "time": "2026-12-29 05:00",
    "km": 370,
    "history": [
     [
@@ -1769,13 +1769,13 @@
     ],
     [
      "2026-12-29",
-     82.45
+     82.34
     ]
    ],
    "basis": "level",
    "zero": 295.5,
    "full": 304.39,
-   "level": 302.83
+   "level": 302.82
   },
   {
    "id": "odra:Slezská Harta",
@@ -1784,7 +1784,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 84.08,
-   "time": "2026-12-29 02:40",
+   "time": "2026-12-29 05:00",
    "km": 282,
    "history": [
     [
@@ -1831,8 +1831,8 @@
    "river": "Ostravice",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 82.61,
-   "time": "2026-12-29 02:40",
+   "pct": 82.66,
+   "time": "2026-12-29 05:00",
    "km": 390,
    "history": [
     [
@@ -1865,13 +1865,13 @@
     ],
     [
      "2026-12-29",
-     82.61
+     82.66
     ]
    ],
    "basis": "level",
    "zero": 469.71,
    "full": 506.91,
-   "level": 500.44
+   "level": 500.46
   },
   {
    "id": "odra:Těrlicko",
@@ -1879,8 +1879,8 @@
    "river": "Stonávka",
    "region": "Slezsko",
    "source": "Povodí Odry",
-   "pct": 91.12,
-   "time": "2026-12-29 02:40",
+   "pct": 91.17,
+   "time": "2026-12-29 05:00",
    "km": 388,
    "history": [
     [
@@ -1913,13 +1913,13 @@
     ],
     [
      "2026-12-29",
-     91.12
+     91.17
     ]
    ],
    "basis": "level",
    "zero": 258.2,
    "full": 277.46,
-   "level": 275.75
+   "level": 275.76
   },
   {
    "id": "odra:Žermanice",
@@ -1928,7 +1928,7 @@
    "region": "Slezsko",
    "source": "Povodí Odry",
    "pct": 87.86,
-   "time": "2026-12-29 02:40",
+   "time": "2026-12-29 05:00",
    "km": 390,
    "history": [
     [
@@ -2003,18 +2003,18 @@
     ],
     [
      "2026-12-29",
-     90.91
+     91.01
     ]
    ],
    "name": "Bedřichov",
    "river": "Černá Nisa",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 90.91,
-   "time": "2026-12-29 02:40",
+   "pct": 91.01,
+   "time": "2026-12-29 04:50",
    "zero": 764.48,
    "full": 774.38,
-   "level": 773.48,
+   "level": 773.49,
    "basis": "level"
   },
   {
@@ -2059,7 +2059,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 50.81,
-   "time": "2026-12-29 02:40",
+   "time": "2026-12-29 04:50",
    "zero": 385.6,
    "full": 393.0,
    "level": 389.36,
@@ -2099,18 +2099,18 @@
     ],
     [
      "2026-12-29",
-     55.89
+     56.0
     ]
    ],
    "name": "Hamry",
    "river": "Chrudimka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 55.89,
-   "time": "2026-12-29 02:50",
+   "pct": 56.0,
+   "time": "2026-12-29 05:00",
    "zero": 592.6,
    "full": 601.6,
-   "level": 597.63,
+   "level": 597.64,
    "basis": "level"
   },
   {
@@ -2147,18 +2147,18 @@
     ],
     [
      "2026-12-29",
-     56.0
+     56.24
     ]
    ],
    "name": "Harcov",
    "river": "Harcovský potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 56.0,
-   "time": "2026-12-29 02:40",
+   "pct": 56.24,
+   "time": "2026-12-29 04:50",
    "zero": 364.9,
    "full": 373.4,
-   "level": 369.66,
+   "level": 369.68,
    "basis": "level"
   },
   {
@@ -2195,18 +2195,18 @@
     ],
     [
      "2026-12-29",
-     88.36
+     88.39
     ]
    ],
    "name": "Josefův Důl",
    "river": "Kamenice",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 88.36,
-   "time": "2026-12-29 02:40",
+   "pct": 88.39,
+   "time": "2026-12-29 04:50",
    "zero": 704.0,
    "full": 733.2,
-   "level": 729.8,
+   "level": 729.81,
    "basis": "level"
   },
   {
@@ -2287,18 +2287,18 @@
     ],
     [
      "2026-12-29",
-     54.31
+     54.38
     ]
    ],
    "name": "Labská",
    "river": "Labe",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 54.31,
-   "time": "2026-12-29 02:40",
+   "pct": 54.38,
+   "time": "2026-12-29 04:50",
    "zero": 678.66,
    "full": 692.36,
-   "level": 686.1,
+   "level": 686.11,
    "basis": "level"
   },
   {
@@ -2335,18 +2335,18 @@
     ],
     [
      "2026-12-29",
-     48.12
+     48.7
     ]
    ],
    "name": "Les Království",
    "river": "Labe",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 48.12,
-   "time": "2026-12-29 02:50",
+   "pct": 48.7,
+   "time": "2026-12-29 05:00",
    "zero": 307.6,
    "full": 324.85,
-   "level": 315.9,
+   "level": 316.0,
    "basis": "level"
   },
   {
@@ -2391,7 +2391,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 56.89,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 05:00",
    "zero": 383.95,
    "full": 393.53,
    "level": 389.4,
@@ -2431,18 +2431,18 @@
     ],
     [
      "2026-12-29",
-     79.11
+     79.27
     ]
    ],
    "name": "Mšeno",
    "river": "Mšenský potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 79.11,
-   "time": "2026-12-29 02:50",
+   "pct": 79.27,
+   "time": "2026-12-29 05:00",
    "zero": 499.85,
    "full": 512.25,
-   "level": 509.66,
+   "level": 509.68,
    "basis": "level"
   },
   {
@@ -2479,18 +2479,18 @@
     ],
     [
      "2026-12-29",
-     36.45
+     36.39
     ]
    ],
    "name": "Pařížov",
    "river": "Doubrava",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 36.45,
-   "time": "2026-12-29 02:40",
+   "pct": 36.39,
+   "time": "2026-12-29 05:00",
    "zero": 309.31,
    "full": 324.81,
-   "level": 314.96,
+   "level": 314.95,
    "basis": "level"
   },
   {
@@ -2527,18 +2527,18 @@
     ],
     [
      "2026-12-29",
-     63.83
+     63.94
     ]
    ],
    "name": "Pastviny",
    "river": "Divoká Orlice",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 63.83,
-   "time": "2026-12-29 02:50",
+   "pct": 63.94,
+   "time": "2026-12-29 05:00",
    "zero": 454.6,
    "full": 472.6,
-   "level": 466.09,
+   "level": 466.11,
    "basis": "level"
   },
   {
@@ -2575,18 +2575,18 @@
     ],
     [
      "2026-12-29",
-     63.36
+     63.45
     ]
    ],
    "name": "Rozkoš",
    "river": "Rozkošský potok",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 63.36,
-   "time": "2026-12-29 02:40",
+   "pct": 63.45,
+   "time": "2026-12-29 05:00",
    "zero": 271.6,
    "full": 282.6,
-   "level": 278.57,
+   "level": 278.58,
    "basis": "level"
   },
   {
@@ -2623,18 +2623,18 @@
     ],
     [
      "2026-12-29",
-     74.93
+     74.98
     ]
    ],
    "name": "Seč",
    "river": "Chrudimka",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 74.93,
-   "time": "2026-12-29 02:40",
+   "pct": 74.98,
+   "time": "2026-12-29 04:00",
    "zero": 469.61,
    "full": 490.11,
-   "level": 484.97,
+   "level": 484.98,
    "basis": "level"
   },
   {
@@ -2671,18 +2671,18 @@
     ],
     [
      "2026-12-29",
-     76.91
+     76.99
     ]
    ],
    "name": "Souš",
    "river": "Černá Desná",
    "region": "Čechy",
    "source": "Povodí Labe",
-   "pct": 76.91,
-   "time": "2026-12-29 02:50",
+   "pct": 76.99,
+   "time": "2026-12-29 05:00",
    "zero": 756.05,
    "full": 769.65,
-   "level": 766.51,
+   "level": 766.52,
    "basis": "level"
   },
   {
@@ -2727,7 +2727,7 @@
    "region": "Čechy",
    "source": "Povodí Labe",
    "pct": 82.09,
-   "time": "2026-12-29 02:40",
+   "time": "2026-12-29 04:50",
    "zero": 304.0,
    "full": 325.22,
    "level": 321.42,
@@ -2775,7 +2775,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 40.0,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "zero": 401.5,
    "full": 405.3,
    "level": 403.02,
@@ -2815,18 +2815,18 @@
     ],
     [
      "2026-12-29",
-     19.54
+     19.66
     ]
    ],
    "name": "Březová",
    "river": "Teplá",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 19.54,
-   "time": "2026-12-29 02:00",
+   "pct": 19.66,
+   "time": "2026-12-29 05:00",
    "zero": 422.7,
    "full": 431.4,
-   "level": 424.4,
+   "level": 424.41,
    "basis": "level"
   },
   {
@@ -2843,7 +2843,7 @@
     ],
     [
      "2026-12-24",
-     71.56
+     71.53
     ],
     [
      "2026-12-25",
@@ -2855,7 +2855,7 @@
     ],
     [
      "2026-12-27",
-     74.04
+     74.0
     ],
     [
      "2026-12-28",
@@ -2863,18 +2863,18 @@
     ],
     [
      "2026-12-29",
-     75.16
+     75.27
     ]
    ],
    "name": "Fláje",
    "river": "Flájský potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 75.16,
-   "time": "2026-12-29 02:00",
+   "pct": 75.27,
+   "time": "2026-12-29 05:00",
    "zero": 710.81,
    "full": 738.31,
-   "level": 731.48,
+   "level": 731.51,
    "basis": "level"
   },
   {
@@ -2911,18 +2911,18 @@
     ],
     [
      "2026-12-29",
-     81.03
+     81.07
     ]
    ],
    "name": "Horka",
    "river": "Libocký potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 81.03,
-   "time": "2026-12-29 02:00",
+   "pct": 81.07,
+   "time": "2026-12-29 05:00",
    "zero": 481.6,
    "full": 506.32,
-   "level": 501.63,
+   "level": 501.64,
    "basis": "level"
   },
   {
@@ -2967,7 +2967,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 77.61,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 05:00",
    "zero": 426.06,
    "full": 439.1,
    "level": 436.18,
@@ -3007,18 +3007,18 @@
     ],
     [
      "2026-12-29",
-     84.36
+     84.39
     ]
    ],
    "name": "Janov",
    "river": "Loupnice",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 84.36,
-   "time": "2026-12-29 02:00",
+   "pct": 84.39,
+   "time": "2026-12-29 05:00",
    "zero": 459.57,
    "full": 493.72,
-   "level": 488.38,
+   "level": 488.39,
    "basis": "level"
   },
   {
@@ -3063,7 +3063,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 78.58,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 05:00",
    "zero": 427.3,
    "full": 440.7,
    "level": 437.83,
@@ -3103,18 +3103,18 @@
     ],
     [
      "2026-12-29",
-     93.87
+     93.82
     ]
    ],
    "name": "Jezeří F-M",
    "river": "Vesnický potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 93.87,
-   "time": "2026-12-29 02:00",
+   "pct": 93.82,
+   "time": "2026-12-29 05:00",
    "zero": 454.07,
    "full": 471.7,
-   "level": 470.62,
+   "level": 470.61,
    "basis": "level"
   },
   {
@@ -3151,18 +3151,18 @@
     ],
     [
      "2026-12-29",
-     77.53
+     77.69
     ]
    ],
    "name": "Jirkov",
    "river": "Bílina",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 77.53,
-   "time": "2026-12-29 02:00",
+   "pct": 77.69,
+   "time": "2026-12-29 05:00",
    "zero": 420.5,
    "full": 452.9,
-   "level": 445.62,
+   "level": 445.67,
    "basis": "level"
   },
   {
@@ -3199,18 +3199,18 @@
     ],
     [
      "2026-12-29",
-     96.15
+     96.35
     ]
    ],
    "name": "Kadaň",
    "river": "Ohře",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 96.15,
-   "time": "2026-12-29 02:00",
+   "pct": 96.35,
+   "time": "2026-12-29 05:00",
    "zero": 281.0,
    "full": 286.2,
-   "level": 286.0,
+   "level": 286.01,
    "basis": "level"
   },
   {
@@ -3247,18 +3247,18 @@
     ],
     [
      "2026-12-29",
-     73.47
+     73.85
     ]
    ],
    "name": "Kamenička",
    "river": "Kamenička",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 73.47,
-   "time": "2026-12-29 02:00",
+   "pct": 73.85,
+   "time": "2026-12-29 05:00",
    "zero": 577.45,
    "full": 596.3,
-   "level": 591.3,
+   "level": 591.37,
    "basis": "level"
   },
   {
@@ -3295,18 +3295,18 @@
     ],
     [
      "2026-12-29",
-     70.43
+     70.7
     ]
    ],
    "name": "Křímov",
    "river": "Křímovský potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 70.43,
-   "time": "2026-12-29 02:00",
+   "pct": 70.7,
+   "time": "2026-12-29 05:00",
    "zero": 544.71,
    "full": 567.71,
-   "level": 560.91,
+   "level": 560.97,
    "basis": "level"
   },
   {
@@ -3351,7 +3351,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 93.06,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 05:00",
    "zero": 725.0,
    "full": 732.2,
    "level": 731.7,
@@ -3391,18 +3391,18 @@
     ],
     [
      "2026-12-29",
-     86.57
+     86.27
     ]
    ],
    "name": "Myslivny F-M",
    "river": "Černá",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 86.57,
-   "time": "2026-12-29 02:00",
+   "pct": 86.27,
+   "time": "2026-12-29 05:00",
    "zero": 955.1,
    "full": 958.45,
-   "level": 958.0,
+   "level": 957.99,
    "basis": "level"
   },
   {
@@ -3439,18 +3439,18 @@
     ],
     [
      "2026-12-29",
-     88.1
+     88.18
     ]
    ],
    "name": "Nechranice",
    "river": "Ohře",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 88.1,
-   "time": "2026-12-29 02:00",
+   "pct": 88.18,
+   "time": "2026-12-29 05:00",
    "zero": 235.4,
    "full": 273.05,
-   "level": 268.57,
+   "level": 268.6,
    "basis": "level"
   },
   {
@@ -3495,7 +3495,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 82.27,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 05:00",
    "zero": 686.7,
    "full": 692.17,
    "level": 691.2,
@@ -3535,18 +3535,18 @@
     ],
     [
      "2026-12-29",
-     76.54
+     76.61
     ]
    ],
    "name": "Přísečnice",
    "river": "Přísečnice",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 76.54,
-   "time": "2026-12-29 02:00",
+   "pct": 76.61,
+   "time": "2026-12-29 05:00",
    "zero": 705.0,
    "full": 734.28,
-   "level": 727.41,
+   "level": 727.43,
    "basis": "level"
   },
   {
@@ -3591,7 +3591,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 24.25,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 05:00",
    "zero": 417.0,
    "full": 421.0,
    "level": 417.97,
@@ -3639,7 +3639,7 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 29.12,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 05:00",
    "zero": 435.6,
    "full": 443.6,
    "level": 437.93,
@@ -3679,18 +3679,18 @@
     ],
     [
      "2026-12-29",
-     57.8
+     57.83
     ]
    ],
    "name": "Stanovice",
    "river": "Lomnický potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 57.8,
-   "time": "2026-12-29 02:00",
+   "pct": 57.83,
+   "time": "2026-12-29 05:00",
    "zero": 483.0,
    "full": 518.0,
-   "level": 503.23,
+   "level": 503.24,
    "basis": "level"
   },
   {
@@ -3735,10 +3735,10 @@
    "region": "Čechy",
    "source": "Povodí Ohře",
    "pct": 0,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 05:00",
    "zero": 306.83,
    "full": 308.98,
-   "level": 305.3,
+   "level": 305.33,
    "basis": "level"
   },
   {
@@ -3775,18 +3775,18 @@
     ],
     [
      "2026-12-29",
-     46.99
+     47.09
     ]
    ],
    "name": "Újezd",
    "river": "Bílina",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 46.99,
-   "time": "2026-12-29 02:00",
+   "pct": 47.09,
+   "time": "2026-12-29 05:00",
    "zero": 275.6,
    "full": 285.9,
-   "level": 280.44,
+   "level": 280.45,
    "basis": "level"
   },
   {
@@ -3823,18 +3823,18 @@
     ],
     [
      "2026-12-29",
-     60.47
+     60.6
     ]
    ],
    "name": "Vidhostice F-M",
    "river": "Mlýnecký potok",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 60.47,
-   "time": "2026-12-29 02:00",
+   "pct": 60.6,
+   "time": "2026-12-29 05:00",
    "zero": 318.0,
    "full": 325.69,
-   "level": 322.65,
+   "level": 322.66,
    "basis": "level"
   },
   {
@@ -3871,18 +3871,18 @@
     ],
     [
      "2026-12-29",
-     53.79
+     53.48
     ]
    ],
    "name": "Všechlapy",
    "river": "Bouřlivec",
    "region": "Čechy",
    "source": "Povodí Ohře",
-   "pct": 53.79,
-   "time": "2026-12-29 02:00",
+   "pct": 53.48,
+   "time": "2026-12-29 05:00",
    "zero": 208.1,
    "full": 214.57,
-   "level": 211.58,
+   "level": 211.56,
    "basis": "level"
   },
   {
@@ -3927,7 +3927,7 @@
    "region": "Čechy",
    "source": "Povodí Vltavy",
    "pct": 55.52,
-   "time": "2026-12-29 02:50",
+   "time": "2026-12-29 04:50",
    "basis": "level",
    "zero": 493.6,
    "full": 509.72,
@@ -3967,19 +3967,19 @@
     ],
     [
      "2026-12-29",
-     70.19
+     70.29
     ]
    ],
    "name": "Bojkovice",
    "river": "Kolelačský potok",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 70.19,
-   "time": "2026-12-29 02:00",
+   "pct": 70.29,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 311.4,
    "full": 321.9,
-   "level": 318.77
+   "level": 318.78
   },
   {
    "id": "morava:Boskovice",
@@ -4023,7 +4023,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 78.78,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 407.0,
    "full": 430.8,
@@ -4059,23 +4059,23 @@
     ],
     [
      "2026-12-28",
-     66.61
+     66.52
     ],
     [
      "2026-12-29",
-     66.7
+     66.79
     ]
    ],
    "name": "Brno",
    "river": "Svratka",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 66.7,
-   "time": "2026-12-29 02:00",
+   "pct": 66.79,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 219.0,
    "full": 230.08,
-   "level": 226.39
+   "level": 226.4
   },
   {
    "id": "morava:Bystřička",
@@ -4107,23 +4107,23 @@
     ],
     [
      "2026-12-28",
-     34.12
+     34.05
     ],
     [
      "2026-12-29",
-     34.26
+     34.4
     ]
    ],
    "name": "Bystřička",
    "river": "Bystřička",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 34.26,
-   "time": "2026-12-29 02:00",
+   "pct": 34.4,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 372.0,
    "full": 386.01,
-   "level": 376.8
+   "level": 376.82
   },
   {
    "id": "morava:Dalešice",
@@ -4135,7 +4135,7 @@
     ],
     [
      "2026-12-23",
-     56.26
+     56.15
     ],
     [
      "2026-12-24",
@@ -4143,35 +4143,35 @@
     ],
     [
      "2026-12-25",
-     62.4
+     61.96
     ],
     [
      "2026-12-26",
-     58.38
+     58.44
     ],
     [
      "2026-12-27",
-     65.47
+     65.03
     ],
     [
      "2026-12-28",
-     58.27
+     58.21
     ],
     [
      "2026-12-29",
-     58.27
+     63.07
     ]
    ],
    "name": "Dalešice",
    "river": "Jihlava",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 58.27,
-   "time": "2026-12-29 02:00",
+   "pct": 63.07,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 362.6,
    "full": 380.5,
-   "level": 373.03
+   "level": 373.89
   },
   {
    "id": "morava:Dalešice - přepočítaná",
@@ -4207,19 +4207,19 @@
     ],
     [
      "2026-12-29",
-     66.26
+     66.37
     ]
    ],
    "name": "Dalešice - přepočítaná",
    "river": "Jihlava",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 66.26,
-   "time": "2026-12-29 02:00",
+   "pct": 66.37,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 362.6,
    "full": 380.5,
-   "level": 374.46
+   "level": 374.48
   },
   {
    "id": "morava:Fryšták",
@@ -4263,7 +4263,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 33.33,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 243.15,
    "full": 247.95,
@@ -4283,11 +4283,11 @@
     ],
     [
      "2026-12-24",
-     70.95
+     70.84
     ],
     [
      "2026-12-25",
-     72.32
+     72.42
     ],
     [
      "2026-12-26",
@@ -4303,19 +4303,19 @@
     ],
     [
      "2026-12-29",
-     71.79
+     72.0
     ]
    ],
    "name": "Horní Bečva",
    "river": "Rožnovská Bečva",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 71.79,
-   "time": "2026-12-29 02:00",
+   "pct": 72.0,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 554.1,
    "full": 563.6,
-   "level": 560.92
+   "level": 560.94
   },
   {
    "id": "morava:Hubenov",
@@ -4359,7 +4359,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 58.97,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 514.88,
    "full": 522.68,
@@ -4399,19 +4399,19 @@
     ],
     [
      "2026-12-29",
-     8.0
+     7.85
     ]
    ],
    "name": "Jevišovice",
    "river": "Jevišovka",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 8.0,
-   "time": "2026-12-29 02:00",
+   "pct": 7.85,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 326.0,
    "full": 332.5,
-   "level": 326.52
+   "level": 326.51
   },
   {
    "id": "morava:Karolinka",
@@ -4447,19 +4447,19 @@
     ],
     [
      "2026-12-29",
-     82.12
+     82.22
     ]
    ],
    "name": "Karolinka",
    "river": "Stanovnice",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 82.12,
-   "time": "2026-12-29 02:00",
+   "pct": 82.22,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 500.0,
    "full": 521.2,
-   "level": 517.41
+   "level": 517.43
   },
   {
    "id": "morava:Koryčany",
@@ -4479,7 +4479,7 @@
     ],
     [
      "2026-12-25",
-     57.02
+     56.95
     ],
     [
      "2026-12-26",
@@ -4503,7 +4503,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 56.81,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 293.1,
    "full": 307.2,
@@ -4551,7 +4551,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 77.84,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 560.8,
    "full": 573.3,
@@ -4567,7 +4567,7 @@
     ],
     [
      "2026-12-23",
-     73.17
+     73.1
     ],
     [
      "2026-12-24",
@@ -4599,7 +4599,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 73.17,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 346.9,
    "full": 361.1,
@@ -4619,11 +4619,11 @@
     ],
     [
      "2026-12-24",
-     53.88
+     53.75
     ],
     [
      "2026-12-25",
-     58.5
+     58.38
     ],
     [
      "2026-12-26",
@@ -4631,27 +4631,27 @@
     ],
     [
      "2026-12-27",
-     61.0
+     61.25
     ],
     [
      "2026-12-28",
-     62.12
+     62.25
     ],
     [
      "2026-12-29",
-     62.38
+     62.5
     ]
    ],
    "name": "Ludkovice",
    "river": "Ludkovický potok",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 62.38,
-   "time": "2026-12-29 02:00",
+   "pct": 62.5,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 277.05,
    "full": 285.05,
-   "level": 282.04
+   "level": 282.05
   },
   {
    "id": "morava:Luhačovice",
@@ -4695,7 +4695,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 44.74,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 275.0,
    "full": 284.7,
@@ -4735,19 +4735,19 @@
     ],
     [
      "2026-12-29",
-     53.36
+     29.12
     ]
    ],
    "name": "Mohelno",
    "river": "Jihlava",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 53.36,
-   "time": "2026-12-29 02:00",
+   "pct": 29.12,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 290.8,
    "full": 303.3,
-   "level": 297.47
+   "level": 294.44
   },
   {
    "id": "morava:Mostiště",
@@ -4759,7 +4759,7 @@
     ],
     [
      "2026-12-23",
-     81.04
+     80.99
     ],
     [
      "2026-12-24",
@@ -4791,7 +4791,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 81.29,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 458.6,
    "full": 478.64,
@@ -4827,7 +4827,7 @@
     ],
     [
      "2026-12-28",
-     74.08
+     74.17
     ],
     [
      "2026-12-29",
@@ -4839,7 +4839,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 74.08,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 545.3,
    "full": 555.6,
@@ -4859,15 +4859,15 @@
     ],
     [
      "2026-12-24",
-     43.56
+     43.81
     ],
     [
      "2026-12-25",
-     44.55
+     44.31
     ],
     [
      "2026-12-26",
-     44.31
+     44.06
     ],
     [
      "2026-12-27",
@@ -4879,19 +4879,19 @@
     ],
     [
      "2026-12-29",
-     45.05
+     44.8
     ]
    ],
    "name": "Nové Mlýny - Dolní nádrž",
    "river": "Dyje",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 45.05,
-   "time": "2026-12-29 02:00",
+   "pct": 44.8,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 167.2,
    "full": 171.24,
-   "level": 169.02
+   "level": 169.01
   },
   {
    "id": "morava:Nové Mlýny - Horní nádrž",
@@ -4935,7 +4935,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 90.48,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 170.7,
    "full": 171.54,
@@ -4983,7 +4983,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 5.63,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 170.0,
    "full": 171.42,
@@ -5031,7 +5031,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 69.97,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 315.5,
    "full": 334.85,
@@ -5079,7 +5079,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 27.05,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 266.38,
    "full": 277.58,
@@ -5095,7 +5095,7 @@
     ],
     [
      "2026-12-23",
-     64.97
+     65.03
     ],
     [
      "2026-12-24",
@@ -5103,11 +5103,11 @@
     ],
     [
      "2026-12-25",
-     66.67
+     66.6
     ],
     [
      "2026-12-26",
-     67.67
+     67.61
     ],
     [
      "2026-12-27",
@@ -5119,19 +5119,19 @@
     ],
     [
      "2026-12-29",
-     68.81
+     68.87
     ]
    ],
    "name": "Slušovice",
    "river": "Dřevnice",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 68.81,
-   "time": "2026-12-29 02:00",
+   "pct": 68.87,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 302.0,
    "full": 317.9,
-   "level": 312.94
+   "level": 312.95
   },
   {
    "id": "morava:Vír I",
@@ -5167,19 +5167,19 @@
     ],
     [
      "2026-12-29",
-     58.98
+     59.0
     ]
    ],
    "name": "Vír I",
    "river": "Svratka",
    "region": "Morava",
    "source": "Povodí Moravy",
-   "pct": 58.98,
-   "time": "2026-12-29 02:00",
+   "pct": 59.0,
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 421.45,
    "full": 468.45,
-   "level": 449.17
+   "level": 449.18
   },
   {
    "id": "morava:Vranov",
@@ -5223,7 +5223,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 32.75,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 331.45,
    "full": 351.45,
@@ -5259,7 +5259,7 @@
     ],
     [
      "2026-12-28",
-     56.25
+     56.35
     ],
     [
      "2026-12-29",
@@ -5271,7 +5271,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 56.25,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 224.4,
    "full": 234.8,
@@ -5319,7 +5319,7 @@
    "region": "Morava",
    "source": "Povodí Moravy",
    "pct": 79.59,
-   "time": "2026-12-29 02:00",
+   "time": "2026-12-29 04:00",
    "basis": "level",
    "zero": 219.59,
    "full": 226.99,
@@ -5604,7 +5604,9 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSzR6WjNHRmV4a3NOU2VXWE15c0RLQWR3aTJzUHRORjhqVnVhSWdEYkRWUW5CN2xOOFIwVVgwNGVNVnVZTUR0UGVlUmlyT19IM0tRMGV6QjdaNktpZ2hrLW1YdFFHSGY5OG9MTGs3OXlwdGsxU2h5VVpwdnVock5icEhnX3EtaFB3OG9SSGdvZWE4NFJxU3RIQzVMZkNmbXc5MWc?oc=5"
   }
  ],
- "errors": [],
+ "errors": [
+  "Zprávy idnes.cz: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28sucho+OR+%22mno%C5%BEstv%C3%AD+vody%22+OR+%22z%C3%A1soby+vody%22+OR+%22hladina+vody%22+OR+p%C5%99%C3%ADtok+OR+odtok%29+site%3Aidnes.cz+when%3A31d&hl=cs&gl=CZ&ceid=CZ%3Acs"
+ ],
  "origin": "Slezská 13, Praha 2",
  "kmTried": "2 2026-12-29"
 }
