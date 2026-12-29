@@ -18,9 +18,9 @@ SOURCES = [
 ]
 DATE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})(?:\s+(\d{1,2}):(\d{2}))?")
 SITES = ["idnes.cz", "novinky.cz", "irozhlas.cz", "lidovky.cz"]
-# Zprávy: Google hledá oba dotazy, titulek pak musí projít přes TOPIC a nesmí obsahovat SKIP.
-QUERIES = ['přehrada OR přehrady OR "vodní nádrž"',
-           'sucho OR "množství vody" OR "zásoby vody" OR "hladina vody" OR přítok OR odtok']
+# Zprávy: Google hledá dotaz QUERY, titulek pak musí projít přes TOPIC a nesmí obsahovat SKIP.
+QUERY = ('přehrada OR přehrady OR "vodní nádrž" OR sucho OR "množství vody" OR "zásoby vody" '
+         'OR "hladina vody" OR přítok OR odtok')  # jeden dotaz na web, při dvou Google odmítal (429)
 TOPIC = re.compile(r"přehrad|nádrž|\bsuch(?:o|a|u|em)\b|(?:množství|zásob\w*|nedostatek|úbytek) (?:\w+ )?vody"
                    r"|\bpřítok\w*|\bodtok\w*|hladin\w* (?:vody|řek|přehrad|nádrž|rybník|Vltav|Labe|Morav|Odry|Ohře|Lipn|Orlík)", re.I)
 SKIP = re.compile(r"naft|benz[ií]n|palivov|\bLPG\b|\d\+(?:kk|1)\b|chalup|na prodej|mrtv|utonul|\bromán", re.I)
@@ -235,8 +235,8 @@ def update_reservoirs(data):
 
 def update_news(data):
     items = {n["title"]: n for n in data["news"] if relevant(n["title"])}  # i dříve uložené
-    for site, words in ((s, w) for s in SITES for w in QUERIES):
-        q = f'({words}) site:{site} when:31d'
+    for site in SITES:
+        q = f'({QUERY}) site:{site} when:31d'
         try:
             time.sleep(5)  # jinak Google odpovídá „příliš mnoho dotazů“
             xml = get("https://news.google.com/rss/search", params={"q": q, "hl": "cs", "gl": "CZ", "ceid": "CZ:cs"}).content
