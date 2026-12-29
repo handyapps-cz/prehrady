@@ -23,6 +23,8 @@ jobs:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4 lxml tzdata
       - run: python scripts/update.py
+        env:
+          START_ADDRESS: ${{ secrets.START_ADDRESS }}
       - run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
