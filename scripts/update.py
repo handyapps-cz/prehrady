@@ -1,5 +1,5 @@
 """Stáhne stavy nádrží z pěti povodí, zprávy a vzdálenosti a zapíše data.json."""
-import json, re, ssl, subprocess, tempfile, time, datetime as dt, email.utils, urllib.parse
+import json, os, re, ssl, subprocess, tempfile, time, datetime as dt, email.utils, urllib.parse
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import certifi
@@ -252,7 +252,9 @@ def update_news(data):
     limit = (NOW - dt.timedelta(days=31)).date().isoformat()
     data["news"] = sorted((n for n in items.values() if n["date"] >= limit), key=lambda n: n["date"], reverse=True)
 
-ORIGIN = "Slezská 13, Praha 2"
+# Výchozí adresa je v tajném nastavení GitHubu (Secrets), aby nebyla ve veřejném kódu ani v data.json.
+# Chybové zprávy proto nesmí obsahovat text výjimek: mohla by v nich být adresa nebo její souřadnice.
+ORIGIN = os.environ.get("START_ADDRESS", "").strip()
 
 def nominatim(query):
     time.sleep(1.1)  # pravidlo služby: nejvýše jeden dotaz za sekundu
@@ -323,19 +325,19 @@ def center(r, areas):
     return None
 
 def update_distances(data):
-    """Trasa autem z adresy ORIGIN ke středu nádrže (OSRM ji ukončí na nejbližší silnici)."""
-    if data.get("origin") != ORIGIN:
-        for r in data["reservoirs"]:
-            r["km"] = None
-        data["origin"] = ORIGIN
+    """Trasa autem z výchozí adresy ke středu nádrže (OSRM ji ukončí na nejbližší silnici)."""
+    data.pop("origin", None)  # dřívější verze sem adresu ukládala
     missing = [r for r in data["reservoirs"] if r.get("km") is None or r.get("lat") is None]
     tried = f"{KM_METHOD} {NOW.date().isoformat()}"
     if not missing or data.get("kmTried") == tried:
         return
+    if not ORIGIN:
+        data["errors"].append("Vzdálenosti: chybí tajné nastavení START_ADDRESS")
+        return
     try:
         start = nominatim(ORIGIN)[0]
     except Exception as e:
-        data["errors"].append(f"Vzdálenosti, výchozí adresa: {e}")
+        data["errors"].append(f"Vzdálenosti: výchozí adresu se nepodařilo dohledat ({type(e).__name__})")
         return
     try:
         areas = water_areas()
@@ -356,7 +358,7 @@ def update_distances(data):
             time.sleep(1.1)
         except Exception as e:
             failed += 1
-            print("trasa", r["id"], e)
+            print("trasa", r["id"], type(e).__name__)
     if failed:
         data["errors"].append(f"Vzdálenost se nepodařilo spočítat u {failed} nádrží")
     else:

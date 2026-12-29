@@ -244,7 +244,7 @@ function mapBox(r) {
     <svg width="100%" viewBox="0 0 330 ${MAP.H}" role="img" aria-label="Mapa Česka s polohou nádrže ${esc(r.name)}" style="display:block;margin-top:8px"><path d="${MAP.d}" fill="#e6eff6" stroke="#7f9bb3" stroke-width="1.5"/>
     ${city('Praha', 50.0755, 14.4378, 7, -3, 'start')}${city('Plzeň', 49.7475, 13.3776, -6, -5, 'end')}${city('Brno', 49.1951, 16.6068, 7, 4, 'start')}${city('Ostrava', 49.8209, 18.2625, -7, 14, 'end')}${point}</svg>
     ${r.lat == null ? '<p class="sub">Polohu této nádrže se zatím nepodařilo dohledat.</p>' : ''}
-    <div class="line" style="border:0;padding-bottom:0"><span>Autem ze Slezské 13</span><b>${r.km == null ? '–' : num(r.km, 0) + ' km'}</b></div></div>`;
+    <div class="line" style="border:0;padding-bottom:0"><span>Autem z Prahy</span><b>${r.km == null ? '–' : num(r.km, 0) + ' km'}</b></div></div>`;
 }
 
 function detailPage(r) {
