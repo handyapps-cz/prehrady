@@ -23,7 +23,7 @@ QUERY = ('přehrada OR přehrady OR "vodní nádrž" OR sucho OR "množství vod
          'OR "hladina vody" OR přítok OR odtok')  # jeden dotaz na web, při dvou Google odmítal (429)
 TOPIC = re.compile(r"přehrad|nádrž|\bsuch(?:o|a|u|em)\b|(?:množství|zásob\w*|nedostatek|úbytek) (?:\w+ )?vody"
                    r"|\bpřítok\w*|\bodtok\w*|hladin\w* (?:vody|řek|přehrad|nádrž|rybník|Vltav|Labe|Morav|Odry|Ohře|Lipn|Orlík)", re.I)
-SKIP = re.compile(r"naft|benz[ií]n|palivov|\bLPG\b|\d\+(?:kk|1)\b|chalup|na prodej|mrtv|utonul|\bromán", re.I)
+SKIP = re.compile(r"naft|benz[ií]n|palivov|\bLPG\b|\d\+(?:kk|1)\b|chalup|na prodej|\bprodej (?:chat|chalup|dom|byt|pozemk)|mrtv|utonul|\bromán", re.I)
 
 def relevant(title):
     return bool(TOPIC.search(title)) and not SKIP.search(title)
@@ -108,7 +108,7 @@ ZERO_LABEL, FULL_LABEL = "Hladina stálého nadržení", "Maximální retenční
 PROXY_FILE = FILE.parent / "morava.txt"
 
 def parse_detail(html):
-    """Ze stránky Mereni vrátí (kóta 0 %, kóta 100 %, {den: (čas, hladina)})."""
+    """Ze stránky Mereni vrátí (kóta 0 %, kóta 100 %, {den: (čas, hladina)}, {hodina: hladina})."""
     # lxml: vestavěný html.parser stránku povodí rozebere špatně a tabulku s hladinami ztratí
     soup = BeautifulSoup(html, "lxml")
     text = " ".join(soup.get_text(" ").split())
@@ -116,7 +116,7 @@ def parse_detail(html):
     for label in (ZERO_LABEL, FULL_LABEL):
         m = re.search(label + LEVEL, text)
         limits.append(float(m[1].replace(",", ".")) if m else None)
-    days = {}
+    days, hours = {}, {}
     for table in soup.find_all("table"):
         col = None
         for tr in table.find_all("tr"):
@@ -128,9 +128,11 @@ def parse_detail(html):
                 col = head
             elif col is not None and len(cells) > col and DATE.match(cells[0]):
                 level, stamp = number(cells[col]), iso(DATE.match(cells[0]))
-                if level and level > 50 and stamp > days.get(stamp[:10], ("", 0))[0]:
-                    days[stamp[:10]] = (stamp, level)
-    return limits[0], limits[1], days
+                if level and level > 50:
+                    hours[stamp[:13]] = level  # jedno měření za hodinu
+                    if stamp > days.get(stamp[:10], ("", 0))[0]:
+                        days[stamp[:10]] = (stamp, level)
+    return limits[0], limits[1], days, hours
 
 NORMAL_LABEL = "Hladina zásobního prostoru"  # běžná plná hladina
 
@@ -159,6 +161,22 @@ def thin(history):
         elif age <= 800:
             weeks[day.isocalendar()[:2]] = [d, p]
     return sorted(list(weeks.values()) + out)
+
+def daily(r, hours, days, zero, full):
+    """Hodnoty do historie. Stránka povodí ukazuje po hodinách jen posledních zhruba 24 hodin, proto se
+    hodinová měření sbírají v r["hours"] a ze dne s aspoň 6 měřeními se počítá průměr. Ten už pozdější
+    jednotlivé měření nepřepíše, aby špičkování elektráren nedělalo z kolísání „pokles“."""
+    since = (NOW - dt.timedelta(days=1)).date().isoformat()
+    merged = {h: v for h, v in {**r.get("hours", {}), **hours}.items() if h[:10] >= since}
+    averaged = set(r.get("avg", []))
+    values = {d: percent(v, zero, full) for d, (_, v) in days.items() if d not in averaged}
+    for d in {h[:10] for h in merged}:
+        day = [v for h, v in merged.items() if h[:10] == d]
+        if len(day) >= 6:
+            values[d] = percent(sum(day) / len(day), zero, full)
+            averaged.add(d)
+    r["hours"], r["avg"] = merged, sorted(averaged)[-100:]
+    return values
 
 def percent(level, zero, full):
     return round(max(0, min(100, (level - zero) / (full - zero) * 100)), 2)
@@ -196,11 +214,11 @@ def update_reservoirs(data):
             rid = f"{key}:{name}"
             r = known.setdefault(rid, {"id": rid, "km": None, "history": []})
             r.update(name=name, river=river, region=region, source=source)
-            zero, full, days = r.get("zero"), r.get("full"), {}
+            zero, full, days, hours = r.get("zero"), r.get("full"), {}, {}
             extra = None
             try:
                 page = fetch(key, urllib.parse.urljoin(url, href)).text
-                new_zero, new_full, days = parse_detail(page)
+                new_zero, new_full, days, hours = parse_detail(page)
                 extra = parse_extra(page)
                 if new_zero and new_full and new_full > new_zero:
                     zero, full = new_zero, new_full
@@ -217,9 +235,9 @@ def update_reservoirs(data):
                     flows[NOW.date().isoformat()] = [inflow, outflow]
                     r["flows"] = [[d, *v] for d, v in sorted(flows.items())][-100:]
             if zero and full and days:
-                basis, values = "level", {d: percent(v, zero, full) for d, (_, v) in days.items()}
+                basis, values = "level", daily(r, hours, days, zero, full)
                 stamp, level = days[max(days)]
-                r.update(zero=zero, full=full, level=level, pct=values[max(days)], time=stamp)
+                r.update(zero=zero, full=full, level=level, pct=percent(level, zero, full), time=stamp)
             elif r.get("basis") == "level":
                 continue  # dočasný výpadek: ponechat poslední správnou hodnotu
             else:
@@ -234,23 +252,34 @@ def update_reservoirs(data):
     print("Bez výpočtu z hladiny:", len(missing), missing)
 
 def update_news(data):
-    items = {n["title"]: n for n in data["news"] if relevant(n["title"])}  # i dříve uložené
+    """Jednou denně (první běh po půlnoci) stáhne články za posledních 24 hodin. Web, který selže,
+    se zkouší znovu při každém dalším hodinovém běhu. Ve výpisu zůstává týden."""
+    today = NOW.date().isoformat()
+    limit = (NOW - dt.timedelta(days=7)).date().isoformat()
+    items = {n["title"]: n for n in data["news"] if n["date"] >= limit and relevant(n["title"])}
+    done = data.get("newsDone", {})
     for site in SITES:
-        q = f'({QUERY}) site:{site} when:31d'
+        if done.get(site) == today:
+            continue
+        q = f'({QUERY}) site:{site} when:1d'
         try:
             time.sleep(5)  # jinak Google odpovídá „příliš mnoho dotazů“
             xml = get("https://news.google.com/rss/search", params={"q": q, "hl": "cs", "gl": "CZ", "ceid": "CZ:cs"}).content
+            found = BeautifulSoup(xml, "xml")
+            if not found.find("channel"):
+                raise ValueError("odpověď není seznam článků")
         except Exception as e:
             data["errors"].append(f"Zprávy {site}: {e}")
             continue
-        for it in BeautifulSoup(xml, "xml").find_all("item"):
+        done[site] = today
+        for it in found.find_all("item"):
             title = it.title.text.rsplit(" - ", 1)[0].strip()
-            if not relevant(title) or title in items:
+            published = email.utils.parsedate_to_datetime(it.pubDate.text)
+            if not relevant(title) or title in items or NOW - published > dt.timedelta(hours=24):
                 continue
-            day = email.utils.parsedate_to_datetime(it.pubDate.text).date().isoformat()
-            items[title] = {"title": title, "site": site, "date": day, "url": it.link.text}
-    limit = (NOW - dt.timedelta(days=31)).date().isoformat()
-    data["news"] = sorted((n for n in items.values() if n["date"] >= limit), key=lambda n: n["date"], reverse=True)
+            items[title] = {"title": title, "site": site, "date": published.astimezone(NOW.tzinfo).date().isoformat(), "url": it.link.text}
+    data["news"] = sorted(items.values(), key=lambda n: n["date"], reverse=True)
+    data["newsDone"] = done
 
 # Výchozí adresa je v tajném nastavení GitHubu (Secrets), aby nebyla ve veřejném kódu ani v data.json.
 # Chybové zprávy proto nesmí obsahovat text výjimek: mohla by v nich být adresa nebo její souřadnice.

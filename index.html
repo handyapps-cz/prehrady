@@ -54,11 +54,13 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2}
 .grip{flex:none;width:34px;align-self:stretch;font-size:18px;color:#8796a5;touch-action:none;cursor:grab}
 .card.drag{opacity:.6;outline:3px solid #1678c2}
 .list{background:#fff;border-radius:16px;overflow:hidden}
-.row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 14px;border-bottom:1px solid #edf2f6}
+.row{display:flex;align-items:center;border-bottom:1px solid #edf2f6}
+.go{flex:1;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;padding:12px 8px 12px 12px}
+.row .star{flex:none;margin-right:4px}
 .ico{width:28px;height:28px;border-radius:14px;background:var(--b);color:var(--c);display:flex;align-items:center;justify-content:center;flex:none}
 .ico svg{width:16px;height:16px}
 .row .mid{flex:1;min-width:0;font-weight:700}.row .bar{height:6px;margin-top:8px}
-.num{width:84px;text-align:right;flex:none}.num b{font-size:21px;white-space:nowrap}.num small{display:block;font-size:12px}
+.num{min-width:66px;text-align:right;flex:none}.num b{font-size:21px;white-space:nowrap}.num small{display:block;font-size:12px}
 .pills{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
 .pills button{font-size:13px;font-weight:600;border-radius:99px;padding:9px 14px;background:#fff}
 .pills button[aria-pressed=true]{background:#0f2233;color:#fff}
@@ -84,6 +86,7 @@ svg.i{fill:none;stroke:currentColor;stroke-width:2}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.5;margin:0}
 a.news{display:block;text-decoration:none;color:inherit}
 a.news b{display:block;margin:4px 0;line-height:1.35}
+a.news.photo{background:#fff1b8;border:2px solid #b86e00}
 nav{flex:none;position:relative;display:flex;background:#fff;border-top:1px solid #dbe4ec;padding:8px 0 calc(env(safe-area-inset-bottom) + 8px)}
 nav .side{flex:1;display:flex;min-width:0}
 nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:#5b6b7a;position:relative;min-width:0;white-space:nowrap}
@@ -102,11 +105,11 @@ nav button.home{flex:none;width:80px;margin-top:-30px;color:#0b5c99;font-weight:
 <nav>
 <div class="side">
 <button data-tab="list"><svg class="i" viewBox="0 0 24 24"><path d="M2 7q3-3 5 0t5 0 5 0 5 0M2 13q3-3 5 0t5 0 5 0 5 0M2 19q3-3 5 0t5 0 5 0 5 0"/></svg>Nádrže</button>
-<button data-tab="news"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>Zprávy</button>
+<button data-tab="flow"><svg class="i" viewBox="0 0 24 24"><path d="M8 3v13M4 12l4 4 4-4M16 21V8M12 12l4-4 4 4"/></svg>Přítok/odtok</button>
 </div>
 <button data-tab="home" class="home"><span><svg class="i" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg></span>Domů</button>
 <div class="side">
-<button data-tab="flow"><svg class="i" viewBox="0 0 24 24"><path d="M8 3v13M4 12l4 4 4-4M16 21V8M12 12l4-4 4 4"/></svg>Přítok/odtok</button>
+<button data-tab="news"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>Zprávy</button>
 <button data-tab="errors"><svg class="i" viewBox="0 0 24 24"><path d="M12 3L2 21h20zM12 10v5M12 17v2"/></svg>Chyby</button>
 </div>
 </nav>
@@ -126,20 +129,23 @@ const pct = r => num(r.pct, 0) + ' %' + (r.basis === 'level' ? '' : '*');
 const byName = (a, b) => a.name.localeCompare(b.name, 'cs');
 
 /* ---- trendy ---- */
+/* Trendy porovnávají jen celé dny (denní průměry), dnešní rozpracovaný den se do nich nepočítá. */
+const past = r => r.history.filter(h => h[0] < data.updated.slice(0, 10));
 /* Poslední záznam nejvýše z dne `t`, nanejvýš o `tol` dní starší. */
 function valueAt(r, t, tol = 3) {
-  for (let i = r.history.length - 1; i >= 0; i--) {
-    const d = Date.parse(r.history[i][0]);
-    if (d <= t) return d >= t - tol * DAY ? r.history[i][1] : null;
+  const h = past(r);
+  for (let i = h.length - 1; i >= 0; i--) {
+    const d = Date.parse(h[i][0]);
+    if (d <= t) return d >= t - tol * DAY ? h[i][1] : null;
   }
   return null;
 }
-const lastDay = r => r.history.length ? Date.parse(r.history.at(-1)[0]) : null;
+const lastDay = r => { const h = past(r); return h.length ? Date.parse(h.at(-1)[0]) : null; };
 function change(r, days, tol) {
   const t = lastDay(r);
   if (t == null) return null;
   const old = valueAt(r, t - days * DAY, tol);
-  return old == null ? null : r.history.at(-1)[1] - old;
+  return old == null ? null : past(r).at(-1)[1] - old;
 }
 /* Kolik týdnů po sobě hladina klesá (o víc než 0,1 p. b. týdně). */
 function falling(r) {
@@ -179,11 +185,11 @@ const note = () => (data.reservoirs.some(r => r.normal != null) ? '<p class="sub
 const stamp = () => `<p class="sub">Data zkontrolována ${when(data.updated)}</p>`;
 const worst = (a, b) => b.t.s - a.t.s || (a.t.w ?? Infinity) - (b.t.w ?? Infinity) || byName(a.r, b.r);
 
-function row(r) {
+function row(r, withStar) {
   const t = trend(r);
-  return `<button class="row ${t.cls}" data-open="${esc(r.id)}" aria-label="${esc(r.name)}, ${pct(r)}, ${t.label}"><span class="ico">${icon(t)}</span>
+  return `<div class="row ${t.cls}"><button class="go" data-open="${esc(r.id)}" aria-label="${esc(r.name)}, ${pct(r)}, ${t.label}"><span class="ico">${icon(t)}</span>
     <span class="mid">${esc(r.name)} <span class="sub">${stale(r)}</span>${bar(r)}</span>
-    <span class="num"><b>${pct(r)}</b><small class="${t.s > 0 ? '' : tone(t.w)}" ${toneStyle(t)}>${arrow(t.w)}</small></span></button>`;
+    <span class="num"><b>${pct(r)}</b><small class="${t.s > 0 ? '' : tone(t.w)}" ${toneStyle(t)}>${arrow(t.w)}</small></span></button>${withStar ? star(r) : ''}</div>`;
 }
 
 /* ---- stránky ---- */
@@ -202,24 +208,25 @@ function homePage() {
     : '<div class="box">Zatím nemáte žádnou oblíbenou přehradu. Otevřete ji na záložce Nádrže a klepněte na hvězdičku.</div>';
   const falls = down.length ? '<div class="list">' + down.slice(0, 5).map(x => row(x.r)).join('') + '</div>'
     : `<div class="box sub">${all.some(x => x.t.s >= 0) ? 'Žádná nádrž teď výrazně neklesá.' : 'Trend se ukáže po týdnu sběru dat.'}</div>`;
-  return head('Oblíbené') + banner + cards + '<h2>Klesají</h2>' + falls + note() + stamp();
+  return head('Oblíbené') + banner + cards + '<h2>Klesají</h2>' + falls +
+    '<p class="sub">Trend porovnává denní průměr posledního celého dne s průměrem před týdnem.</p>' + note() + stamp();
 }
 
 function listPage() {
   let body;
   if (sort === 'worst') {
-    body = '<div class="list">' + data.reservoirs.map(r => ({r, t: trend(r)})).sort(worst).map(x => row(x.r)).join('') + '</div>';
+    body = '<div class="list">' + data.reservoirs.map(r => ({r, t: trend(r)})).sort(worst).map(x => row(x.r, true)).join('') + '</div>';
   } else {
     body = ['Čechy', 'Morava', 'Slezsko'].map(g => {
       const rows = data.reservoirs.filter(x => x.region === g).sort(byName);
-      return `<h2>${g}</h2>` + (rows.length ? `<div class="list">${rows.map(row).join('')}</div>` : '<div class="box sub">Zatím bez dat.</div>');
+      return `<h2>${g}</h2>` + (rows.length ? `<div class="list">${rows.map(r => row(r, true)).join('')}</div>` : '<div class="box sub">Zatím bez dat.</div>');
     }).join('');
   }
   return head('Nádrže') + pills('sort', sort, [['worst', 'Nejhorší první'], ['abc', 'Podle abecedy']]) + body + note() + stamp();
 }
 
 function chart(r, t) {
-  const pts = r.history.filter(h => Date.parse(h[0]) >= lastDay(r) - range * DAY);
+  const pts = r.history.filter(h => Date.parse(h[0]) >= Date.parse(r.history.at(-1)[0]) - range * DAY);
   if (pts.length < 2) return '<div class="box sub">Graf se zobrazí, až budou uložena měření alespoň ze dvou dnů.</div>';
   const t0 = Date.parse(pts[0][0]), span = Date.parse(pts.at(-1)[0]) - t0;
   const Y = v => (130 - v * 1.2).toFixed(1);
@@ -269,17 +276,21 @@ function flowPage() {
   const items = data.reservoirs.map(r => {
     const i = r.inflow ?? null, o = r.outflow ?? null;
     const ok = i != null && o != null;
-    const rel = ok && Math.max(i, o) > 0 ? (i - o) / Math.max(i, o) : ok ? 0 : null;
-    return {r, i, o, rel, kind: rel == null ? 'eq' : rel > .05 ? 'in' : rel < -.05 ? 'out' : 'eq'};
+    const d = ok ? i - o : null;
+    const even = ok && Math.abs(d) <= .05 * Math.max(Math.abs(i), Math.abs(o));  // rozdíl do 5 %
+    return {r, i, o, d, kind: !ok || even ? 'eq' : d > 0 ? 'in' : 'out'};
   });
+  // Jedna stupnice pro všechny nádrže. Odmocnina: větší rozdíl = delší čára, a malé přitom úplně nezmizí.
+  const max = Math.max(0, ...items.map(x => Math.abs(x.d ?? 0)));
+  const width = d => d ? Math.max(.6, Math.sqrt(Math.abs(d) / max) * 50) : 0;
   let shown = flowSort === 'fav' ? items.filter(x => fav.includes(x.r.id)) : [...items];
-  shown.sort(flowSort === 'abc' ? (a, b) => byName(a.r, b.r) : (a, b) => (a.rel ?? Infinity) - (b.rel ?? Infinity) || byName(a.r, b.r));
-  const count = k => shown.filter(x => x.rel != null && x.kind === k).length;
+  shown.sort(flowSort === 'abc' ? (a, b) => byName(a.r, b.r) : (a, b) => (a.d ?? Infinity) - (b.d ?? Infinity) || byName(a.r, b.r));
+  const count = k => shown.filter(x => x.d != null && x.kind === k).length;
   const rows = shown.map(x => {
-    const d = x.rel == null ? null : x.i - x.o;
-    const word = x.rel == null ? 'nelze porovnat' : {in: '▲ přibývá', out: '▼ ubývá', eq: '● vyrovnané'}[x.kind];
+    const d = x.d;
+    const word = d == null ? 'nelze porovnat' : {in: '▲ přibývá', out: '▼ ubývá', eq: '● vyrovnané'}[x.kind];
     return `<button class="flow ${x.kind}" data-open="${esc(x.r.id)}"><span class="t"><b>${esc(x.r.name)}</b><span class="w">${word}</span></span>
-      <span class="gauge">${x.rel == null ? '' : `<i style="${x.rel > 0 ? 'left' : 'right'}:50%;width:${Math.abs(x.rel) * 50}%"></i>`}<u></u></span>
+      <span class="gauge">${d ? `<i style="${d > 0 ? 'left' : 'right'}:50%;width:${width(d)}%"></i>` : ''}<u></u></span>
       <span class="v"><span>přítok <b>${q(x.i)}</b> · odtok <b>${q(x.o)}</b> m³/s ${stale(x.r)}</span><b class="d">${d == null ? '' : (d > 0 ? '+' : d < 0 ? '−' : '') + q(Math.abs(d))}</b></span></button>`;
   }).join('');
   const empty = items.every(x => x.i == null && x.o == null);
@@ -287,7 +298,8 @@ function flowPage() {
     (empty ? '<div class="box">Údaje o přítoku a odtoku se objeví po nejbližší aktualizaci dat.</div>'
       : `<div class="sum"><div style="background:#deedf8;color:#0b5c99"><b>${count('in')}</b>přibývá</div><div style="background:#fff;color:#52667a"><b>${count('eq')}</b>vyrovnané</div><div style="background:#fdefd6;color:#a34a00"><b>${count('out')}</b>ubývá</div></div>
          <div class="sub" style="display:flex;justify-content:space-between;padding:0 14px 5px"><span>◀ víc odtéká</span><span>víc přitéká ▶</span></div>` +
-        (rows || '<div class="box">Zatím nemáte žádnou oblíbenou přehradu.</div>')) + stamp();
+        (rows || '<div class="box">Zatím nemáte žádnou oblíbenou přehradu.</div>') +
+        '<p class="sub">Délka čáry odpovídá rozdílu přítoku a odtoku v m³/s. Stupnice je zhuštěná, aby byly vidět i malé hodnoty. Jde o okamžité hodnoty, u nádrží s elektrárnou se během dne hodně mění.</p>') + stamp();
 }
 
 function report() {
@@ -313,11 +325,14 @@ function errorsPage() {
     `<h2>Obsah souboru</h2><div class="box"><pre id="report">${esc(report())}</pre></div>` + stamp();
 }
 
+/* Titulky s fotkami se zvýrazní. */
+const PHOTO = /(^|[^\p{L}])(foto|fotky|fotograf\p{L}*|obrazem|podívejte se)(?!\p{L})/iu;
 function newsPage() {
-  const items = data.news.filter(n => n.url.startsWith('https://'));
+  const limit = new Date(Date.now() - 7 * DAY).toLocaleDateString('sv-SE');
+  const items = data.news.filter(n => n.url.startsWith('https://') && n.date >= limit);
   return head('Zprávy') + (items.length ? items.map(n =>
-    `<a class="box news" href="${esc(n.url)}" target="_blank" rel="noopener"><span class="sub">${esc(n.site)} · ${day(n.date)}</span><b>${esc(n.title)}</b><span class="sub" style="color:#0b5c99">Otevřít článek ›</span></a>`).join('')
-    : '<div class="box">Za poslední měsíc žádné články.</div>') + stamp();
+    `<a class="box news${PHOTO.test(n.title) ? ' photo' : ''}" href="${esc(n.url)}" target="_blank" rel="noopener"><span class="sub">${esc(n.site)} · ${day(n.date)}</span><b>${esc(n.title)}</b><span class="sub" style="color:#0b5c99">Otevřít článek ›</span></a>`).join('')
+    : '<div class="box">Za poslední týden žádné články.</div>') + '<p class="sub">Zprávy se stahují jednou denně po půlnoci.</p>';
 }
 
 function render() {
