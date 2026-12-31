@@ -7,15 +7,10 @@ on:
     branches: [main]
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency: data
 jobs:
   update:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,8 +25,3 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git add data.json
           git diff --cached --quiet || (git commit -m "Aktualizace dat" && git pull --rebase && git push)
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - id: deploy
-        uses: actions/deploy-pages@v4
