@@ -367,7 +367,11 @@ def update_distances(data):
     if not missing or data.get("kmTried") == tried:
         return
     if not ORIGIN:
-        data["errors"].append("Vzdálenosti: chybí tajné nastavení START_ADDRESS")
+        # Pár nádrží bez polohy nevadí. Chyba jen tehdy, když vzdálenost nemá žádná nádrž.
+        if all(r.get("km") is None for r in data["reservoirs"]):
+            data["errors"].append("Vzdálenosti: chybí tajné nastavení START_ADDRESS")
+        else:
+            print("START_ADDRESS není k dispozici, chybějících vzdáleností:", len(missing))
         return
     try:
         start = nominatim(ORIGIN)[0]
