@@ -17,7 +17,7 @@ SOURCES = [
     ("odra", "Povodí Odry", "Slezsko", "https://www.pod.cz/portal/Nadrze/cz/pc/Objemy.aspx"),
 ]
 DATE = re.compile(r"(\d{1,2})\.(\d{1,2})\.(\d{4})(?:\s+(\d{1,2}):(\d{2}))?")
-SITES = ["idnes.cz", "novinky.cz", "irozhlas.cz", "lidovky.cz"]
+SITES = ["novinky.cz", "idnes.cz", "irozhlas.cz", "seznamzpravy.cz", "lidovky.cz"]
 # Zprávy: Google hledá dotaz QUERY, titulek pak musí projít přes TOPIC a nesmí obsahovat SKIP.
 QUERY = ('přehrada OR přehrady OR "vodní nádrž" OR sucho OR "množství vody" OR "zásoby vody" '
          'OR "hladina vody" OR přítok OR odtok')  # jeden dotaz na web, při dvou Google odmítal (429)
@@ -197,19 +197,25 @@ def update_reservoirs(data):
     known = {r["id"]: r for r in data["reservoirs"]}
     for key, source, region, url in SOURCES:
         rows = []
-        for attempt in (1, 2):
+        for attempt in (1, 2, 3):
             try:
                 page = fetch(key, url).text
                 rows = parse_volumes(page)
                 if not rows:  # začátek odpovědi pomůže poznat, co server místo tabulky poslal
                     start = " ".join(BeautifulSoup(page[:20000], "html.parser").get_text(" ").split())[:150]
                     raise ValueError(f"v tabulce nebyla rozpoznána žádná nádrž (odpověď: {start or 'prázdná'})")
+                data.setdefault("ok", {})[key] = NOW.isoformat()
                 break
             except Exception as e:
-                if attempt == 2:
+                if attempt < 3:
+                    time.sleep(30)
+                    continue
+                # Weby povodí občas na chvíli vrátí prázdnou tabulku. Do chyb jde až výpadek delší než 3 hodiny.
+                last = data.get("ok", {}).get(key)
+                if not last or NOW - dt.datetime.fromisoformat(last) > dt.timedelta(hours=3):
                     data["errors"].append(f"{source}: {e}")
                 else:
-                    time.sleep(20)
+                    print(source, "přechodný výpadek:", e)
         for name, river, volume, when, href in rows:
             rid = f"{key}:{name}"
             r = known.setdefault(rid, {"id": rid, "km": None, "history": []})
@@ -228,7 +234,7 @@ def update_reservoirs(data):
             if extra:  # při výpadku stránky zůstanou poslední hodnoty i s jejich časem
                 normal, inflow, outflow = extra
                 if normal and zero and full and zero < normal <= full:
-                    r["normal"] = percent(normal, zero, full)
+                    r["normal"], r["normalLevel"] = percent(normal, zero, full), normal
                 r.update(inflow=inflow, outflow=outflow, flowTime=NOW.strftime("%Y-%m-%d %H:%M"))
                 if inflow is not None or outflow is not None:  # historie pro pozdější grafy
                     flows = {d: [i, o] for d, i, o in r.get("flows", [])}
