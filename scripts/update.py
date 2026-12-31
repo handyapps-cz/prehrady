@@ -258,14 +258,14 @@ def update_reservoirs(data):
     print("Bez výpočtu z hladiny:", len(missing), missing)
 
 def update_news(data):
-    """Jednou denně (první běh po půlnoci) stáhne články za posledních 24 hodin. Web, který selže,
-    se zkouší znovu při každém dalším hodinovém běhu. Ve výpisu zůstává týden."""
-    today = NOW.date().isoformat()
+    """Dvakrát denně (první běh po půlnoci a po poledni) stáhne články za posledních 24 hodin. Web, který
+    selže, se zkouší znovu při každém dalším hodinovém běhu. Ve výpisu zůstává týden."""
+    period = NOW.date().isoformat() + (" 12" if NOW.hour >= 12 else " 00")
     limit = (NOW - dt.timedelta(days=7)).date().isoformat()
     items = {n["title"]: n for n in data["news"] if n["date"] >= limit and relevant(n["title"])}
     done = data.get("newsDone", {})
     for site in SITES:
-        if done.get(site) == today:
+        if done.get(site) == period:
             continue
         q = f'({QUERY}) site:{site} when:1d'
         try:
@@ -277,7 +277,7 @@ def update_news(data):
         except Exception as e:
             data["errors"].append(f"Zprávy {site}: {e}")
             continue
-        done[site] = today
+        done[site] = period
         for it in found.find_all("item"):
             title = it.title.text.rsplit(" - ", 1)[0].strip()
             published = email.utils.parsedate_to_datetime(it.pubDate.text)
