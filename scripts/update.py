@@ -302,7 +302,24 @@ ALIASES = {  # nádrže, které mapy vedou pod jiným jménem
     "Nové Mlýny - Střední nádrž": ["Věstonická"],
     "Nové Mlýny - Dolní nádrž": ["Novomlýnská"],
 }
-KM_METHOD = "3"  # po změně hledání zvýšit, chybějící vzdálenosti se pak zkusí hned znovu
+# Nádrže, které mapové služby pod jménem z tabulky nenajdou. Poloha hráze (šířka, délka) z evidence
+# vodních děl (dppcr.cz, přepočteno z S-JTSK); jen Zhejral je z Wikipedie.
+POINTS = {
+    "Dráteník": (49.8015, 13.8682),
+    "Karhof": (49.2093, 15.3046),
+    "Pilská u Žďáru": (49.5882, 15.9298),
+    "Zhejral": (49.2222, 15.3097),
+    "Křímov": (50.4976, 13.3145),
+    "Sedlec F-M": (50.2708, 13.2439),
+    "Nové Mlýny - Horní nádrž": (48.8934, 16.5889),
+    "Nové Mlýny - Dolní nádrž": (48.8582, 16.7222),
+    # Tady mapové služby našly jiné místo stejného nebo podobného jména.
+    "Pilská (u Příbramě)": (49.6761, 13.9095),
+    "Blatno F-M": (50.1012, 13.3996),
+    "Brno": (49.2322, 16.519),
+    "Lipno 2": (48.6259, 14.304),
+}
+KM_METHOD = "5"  # po změně hledání zvýšit, chybějící vzdálenosti se pak zkusí hned znovu
 
 def water_areas():
     query = ('[out:json][timeout:90];area["ISO3166-1"="CZ"][admin_level=2]->.c;'
@@ -342,6 +359,8 @@ def wikipedia(name):
 def center(r, areas):
     """Střed vodní plochy (šířka, délka). Postupně zkusí obrysy z OpenStreetMap, vyhledávač
     Nominatim a českou Wikipedii."""
+    if r["name"] in POINTS:
+        return POINTS[r["name"]]
     names = variants(r["name"])
     for name in names:
         hits = [a["bounds"] for a in areas if "bounds" in a and name_pattern(name).search(a["tags"]["name"])]
@@ -362,7 +381,8 @@ def center(r, areas):
 def update_distances(data):
     """Trasa autem z výchozí adresy ke středu nádrže (OSRM ji ukončí na nejbližší silnici)."""
     data.pop("origin", None)  # dřívější verze sem adresu ukládala
-    missing = [r for r in data["reservoirs"] if r.get("km") is None or r.get("lat") is None]
+    missing = [r for r in data["reservoirs"] if r.get("km") is None or r.get("lat") is None
+               or (r["name"] in POINTS and (r["lat"], r.get("lon")) != POINTS[r["name"]])]
     tried = f"{KM_METHOD} {NOW.date().isoformat()}"
     if not missing or data.get("kmTried") == tried:
         return
@@ -379,7 +399,10 @@ def update_distances(data):
         data["errors"].append(f"Vzdálenosti: výchozí adresu se nepodařilo dohledat ({type(e).__name__})")
         return
     try:
-        areas = water_areas()
+        for r in missing:
+            if r["name"] in POINTS and (r.get("lat"), r.get("lon")) != POINTS[r["name"]]:
+                r["km"] = None                                 # stará vzdálenost patřila k jinému místu
+        areas = water_areas() if any(r["name"] not in POINTS for r in missing) else []
     except Exception as e:
         data["errors"].append(f"Vzdálenosti, obrysy nádrží (Overpass): {e}")
         areas = []
